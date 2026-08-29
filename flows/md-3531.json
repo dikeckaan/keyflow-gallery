@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Battery charged notification"
+ },
+ "description": {
+  "en": "Trigger: battery above. 3 steps. Adapted from a MacroDroid template by Dastish (#3531, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3531,
+  "author": "Dastish",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3531"
+ },
+ "flow": {
+  "name": "Battery charged notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "60"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "80"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

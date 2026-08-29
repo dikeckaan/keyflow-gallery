@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Diagnostic"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 3 steps. Adapted from a MacroDroid template by salaros (#3046, 11 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3046,
+  "author": "salaros",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/3046"
+ },
+ "flow": {
+  "name": "Diagnostic",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WIFI_CONNECT",
+    "params": {
+     "ssid": "V-LINK",
+     "password": ""
+    }
+   },
+   {
+    "type": "WIFI_CONNECT",
+    "params": {
+     "ssid": "salaros5G",
+     "password": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.ovz.carscanner"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.ovz.carscanner"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

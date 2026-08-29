@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "BATTERIE+NIVCHARGE🔋"
+  "en": "BATTERY+CHARGE LEVEL🔋"
  },
  "description": {
   "en": "Trigger: power, power. 10 steps. Adapted from a MacroDroid template by Waguet Eric (#9375, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9375"
  },
  "flow": {
-  "name": "BATTERIE+NIVCHARGE🔋",
+  "name": "BATTERY+CHARGE LEVEL🔋",
   "enabled": false,
   "steps": [
    {
@@ -38,13 +38,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "batterie branchée ⚡🔋🔌🔁[$battery %]"
+     "text": "charger plugged in ⚡🔋🔌🔁[$battery %]"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "batterie branchée$battery pour cent"
+     "text": "charger plugged in $battery percent"
     }
    },
    {
@@ -71,13 +71,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "batterie débranchée ⚡ 🔋 🔌 🔁 $battery %]"
+     "text": "charger unplugged ⚡ 🔋 🔌 🔁 $battery %]"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "batterie débranchée$battery pour cent"
+     "text": "charger unplugged $battery percent"
     }
    },
    {

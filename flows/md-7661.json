@@ -1,0 +1,140 @@
+{
+ "title": {
+  "en": "Fingerprint or Face Unlock only mode + Antishutdown"
+ },
+ "description": {
+  "en": "Trigger: screen. 16 steps. Adapted from a MacroDroid template by SmartAbhishek (#7661, 143 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7661,
+  "author": "SmartAbhishek",
+  "stars": 143,
+  "url": "https://templates.macrodroid.com/view/7661"
+ },
+ "flow": {
+  "name": "Fingerprint or Face Unlock only mode + Antishutdown",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w2"
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w2"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w2",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "android.intent.action.CLOSE_SYSTEM_DIALOGS",
+     "data": ""
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "20"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

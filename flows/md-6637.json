@@ -1,0 +1,166 @@
+{
+ "title": {
+  "en": "talking battery"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 17 steps. Adapted from a MacroDroid template by Александр Беликов (#6637, 29 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6637,
+  "author": "Александр Беликов",
+  "stars": 29,
+  "url": "https://templates.macrodroid.com/view/6637"
+ },
+ "flow": {
+  "name": "talking battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charger connected"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "put the charger back, you leather bastard!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "100"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "30"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "I wanna eeeat"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

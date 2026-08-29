@@ -1,0 +1,117 @@
+{
+ "title": {
+  "en": "Third Eye 👁️"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 12 steps. Adapted from a MacroDroid template by W!lloO (#3042, 47 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3042,
+  "author": "W!lloO",
+  "stars": 47,
+  "url": "https://templates.macrodroid.com/view/3042"
+ },
+ "flow": {
+  "name": "Third Eye 👁️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "1",
+     "max": "3"
+    },
+    "var": "Wait ⏳"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

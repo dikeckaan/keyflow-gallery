@@ -1,0 +1,129 @@
+{
+ "title": {
+  "en": "Intervalometer"
+ },
+ "description": {
+  "en": "Trigger: manual. 15 steps. Adapted from a MacroDroid template by issues annually (#1346, 3 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1346,
+  "author": "issues annually",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1346"
+ },
+ "flow": {
+  "name": "Intervalometer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.huawei.camera"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w5"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.huawei.camera"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w5"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w5",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Berør for å ta bilde"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

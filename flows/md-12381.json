@@ -1,0 +1,184 @@
+{
+ "title": {
+  "en": "Find My Phone Text Edition"
+ },
+ "description": {
+  "en": "Trigger: notification. 22 steps. Adapted from a MacroDroid template by WolfsGimpyWrath (#12381, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12381,
+  "author": "WolfsGimpyWrath",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/12381"
+ },
+ "flow": {
+  "name": "Find My Phone Text Edition",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w9"
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w9"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w9",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.google.android.apps.messaging|Where are you"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

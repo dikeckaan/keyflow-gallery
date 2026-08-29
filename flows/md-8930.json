@@ -1,0 +1,126 @@
+{
+ "title": {
+  "en": "Update"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed, app installed. 12 steps. Adapted from a MacroDroid template by macrojúnior (#8930, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8930,
+  "author": "macrojúnior",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8930"
+ },
+ "flow": {
+  "name": "Update",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$app instalado"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$app atualizado"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$app desinstalado"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

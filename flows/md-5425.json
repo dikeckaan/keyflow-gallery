@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "battery charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by the_kuanysh (#5425, 3 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5425,
+  "author": "the_kuanysh",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5425"
+ },
+ "flow": {
+  "name": "battery charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "WARNING",
+     "text": "Fully charged"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Your phone is fully charged"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

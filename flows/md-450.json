@@ -1,0 +1,158 @@
+{
+ "title": {
+  "en": "Spotify Automation"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 17 steps. Adapted from a MacroDroid template by Ayie Josh (#450, 8 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 450,
+  "author": "Ayie Josh",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/450"
+ },
+ "flow": {
+  "name": "Spotify Automation",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "50"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "10"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "25"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "75"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "15"
+    }
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.spotify.music"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.spotify.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

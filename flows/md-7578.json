@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "+12часов / +запуск АСR"
+  "en": "+12 hours / +start ACR"
  },
  "description": {
   "en": "Trigger: time, time. 3 steps. Adapted from a MacroDroid template by Аброр (#7578, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7578"
  },
  "flow": {
-  "name": "+12часов / +запуск АСR",
+  "name": "+12 hours / +start ACR",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Conector"
+  "en": "Connector"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by geleia (#7601, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7601"
  },
  "flow": {
-  "name": "Conector",
+  "name": "Connector",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Screen awake app"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 1 step. Adapted from a MacroDroid template by Auctus Data (#6580, 7 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6580,
+  "author": "Auctus Data",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/6580"
+ },
+ "flow": {
+  "name": "Screen awake app",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.arlosoft.macrodroid,com.whatsapp,com.pushbullet.android,com.peace.TextScanner,com.joaomgcd.autoinput"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "digifit.virtuagym.client.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

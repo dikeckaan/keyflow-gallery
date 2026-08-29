@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "App-based Do Not Disturb (Compatible)"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by xuvvy (#3167, 6 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3167,
+  "author": "xuvvy",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/3167"
+ },
+ "flow": {
+  "name": "App-based Do Not Disturb (Compatible)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Launched?"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Launched?"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.flyersoft.moonreader"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.flyersoft.moonreader"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

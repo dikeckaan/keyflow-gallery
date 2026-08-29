@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "abrir wasthapp"
+  "en": "open WhatsApp"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by edrey2007 (#2432, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2432"
  },
  "flow": {
-  "name": "abrir wasthapp",
+  "name": "open WhatsApp",
   "enabled": false,
   "steps": [
    {

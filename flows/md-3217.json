@@ -1,0 +1,258 @@
+{
+ "title": {
+  "en": "Battery - Brightness"
+ },
+ "description": {
+  "en": "Trigger: battery above, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery above. 22 steps. Adapted from a MacroDroid template by Lin + (#3217, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3217,
+  "author": "Lin +",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3217"
+ },
+ "flow": {
+  "name": "Battery - Brightness",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_ABOVE"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "90"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "80"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "70"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "60"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "40"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "30"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "20"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "10"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_ABOVE"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "70"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "2"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

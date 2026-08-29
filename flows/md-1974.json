@@ -28,7 +28,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Włączam nagrywanie rozmów"
+     "text": "Turning on call recording"
     }
    }
   ],

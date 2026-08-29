@@ -1,0 +1,100 @@
+{
+ "title": {
+  "en": "Morning greetings"
+ },
+ "description": {
+  "en": "Trigger: unlocked, time. 9 steps. Adapted from a MacroDroid template by Op. (#10221, 3 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10221,
+  "author": "Op.",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/10221"
+ },
+ "flow": {
+  "name": "Morning greetings",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DAY_NAME",
+    "var": "day_name"
+   },
+   {
+    "type": "READ_DAY_OF_MONTH",
+    "var": "day_of_month"
+   },
+   {
+    "type": "READ_MONTH",
+    "var": "month"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Greetings done"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings done",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Good Morning. It's $day_of_month of $month, $day_name"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Greetings done"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "TIME",
+    "param": "04:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

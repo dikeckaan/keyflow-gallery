@@ -1,0 +1,100 @@
+{
+ "title": {
+  "en": "Spotify"
+ },
+ "description": {
+  "en": "Trigger: headset. 10 steps. Adapted from a MacroDroid template by Kenedy (#1187, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1187,
+  "author": "Kenedy",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1187"
+ },
+ "flow": {
+  "name": "Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "45"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "89"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

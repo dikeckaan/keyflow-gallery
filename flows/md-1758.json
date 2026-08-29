@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "Silent camera Samsung"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Dant3s (#1758, 33 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1758,
+  "author": "Dant3s",
+  "stars": 33,
+  "url": "https://templates.macrodroid.com/view/1758"
+ },
+ "flow": {
+  "name": "Silent camera Samsung",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "50"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sec.android.app.camera"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.sec.android.app.camera"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

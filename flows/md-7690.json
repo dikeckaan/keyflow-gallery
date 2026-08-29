@@ -1,0 +1,208 @@
+{
+ "title": {
+  "en": "Battery status notification"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 23 steps. Adapted from a MacroDroid template by SteevManzo (#7690, 9 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7690,
+  "author": "SteevManzo",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/7690"
+ },
+ "flow": {
+  "name": "Battery status notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charger connected"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charging "
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charge again"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "25"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "I need to charge "
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "99"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charged"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "99"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger disconnected "
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

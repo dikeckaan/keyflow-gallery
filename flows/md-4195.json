@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "Media controller"
+ },
+ "description": {
+  "en": "Trigger: proximity, shake. 12 steps. Adapted from a MacroDroid template by pandapool (#4195, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4195,
+  "author": "pandapool",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4195"
+ },
+ "flow": {
+  "name": "Media controller",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.jio.media.jiobeats"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.jio.media.jiobeats"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "PROXIMITY"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHAKE"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   },
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

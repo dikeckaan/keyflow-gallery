@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Caffeine"
+ },
+ "description": {
+  "en": "Trigger: quick tile, quick tile. 3 steps. Adapted from a MacroDroid template by Hauke (#3580, 6 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3580,
+  "author": "Hauke",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/3580"
+ },
+ "flow": {
+  "name": "Caffeine",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "QUICK_TILE"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "QUICK_TILE"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   },
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

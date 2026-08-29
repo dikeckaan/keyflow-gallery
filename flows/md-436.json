@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ses aça uzun bas-sonraki parçaya geç."
+  "en": "Long-press volume up to skip to the next track."
  },
  "description": {
   "en": "Trigger: key. 1 step. Adapted from a MacroDroid template by swxtr (#436, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/436"
  },
  "flow": {
-  "name": "Ses aça uzun bas-sonraki parçaya geç.",
+  "name": "Long-press volume up to skip to the next track.",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Автозапуск"
+  "en": "Autostart"
  },
  "description": {
   "en": "Trigger: unlocked, boot. 1 step. Adapted from a MacroDroid template by Hadlayner (#9925, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9925"
  },
  "flow": {
-  "name": "Автозапуск",
+  "name": "Autostart",
   "enabled": false,
   "steps": [
    {

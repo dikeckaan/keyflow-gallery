@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Bluetooth with Android Auto and Maps"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 2 steps. Adapted from a MacroDroid template by SaMMy75 (#2416, 9 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2416,
+  "author": "SaMMy75",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/2416"
+ },
+ "flow": {
+  "name": "Bluetooth with Android Auto and Maps",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.maps,com.google.android.projection.gearhead,de.blitzer.plus"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.maps,com.google.android.projection.gearhead,de.blitzer.plus"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

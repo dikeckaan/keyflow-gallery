@@ -1,0 +1,212 @@
+{
+ "title": {
+  "en": "Flashlight Shake+Volume"
+ },
+ "description": {
+  "en": "Trigger: shake, key, key, key, key. 20 steps. Adapted from a MacroDroid template by Santa Claus (#8815, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8815,
+  "author": "Santa Claus",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8815"
+ },
+ "flow": {
+  "name": "Flashlight Shake+Volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Vibrate + 1"
+    },
+    "var": "Vibrate"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or1",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Volume"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Vibrate",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Volume",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Vibrate"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Volume"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "600"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Vibrate"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Volume"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

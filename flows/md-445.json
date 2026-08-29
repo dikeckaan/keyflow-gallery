@@ -1,0 +1,124 @@
+{
+ "title": {
+  "en": "Change WhatsApp Status"
+ },
+ "description": {
+  "en": "Trigger: http request. 16 steps. Adapted from a MacroDroid template by cris (#445, 0 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 445,
+  "author": "cris",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/445"
+ },
+ "flow": {
+  "name": "Change WhatsApp Status",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "WhatsApp busy status"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "WhatsApp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Más opciones"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "700",
+     "y": "690"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "560",
+     "y": "360"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "1500"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Ocupado"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HTTP_REQUEST",
+    "param": "/ocupado"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

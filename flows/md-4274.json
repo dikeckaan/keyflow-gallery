@@ -3,7 +3,7 @@
   "en": "MM-HUD"
  },
  "description": {
-  "en": "Trigger: shortcut. 10 steps. Adapted from a MacroDroid template by MacroManiac (#4274, 2 stars)."
+  "en": "Trigger: shortcut. 15 steps. Adapted from a MacroDroid template by MacroManiac (#4274, 2 stars)."
  },
  "tags": [
   "battery-saving",
@@ -58,8 +58,47 @@
    {
     "type": "REPEAT",
     "params": {
-     "times": "5"
+     "times": "1000"
     }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w6"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$MM_HUD_SHOW",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w6",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
    },
    {
     "type": "MATH",

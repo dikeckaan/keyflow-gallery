@@ -1,0 +1,236 @@
+{
+ "title": {
+  "en": "DND-Timer"
+ },
+ "description": {
+  "en": "Trigger: time, time, time, time, time, time, time. 20 steps. Adapted from a MacroDroid template by Dingdongman (#2711, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2711,
+  "author": "Dingdongman",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2711"
+ },
+ "flow": {
+  "name": "DND-Timer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or0",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "alarms"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or10"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or10",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:30",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "06:00",
+    "days": 62
+   },
+   {
+    "type": "TIME",
+    "param": "08:00",
+    "days": 62
+   },
+   {
+    "type": "TIME",
+    "param": "16:00",
+    "days": 6
+   },
+   {
+    "type": "TIME",
+    "param": "13:00",
+    "days": 8
+   },
+   {
+    "type": "TIME",
+    "param": "15:00",
+    "days": 16
+   },
+   {
+    "type": "TIME",
+    "param": "13:00",
+    "days": 32
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

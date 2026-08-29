@@ -1,0 +1,149 @@
+{
+ "title": {
+  "en": "Control phone remotely"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 17 steps. Adapted from a MacroDroid template by levialves (#11547, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11547,
+  "author": "levialves",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/11547"
+ },
+ "flow": {
+  "name": "Control phone remotely",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "1"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w4"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$1",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w4"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w4",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "0"
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp|bloquear"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "|desbloquear"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

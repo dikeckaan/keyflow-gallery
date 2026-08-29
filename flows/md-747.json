@@ -1,0 +1,83 @@
+{
+ "title": {
+  "en": "Fully Charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 9 steps. Adapted from a MacroDroid template by Thepremsolanki (#747, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 747,
+  "author": "Thepremsolanki",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/747"
+ },
+ "flow": {
+  "name": "Fully Charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🔋 at %95"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Prem ji battery is at 95 % Charge."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Please unplug charger"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Please Unplug Charger"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Prem ji please unplug charger your phone is $battery charge "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "95"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

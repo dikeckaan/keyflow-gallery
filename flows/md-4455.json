@@ -1,0 +1,112 @@
+{
+ "title": {
+  "en": "Logs Apps Install/Update/Remove"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed, app installed. 10 steps. Adapted from a MacroDroid template by jasonkhoo87 (#4455, 29 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4455,
+  "author": "jasonkhoo87",
+  "stars": 29,
+  "url": "https://templates.macrodroid.com/view/4455"
+ },
+ "flow": {
+  "name": "Logs Apps Install/Update/Remove",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DAY_OF_MONTH",
+    "var": "day_of_month"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "READ_MONTH",
+    "var": "month"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "App_Install_Record.txt",
+     "text": "$day_of_month/$month ; $hour:$minute ; Install ; App:$app\n",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "App_Install_Record.txt",
+     "text": "$day_of_month/$month ; $hour:$minute ; Update ; App:$app\n",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "App_Install_Record.txt",
+     "text": "$day_of_month/$month ; $hour:$minute ; Remove ; App:$app\n",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

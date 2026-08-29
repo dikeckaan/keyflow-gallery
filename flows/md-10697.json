@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Check DayNight Time 昼夜チェック"
+  "en": "Check DayNight Time (Day/Night Check)"
  },
  "description": {
   "en": "Trigger: time, time. 5 steps. Adapted from a MacroDroid template by Japanese Translator (#10697, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/10697"
  },
  "flow": {
-  "name": "Check DayNight Time 昼夜チェック",
+  "name": "Check DayNight Time (Day/Night Check)",
   "enabled": false,
   "steps": [
    {
@@ -44,7 +44,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "\n現在時刻：$hour:$minute\n\n変数 DayTime ＝ $DayTime"
+     "text": "\nCurrent time: $hour:$minute\n\nVariable DayTime = $DayTime"
     }
    }
   ],

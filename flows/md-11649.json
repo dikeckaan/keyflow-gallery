@@ -1,0 +1,107 @@
+{
+ "title": {
+  "en": "Earphones notify Connection/Disconnection"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 10 steps. Adapted from a MacroDroid template by AutoBot54 (#11649, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11649,
+  "author": "AutoBot54",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/11649"
+ },
+ "flow": {
+  "name": "Earphones notify Connection/Disconnection",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Earphones Connected"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Earphone Connected"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Earphones Disconnected"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

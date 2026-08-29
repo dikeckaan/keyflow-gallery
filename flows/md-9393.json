@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Chargeur débranché anime sound"
+  "en": "Charger unplugged anime sound"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by rickounette (#9393, 12 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9393"
  },
  "flow": {
-  "name": "Chargeur débranché anime sound",
+  "name": "Charger unplugged anime sound",
   "enabled": false,
   "steps": [
    {

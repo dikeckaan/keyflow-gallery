@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Включение фонарика взмахом телефона🔦📲"
+  "en": "Turn on flashlight by shaking the phone🔦📲"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by AtomMacro (#6293, 9 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6293"
  },
  "flow": {
-  "name": "Включение фонарика взмахом телефона🔦📲",
+  "name": "Turn on flashlight by shaking the phone🔦📲",
   "enabled": false,
   "steps": [
    {

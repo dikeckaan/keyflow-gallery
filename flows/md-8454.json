@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ativar Wi-Fi/Bluetooth 07h"
+  "en": "Enable Wi-Fi/Bluetooth at 07:00"
  },
  "description": {
   "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by adairfolmer (#8454, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8454"
  },
  "flow": {
-  "name": "Ativar Wi-Fi/Bluetooth 07h",
+  "name": "Enable Wi-Fi/Bluetooth at 07:00",
   "enabled": false,
   "steps": [
    {

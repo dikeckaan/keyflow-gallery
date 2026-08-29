@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Maps subir volumen"
+  "en": "Maps raise volume"
  },
  "description": {
   "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by SinAutor (#6759, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6759"
  },
  "flow": {
-  "name": "Maps subir volumen",
+  "name": "Maps raise volume",
   "enabled": false,
   "steps": [
    {

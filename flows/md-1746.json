@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "добро пожаловать"
+  "en": "welcome"
  },
  "description": {
   "en": "Trigger: unlocked. 1 step. Adapted from a MacroDroid template by redne (#1746, 1 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/1746"
  },
  "flow": {
-  "name": "добро пожаловать",
+  "name": "welcome",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Добро пожаловать"
+     "text": "Welcome"
     }
    }
   ],

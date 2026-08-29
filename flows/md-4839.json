@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Agitar ligar lanterna"
+  "en": "Shake to turn on flashlight"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by Edenilson Bastos (#4839, 12 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4839"
  },
  "flow": {
-  "name": "Agitar ligar lanterna",
+  "name": "Shake to turn on flashlight",
   "enabled": false,
   "steps": [
    {

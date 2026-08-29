@@ -1,0 +1,322 @@
+{
+ "title": {
+  "en": "Wave To Pause/Play Music"
+ },
+ "description": {
+  "en": "Trigger: proximity. 42 steps. Adapted from a MacroDroid template by Vinod Acharya (#1388, 204 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1388,
+  "author": "Vinod Acharya",
+  "stars": 204,
+  "url": "https://templates.macrodroid.com/view/1388"
+ },
+ "flow": {
+  "name": "Wave To Pause/Play Music",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Vol_Toggle"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Vol_Toggle + 1"
+    },
+    "var": "Vol_Toggle"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Vol_Toggle",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w6"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "60"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w6",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "375"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Vol_Toggle",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w23"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w23"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w23",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "375"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "60"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Parental control #2 - Stuck in 1 app"
+ },
+ "description": {
+  "en": "Trigger: app background. 4 steps. Adapted from a MacroDroid template by Guillaume B. (#1520, 11 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1520,
+  "author": "Guillaume B.",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/1520"
+ },
+ "flow": {
+  "name": "Parental control #2 - Stuck in 1 app",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Password",
+     "hint": ""
+    },
+    "var": "Password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Password",
+     "op": "!=",
+     "right": "1234"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.gameloft.android.ANMP.GloftGLCL"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Password"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.gameloft.android.ANMP.GloftGLCL"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ТЕЛЕФОН САДИТСЯ АААА!!!"
+  "en": "PHONE IS DYING AAAA!!!"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by TURENAS (#6191, 2 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6191"
  },
  "flow": {
-  "name": "ТЕЛЕФОН САДИТСЯ АААА!!!",
+  "name": "PHONE IS DYING AAAA!!!",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Сука! вставь кабель назад!"
+     "text": "Damn it! plug the cable back in!"
     }
    }
   ],

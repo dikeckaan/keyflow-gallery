@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ЗУ отключено"
+  "en": "Charger disconnected"
  },
  "description": {
   "en": "Trigger: power. 4 steps. Adapted from a MacroDroid template by sapfir1957 (#3727, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3727"
  },
  "flow": {
-  "name": "ЗУ отключено",
+  "name": "Charger disconnected",
   "enabled": false,
   "steps": [
    {

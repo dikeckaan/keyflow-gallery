@@ -35,7 +35,7 @@
     "type": "CONFIRM",
     "params": {
      "title": "🎤",
-     "text": "Opravdu chcete spustit powerAMP"
+     "text": "Do you really want to launch powerAMP"
     },
     "var": "ok"
    },
@@ -63,7 +63,7 @@
     "type": "CONFIRM",
     "params": {
      "title": "🎤",
-     "text": "Opravdu chcete spustit Spotify"
+     "text": "Do you really want to launch Spotify"
     },
     "var": "ok"
    },

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Wifi Bağlantı Durumu"
+  "en": "Wifi Connection Status"
  },
  "description": {
   "en": "Trigger: wifi ssid, network. 5 steps. Adapted from a MacroDroid template by limitsiz (#288, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/288"
  },
  "flow": {
-  "name": "Wifi Bağlantı Durumu",
+  "name": "Wifi Connection Status",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Wifi Bağlandı: $wifi_ssid"
+     "text": "Wifi Connected: $wifi_ssid"
     }
    },
    {
@@ -44,7 +44,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Wi-Fi henüz bağlı değil"
+     "text": "Wi-Fi not connected yet"
     }
    },
    {

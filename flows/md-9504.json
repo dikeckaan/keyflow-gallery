@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ligar lanterna"
+  "en": "Turn on flashlight"
  },
  "description": {
   "en": "Trigger: proximity. 1 step. Adapted from a MacroDroid template by Manassés (#9504, 6 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9504"
  },
  "flow": {
-  "name": "Ligar lanterna",
+  "name": "Turn on flashlight",
   "enabled": false,
   "steps": [
    {

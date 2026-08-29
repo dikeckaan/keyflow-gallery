@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Modo vibración activado y desactivado"
+  "en": "Vibrate mode on and off"
  },
  "description": {
   "en": "Trigger: screen, screen. 4 steps. Adapted from a MacroDroid template by Comglorerate (#11606, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/11606"
  },
  "flow": {
-  "name": "Modo vibración activado y desactivado",
+  "name": "Vibrate mode on and off",
   "enabled": false,
   "steps": [
    {

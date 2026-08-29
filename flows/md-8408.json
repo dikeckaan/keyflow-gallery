@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "App blynk"
+ },
+ "description": {
+  "en": "Trigger: battery above. 3 steps. Adapted from a MacroDroid template by shammi (#8408, 3 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8408,
+  "author": "shammi",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8408"
+ },
+ "flow": {
+  "name": "App blynk",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "540",
+     "y": "717"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "39"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

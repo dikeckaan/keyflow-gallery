@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "画面ON時-明るさ調整"
+  "en": "Screen ON - brightness adjustment"
  },
  "description": {
   "en": "Trigger: screen. 5 steps. Adapted from a MacroDroid template by yagi (#7897, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7897"
  },
  "flow": {
-  "name": "画面ON時-明るさ調整",
+  "name": "Screen ON - brightness adjustment",
   "enabled": false,
   "steps": [
    {

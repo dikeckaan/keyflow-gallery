@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Battery full"
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by Oliconagr (#370, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 370,
+  "author": "Oliconagr",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/370"
+ },
+ "flow": {
+  "name": "Battery full",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery at 100%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ВстряWi-Fi часть 1"
+  "en": "ShakeWi-Fi part 1"
  },
  "description": {
   "en": "Trigger: shake. 4 steps. Adapted from a MacroDroid template by Őľęğôņïķ  (#878, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/878"
  },
  "flow": {
-  "name": "ВстряWi-Fi часть 1",
+  "name": "ShakeWi-Fi part 1",
   "enabled": false,
   "steps": [
    {

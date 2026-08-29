@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Enable CucoTv VPN"
+ },
+ "description": {
+  "en": "Trigger: app background. 1 step. Adapted from a MacroDroid template by SmeetPatil92 (#9101, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9101,
+  "author": "SmeetPatil92",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9101"
+ },
+ "flow": {
+  "name": "Enable CucoTv VPN",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "CucoTv Easy VPN Accessibility",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.app.cucotv"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

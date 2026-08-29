@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ENCENDER la pantalla al voltear el celular BOCA ARRIBA"
+  "en": "TURN ON the screen when the phone is flipped FACE UP"
  },
  "description": {
   "en": "Trigger: flip. 1 step. Adapted from a MacroDroid template by PieroZV777 (#1992, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1992"
  },
  "flow": {
-  "name": "ENCENDER la pantalla al voltear el celular BOCA ARRIBA",
+  "name": "TURN ON the screen when the phone is flipped FACE UP",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "YouTube mobile data only (wifion) 2"
+ },
+ "description": {
+  "en": "Trigger: app background. 4 steps. Adapted from a MacroDroid template by Gevin (#4471, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4471,
+  "author": "Gevin",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4471"
+ },
+ "flow": {
+  "name": "YouTube mobile data only (wifion) 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

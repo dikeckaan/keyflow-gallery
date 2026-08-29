@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Alternar Estado da Lanterna"
+  "en": "Toggle Flashlight State"
  },
  "description": {
   "en": "Trigger: headset. 4 steps. Adapted from a MacroDroid template by GuiSousa135 (#3954, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3954"
  },
  "flow": {
-  "name": "Alternar Estado da Lanterna",
+  "name": "Toggle Flashlight State",
   "enabled": false,
   "steps": [
    {

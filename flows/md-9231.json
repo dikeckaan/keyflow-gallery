@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Horas by Pina"
+  "en": "Time by Pina"
  },
  "description": {
   "en": "Trigger: time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time. 7 steps. Adapted from a MacroDroid template by Joao Banana (#9231, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9231"
  },
  "flow": {
-  "name": "Horas by Pina",
+  "name": "Time by Pina",
   "enabled": false,
   "steps": [
    {
@@ -33,7 +33,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "São : $TC horas"
+     "text": "It is : $TC o'clock"
     }
    },
    {
@@ -57,7 +57,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "São $TC horas"
+     "text": "It is $TC o'clock"
     }
    }
   ],

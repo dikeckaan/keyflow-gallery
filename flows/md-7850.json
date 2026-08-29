@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "AllCharged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by revx (#7850, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7850,
+  "author": "revx",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7850"
+ },
+ "flow": {
+  "name": "AllCharged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "The Battery is fully charged "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

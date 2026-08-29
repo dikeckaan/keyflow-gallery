@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Bip Mezza Ora Domen"
+  "en": "Half-Hour Beep Domen"
  },
  "description": {
   "en": "Trigger: time, interval. 11 steps. Adapted from a MacroDroid template by raimea (#2457, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2457"
  },
  "flow": {
-  "name": "Bip Mezza Ora Domen",
+  "name": "Half-Hour Beep Domen",
   "enabled": false,
   "steps": [
    {

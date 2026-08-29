@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Automatic AutoRotation ON / OFF"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by infinity-taka (#11411, 2 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11411,
+  "author": "infinity-taka",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/11411"
+ },
+ "flow": {
+  "name": "Automatic AutoRotation ON / OFF",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.maps,com.google.android.youtube,com.android.gallery3d,org.videolan.vlc,com.android.chrome"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.maps,com.google.android.youtube,com.android.gallery3d,org.videolan.vlc,com.android.chrome"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

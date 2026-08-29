@@ -1,0 +1,237 @@
+{
+ "title": {
+  "en": "pause 0 vol"
+ },
+ "description": {
+  "en": "Trigger: key. 28 steps. Adapted from a MacroDroid template by mttmela (#10302, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10302,
+  "author": "mttmela",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/10302"
+ },
+ "flow": {
+  "name": "pause 0 vol",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.spotify.music"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.spotify.music"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.vanced.android.youtube"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.vanced.android.youtube"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

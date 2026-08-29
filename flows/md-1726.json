@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Taschenlampe"
+  "en": "Flashlight"
  },
  "description": {
   "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by JürgenK (#1726, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1726"
  },
  "flow": {
-  "name": "Taschenlampe",
+  "name": "Flashlight",
   "enabled": false,
   "steps": [
    {

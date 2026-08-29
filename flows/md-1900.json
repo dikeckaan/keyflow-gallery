@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Auto Rotate On for Certain Apps"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by MacroMaker (#1900, 48 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1900,
+  "author": "MacroMaker",
+  "stars": 48,
+  "url": "https://templates.macrodroid.com/view/1900"
+ },
+ "flow": {
+  "name": "Auto Rotate On for Certain Apps",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.photos,com.google.android.GoogleCamera,com.google.android.youtube"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.photos,com.google.android.GoogleCamera,com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

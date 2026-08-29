@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Peso ideal ❔"
+  "en": "Ideal weight ❔"
  },
  "description": {
   "en": "Trigger: manual. 16 steps. Adapted from a MacroDroid template by Eduardo R. Silva (#7425, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7425"
  },
  "flow": {
-  "name": "Peso ideal ❔",
+  "name": "Ideal weight ❔",
   "enabled": false,
   "steps": [
    {
@@ -29,7 +29,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "Altura",
+     "title": "Height",
      "hint": ""
     },
     "var": "Altura"
@@ -44,7 +44,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "Nome",
+     "title": "Name",
      "hint": ""
     },
     "var": "Nome"
@@ -59,7 +59,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "Escolha",
+     "title": "Choose",
      "hint": ""
     },
     "var": "Escolha"

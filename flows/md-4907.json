@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "No LED when charging [root needed]"
+ },
+ "description": {
+  "en": "Trigger: power, power. 4 steps. Adapted from a MacroDroid template by Sciamano (#4907, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4907,
+  "author": "Sciamano",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4907"
+ },
+ "flow": {
+  "name": "No LED when charging [root needed]",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "chmod 644 /sys/class/leds/red/brightness\necho 0 > /sys/class/leds/red/brightness\nchmod 444 /sys/class/leds/red/brightness"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "chmod 644 /sys/class/leds/red/brightness\necho 0 > /sys/class/leds/red/brightness"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

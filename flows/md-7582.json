@@ -1,0 +1,135 @@
+{
+ "title": {
+  "en": "Compass"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 15 steps. Adapted from a MacroDroid template by Nur Ikhsan (#7582, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7582,
+  "author": "Nur Ikhsan",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7582"
+ },
+ "flow": {
+  "name": "Compass",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "950",
+     "y": "650"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Jarak Rp100000"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "800",
+     "y": "715"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Beli"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Ya"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.cpyn.indone102,com.cpyn.indone101,com.cpyn.indone103,com.cpyn.indonesia"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

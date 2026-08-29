@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Включение Bluetooth в режиме полёта"
+  "en": "Turn on Bluetooth in airplane mode"
  },
  "description": {
   "en": "Trigger: boot, boot, airplane. 1 step. Adapted from a MacroDroid template by Rider (#8437, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8437"
  },
  "flow": {
-  "name": "Включение Bluetooth в режиме полёта",
+  "name": "Turn on Bluetooth in airplane mode",
   "enabled": false,
   "steps": [
    {

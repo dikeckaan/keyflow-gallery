@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Şarj bildirimi"
+  "en": "Charging notification"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Ahmet c. (#6265, 13 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6265"
  },
  "flow": {
-  "name": "Şarj bildirimi",
+  "name": "Charging notification",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "şarj, $battery"
+     "text": "charge, $battery"
     }
    }
   ],

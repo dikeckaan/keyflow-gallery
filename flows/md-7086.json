@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "A float button that adjusts the volume only when you open Yo"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Tomons (#7086, 9 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7086,
+  "author": "Tomons",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/7086"
+ },
+ "flow": {
+  "name": "A float button that adjusts the volume only when you open Yo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Youtubeや音楽アプリを開いたときにだけ音量を調整するフロートボタンが登場!①（②のマクロも共にダウンロードすることが必須です。）＃ ⚠注意 ＃ You tube を開いている時以外はこのマクロは無効の状態になっているはずです。",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Youtubeや音楽アプリを開いたときにだけ音量を調整するフロートボタンが登場!①（②のマクロも共にダウンロードすることが必須です。）＃ ⚠注意 ＃ You tube を開いている時以外はこのマクロは無効の状態になっているはずです。",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube,jp.linecorp.linemusic.android"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.youtube,jp.linecorp.linemusic.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

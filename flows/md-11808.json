@@ -1,0 +1,163 @@
+{
+ "title": {
+  "en": "Alarm with NFC captcha"
+ },
+ "description": {
+  "en": "Trigger: time, nfc tag. 17 steps. Adapted from a MacroDroid template by Fredomnom (#11808, 61 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11808,
+  "author": "Fredomnom",
+  "stars": 61,
+  "url": "https://templates.macrodroid.com/view/11808"
+ },
+ "flow": {
+  "name": "Alarm with NFC captcha",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "ringing"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w3"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ringing",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w3"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w3",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Scan NFC-Tag to stop Ringing!"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NFC_TAG"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "ringing"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Alarm succesfully stopped!"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "06:10",
+    "days": 62
+   },
+   {
+    "type": "NFC_TAG",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

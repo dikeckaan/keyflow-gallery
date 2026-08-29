@@ -1,0 +1,105 @@
+{
+ "title": {
+  "en": "Max brightness for pictures 🔆"
+ },
+ "description": {
+  "en": "Trigger: app foreground, unlocked, app background. 11 steps. Adapted from a MacroDroid template by W!lloO (#3436, 22 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3436,
+  "author": "W!lloO",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/3436"
+ },
+ "flow": {
+  "name": "Max brightness for pictures 🔆",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "🔆"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$brightness%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sonyericsson.android.camera,com.sonyericsson.album"
+   },
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.sonyericsson.android.camera,com.sonyericsson.album"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

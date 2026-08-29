@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "☑️Выбери значок MacroDroid☑️ v2"
+  "en": "☑️Choose a MacroDroid icon☑️ v2"
  },
  "description": {
   "en": "Trigger: shortcut. 13 steps. Adapted from a MacroDroid template by NikWonder (#9880, 1 stars)."
@@ -16,14 +16,14 @@
   "url": "https://templates.macrodroid.com/view/9880"
  },
  "flow": {
-  "name": "☑️Выбери значок MacroDroid☑️ v2",
+  "name": "☑️Choose a MacroDroid icon☑️ v2",
   "enabled": false,
   "steps": [
    {
     "type": "CONFIRM",
     "params": {
-     "title": "MacroDroid иконка",
-     "text": "Оригинальная MacroDroid иконка"
+     "title": "MacroDroid icon",
+     "text": "Original MacroDroid icon"
     },
     "var": "ok"
    },
@@ -41,8 +41,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "MacroDroid иконка",
-     "text": "Микрофон иконка"
+     "title": "MacroDroid icon",
+     "text": "Microphone icon"
     },
     "var": "ok"
    },
@@ -60,8 +60,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "MacroDroid иконка",
-     "text": "Иконка медиа-кнопки"
+     "title": "MacroDroid icon",
+     "text": "Media button icon"
     },
     "var": "ok"
    },
@@ -79,8 +79,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "MacroDroid иконка",
-     "text": "Пустая иконка"
+     "title": "MacroDroid icon",
+     "text": "Blank icon"
     },
     "var": "ok"
    },
@@ -98,7 +98,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Скоро будет больше иконок!"
+     "text": "More icons coming soon!"
     }
    },
    {

@@ -1,0 +1,580 @@
+{
+ "title": {
+  "en": "Battery percentage and temperature"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery above, battery above, battery above, battery above, battery above, battery above, battery above, battery above, battery above, interval. 54 steps. Adapted from a MacroDroid template by Wenderson Paz (#6280, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6280,
+  "author": "Wenderson Paz",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/6280"
+ },
+ "flow": {
+  "name": "Battery percentage and temperature",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "The battery level is $battery%, while the temperature is $battery_temp degrees Celsius."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery%"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3100"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery_temp°C"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or21"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or21",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "The battery level is $battery%, while the temperature is $battery_temp degrees Celsius. Please connect the charger."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery%"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3400"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery_temp°C"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Connect the charger"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "INTERVAL"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "The battery level is 100%, while the temperature is $battery_temp degrees Celsius. Please unplug the charger."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery%"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3400"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery_temp°C"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Disconnect the charger"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "70"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "9"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "8"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "7"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "6"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "4"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "3"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "2"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "1"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "0"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "70"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "90"
+   },
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

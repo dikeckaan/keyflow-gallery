@@ -1,0 +1,89 @@
+{
+ "title": {
+  "en": "App Notifications"
+ },
+ "description": {
+  "en": "Trigger: notification. 8 steps. Adapted from a MacroDroid template by Vens (#5886, 4 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5886,
+  "author": "Vens",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5886"
+ },
+ "flow": {
+  "name": "App Notifications",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.camelgames.superking"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

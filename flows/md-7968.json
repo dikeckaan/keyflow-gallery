@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "Screen lock"
+ },
+ "description": {
+  "en": "Trigger: flip. 7 steps. Adapted from a MacroDroid template by Lucky34 (#7968, 29 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7968,
+  "author": "Lucky34",
+  "stars": 29,
+  "url": "https://templates.macrodroid.com/view/7968"
+ },
+ "flow": {
+  "name": "Screen lock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "FLIP"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Fully Charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 7 steps. Adapted from a MacroDroid template by Sanjeev (#1674, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1674,
+  "author": "Sanjeev",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1674"
+ },
+ "flow": {
+  "name": "Fully Charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🔋 at %100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery is at 100 % Charge."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Please unplug charger"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Please Unplug Charger"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

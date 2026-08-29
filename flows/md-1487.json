@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Battery Saving"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery above. 2 steps. Adapted from a MacroDroid template by Mustapha Seven (#1487, 4 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1487,
+  "author": "Mustapha Seven",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1487"
+ },
+ "flow": {
+  "name": "Battery Saving",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Pay attention to the level of the phone battery, please! "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

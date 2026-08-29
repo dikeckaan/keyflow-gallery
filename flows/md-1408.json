@@ -1,0 +1,215 @@
+{
+ "title": {
+  "en": "StarLine car alarm notification read-aloud"
+ },
+ "description": {
+  "en": "Trigger: notification, notification, notification, notification. 24 steps. Adapted from a MacroDroid template by edw☭rdtich (#1408, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1408,
+  "author": "edw☭rdtich",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1408"
+ },
+ "flow": {
+  "name": "StarLine car alarm notification read-aloud",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$StarLine"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$StarLine"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$StarLine"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "StarLine"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$StarLine"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Поставлен"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Снят"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Запущен"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Остановлен"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

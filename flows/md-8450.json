@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Fone conectado"
+  "en": "Headphones connected"
  },
  "description": {
   "en": "Trigger: headset. 1 step. Adapted from a MacroDroid template by Guui ギエルメ (#8450, 5 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8450"
  },
  "flow": {
-  "name": "Fone conectado",
+  "name": "Headphones connected",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Fone conectado"
+     "text": "Headphones connected"
     }
    }
   ],

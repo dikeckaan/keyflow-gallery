@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Leggi messaggio"
+  "en": "Read message"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by Nan (#421, 153 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/421"
  },
  "flow": {
-  "name": "Leggi messaggio",
+  "name": "Read message",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Completely Charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by Mustapha Seven (#2018, 29 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2018,
+  "author": "Mustapha Seven",
+  "stars": 29,
+  "url": "https://templates.macrodroid.com/view/2018"
+ },
+ "flow": {
+  "name": "Completely Charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Unplug the charger, please! "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

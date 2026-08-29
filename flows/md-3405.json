@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Mode Nuit"
+  "en": "Night Mode"
  },
  "description": {
   "en": "Trigger: time. 10 steps. Adapted from a MacroDroid template by XAndrew (#3405, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3405"
  },
  "flow": {
-  "name": "Mode Nuit",
+  "name": "Night Mode",
   "enabled": false,
   "steps": [
    {

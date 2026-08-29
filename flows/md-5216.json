@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Notification"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 6 steps. Adapted from a MacroDroid template by Lucassto (#5216, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5216,
+  "author": "Lucassto",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5216"
+ },
+ "flow": {
+  "name": "Notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Message received"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Message removed"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,280 @@
+{
+ "title": {
+  "en": "Focus mode"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 34 steps. Adapted from a MacroDroid template by Golem64 (#10304, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10304,
+  "author": "Golem64",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/10304"
+ },
+ "flow": {
+  "name": "Focus mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "time",
+     "hint": ""
+    },
+    "var": "time"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Attention !",
+     "text": "Your phone will be locked during the focus time. Continue anyway?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "peek"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "peeking"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Timer",
+     "action": "reset"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Timer",
+     "action": "start"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Focus mode",
+     "text": "Your phone is currently disabled to help you concentrate"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w11"
+   },
+   {
+    "type": "READ_STOPWATCH",
+    "params": {
+     "name": "Timer"
+    },
+    "var": "sw"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$sw",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w11"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w11",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$peeking",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$peek + 1"
+    },
+    "var": "peek"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "peeking"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$peeking",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "peeking"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$unlocks + 1"
+    },
+    "var": "unlocks"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Timer",
+     "action": "stop"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Focus session finished",
+     "text": "You looked at your phone $peek times"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

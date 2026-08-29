@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "Wifi conn post actions"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid, network. 6 steps. Adapted from a MacroDroid template by VencDee (#2571, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2571,
+  "author": "VencDee",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2571"
+ },
+ "flow": {
+  "name": "Wifi conn post actions",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "MD",
+     "text": "WiFi conn post actions"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Any Network"
+   },
+   {
+    "type": "NETWORK",
+    "param": "mobile"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

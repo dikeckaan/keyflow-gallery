@@ -1,0 +1,108 @@
+{
+ "title": {
+  "en": "Delete App"
+ },
+ "description": {
+  "en": "Trigger: shake. 11 steps. Adapted from a MacroDroid template by Nur Ikhsan (#7585, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7585,
+  "author": "Nur Ikhsan",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7585"
+ },
+ "flow": {
+  "name": "Delete App",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHAKE"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "ELEVEN"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Uninstal"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Oke"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

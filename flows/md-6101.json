@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Kitap okuma"
+  "en": "Book reading"
  },
  "description": {
   "en": "Trigger: time. 11 steps. Adapted from a MacroDroid template by irsoy (#6101, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6101"
  },
  "flow": {
-  "name": "Kitap okuma",
+  "name": "Book reading",
   "enabled": false,
   "steps": [
    {
@@ -55,13 +55,13 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Kitap okuma zamanı"
+     "text": "Time to read a book"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "iyi geceler"
+     "text": "good night"
     }
    },
    {

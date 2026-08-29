@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Close leboncoin ads (LBC)"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by Mister Antor (#3704, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3704,
+  "author": "Mister Antor",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3704"
+ },
+ "flow": {
+  "name": "Close leboncoin ads (LBC)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Interstitial close button"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "fr.leboncoin"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,105 @@
+{
+ "title": {
+  "en": "Part 1 of 5"
+ },
+ "description": {
+  "en": "Trigger: variable, unlocked, screen, app foreground. 8 steps. Adapted from a MacroDroid template by Dylanb (#5015, 4 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5015,
+  "author": "Dylanb",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5015"
+ },
+ "flow": {
+  "name": "Part 1 of 5",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Guard",
+     "text": "Phone Locked"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "VARIABLE",
+    "param": "locked"
+   },
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sec.android.app.myfiles,com.samsung.android.messaging,com.samsung.vvm.se,com.myapis.net,com.sec.android.app.camera,com.chipotle.ordering,ru.YlWeRbFE.IdgNBLial,com.samsung.android.lool,com.samsung.android.app.spage,com.tracfone.wifiutility2,com.tracfone.generic.mysites,com.besome.sketch,com.phonephreak.automatictapping,com.android.vending,com.samsung.android.game.gamehome,com.google.android.apps.nbu.files,com.android.chrome,com.google.android.apps.photos,com.llamalab.automate,com.app.hider.master.pro,com.sec.android.app.clockpackage,com.notdoppler.earntodie2,com.google.android.youtube,com.supercell.clashroyale,com.discord,com.netflix.mediaclient,com.google.android.apps.maps,com.google.android.apps.tachyon,com.samsung.android.dialer,com.spotify.music,com.fluffyfairygames.idleminertycoon,com.stuff.todo,com.arlosoft.macrodroid,com.tracfone.preload.accountservices,com.samsung.android.email.provider,ru.iiec.pydroid3,com.google.android.play.games,com.sec.android.app.sbrowser,com.handmark.expressweather,com.facebook.orca,com.tracfone.preload.customerservices,com.sec.android.app.samsungapps,com.samsung.android.calendar,com.ea.game.simcitymobile_row,com.habby.archero,com.samsung.android.contacts,com.android.traceur,com.google.android.gm,com.sec.android.gallery3d,com.samsung.accessibility,com.google.android.apps.authenticator2,com.samsung.android.app.watchmanagerstub,com.android.settings"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

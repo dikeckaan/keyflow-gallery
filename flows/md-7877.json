@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Notificação"
+  "en": "Notification"
  },
  "description": {
   "en": "Trigger: screen. 87 steps. Adapted from a MacroDroid template by letycia (#7877, 6 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/7877"
  },
  "flow": {
-  "name": "Notificação",
+  "name": "Notification",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Pare de ter medo do que pode dar errado.💬"
+     "text": "Stop being afraid of what could go wrong.💬"
     }
    },
    {
@@ -34,7 +34,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "💬E se empolgue pelo que pode dar certo.💭🌇"
+     "text": "💬And get excited about what can go right.💭🌇"
     }
    },
    {
@@ -64,13 +64,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "E a cada luta um aprendizado.💫"
+     "text": "And with every struggle, a lesson.💫"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Sou mais forte do que penso.🌇"
+     "text": "I am stronger than I think.🌇"
     }
    },
    {
@@ -82,19 +82,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "E serei mais feliz do que imagino.💭🌇🎡"
+     "text": "And I'll be happier than I imagine.💭🌇🎡"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "A meta é ser melhor que ontem.💭🌇🎡"
+     "text": "The goal is to be better than yesterday.💭🌇🎡"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Deus nunca disse que ia ser fácil.💬"
+     "text": "God never said it would be easy.💬"
     }
    },
    {
@@ -106,19 +106,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Ele disse que valeria a pena!💭♥️"
+     "text": "He said it would be worth it!💭♥️"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Não aceite ser o mesmo que você foi ontem.💭🌌"
+     "text": "Don't settle for being the same as you were yesterday.💭🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "A única coisa que cai do céu é chuva.🌧🌇"
+     "text": "The only thing that falls from the sky is rain.🌧🌇"
     }
    },
    {
@@ -130,13 +130,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "O resto é luta!💭🌇"
+     "text": "The rest is struggle!💭🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Nunca desista do seu sonho só por causa💬"
+     "text": "Never give up on your dream just because💬"
     }
    },
    {
@@ -148,7 +148,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "...do tempo que vai levar para realizá-lo.🌌🎡💭"
+     "text": "...of the time it will take to make it happen.🌌🎡💭"
     }
    },
    {
@@ -160,13 +160,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "O tempo vai passar de qualquer forma.⏳🌇"
+     "text": "Time will pass anyway.⏳🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Enche o peito de coragem e sai pra matar um leão por dia.🦁🌇"
+     "text": "Fill your chest with courage and go slay a lion a day.🦁🌇"
     }
    },
    {
@@ -178,13 +178,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Se você conseguir agradece porquê os leões estão extintos.🦁🛸🌌"
+     "text": "If you make it, be thankful, because the lions are extinct.🦁🛸🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Acorde cedo todos os dias porquê💬"
+     "text": "Wake up early every day because💬"
     }
    },
    {
@@ -196,13 +196,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "...os sonhos que você tem se não vai realizá dormindo.🥱💭🛸"
+     "text": "...the dreams you have won't come true while you're sleeping.🥱💭🛸"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Não espere que as coisas aconteçam.💭👽"
+     "text": "Don't wait for things to happen.💭👽"
     }
    },
    {
@@ -214,19 +214,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "faça acontecer.🪐🌇"
+     "text": "make it happen.🪐🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Vai acontecer. Porquê eu vou fazer acontecer!🪐🌇🛸"
+     "text": "It will happen. Because I will make it happen!🪐🌇🛸"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Não treine até acertar.💭🌌"
+     "text": "Don't practice until you get it right.💭🌌"
     }
    },
    {
@@ -238,19 +238,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Treine até que seja impossível errar.🛸🌌"
+     "text": "Train until it's impossible to fail.🛸🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Ainda é muito cedo pra ser tarde demais.💭🌇"
+     "text": "It's still too early to be too late.💭🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Nada é impossível.🛸"
+     "text": "Nothing is impossible.🛸"
     }
    },
    {
@@ -262,7 +262,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Tem que acreditar.🌌"
+     "text": "You have to believe.🌌"
     }
    },
    {
@@ -274,7 +274,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Ouse Fazer.🌌🛸"
+     "text": "Dare to Do.🌌🛸"
     }
    },
    {
@@ -286,19 +286,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Ouse sonhar.💭🎡🌌"
+     "text": "Dare to dream.💭🎡🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Utilize seu tempo⏳ para fazer algo produtivo.🛸👽🌌"
+     "text": "Use your time⏳ to do something productive.🛸👽🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Você tem duas escolhas fazer agora, ou se arrepender depois.💭🌌"
+     "text": "You have two choices: do it now, or regret it later.💭🌌"
     }
    },
    {
@@ -310,13 +310,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Eai vai escolher qual?🤷🏽‍♀️💭🌇"
+     "text": "So, which one will you choose?🤷🏽‍♀️💭🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Que o dia comece bem!🎡♥️"
+     "text": "May the day start well!🎡♥️"
     }
    },
    {
@@ -328,25 +328,25 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "E termine melhor!🌌🛸♥️"
+     "text": "And finish better!🌌🛸♥️"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "não deixe seus sonhos serem apenas sonhos!💭🌌🛸"
+     "text": "don't let your dreams be just dreams!💭🌌🛸"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Não deixe para amanhã o que você pode fazer hoje.💭🛸🌌"
+     "text": "Don't leave for tomorrow what you can do today.💭🛸🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "A única forma de alcançar o impossível 💬👽🌌"
+     "text": "The only way to achieve the impossible 💬👽🌌"
     }
    },
    {
@@ -358,13 +358,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "É acreditando que é possível.💭🌌🛸"
+     "text": "It's by believing it's possible.💭🌌🛸"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ser se quiser ser.💭🌇🪐"
+     "text": "be, if you want to be.💭🌇🪐"
     }
    },
    {
@@ -376,7 +376,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Não importa o que esteja por vir.💬🌇"
+     "text": "No matter what's coming.💬🌇"
     }
    },
    {
@@ -388,7 +388,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Acredite em você.💭🎡🌌"
+     "text": "Believe in yourself.💭🎡🌌"
     }
    },
    {
@@ -406,19 +406,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "A cada dia uma Vitória.🌌"
+     "text": "Every day a victory.🌌"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "insista, persista e não desista.🎡🌌♥️"
+     "text": "insist, persist and never give up.🎡🌌♥️"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "O que você escolhe fazer hoje💬"
+     "text": "What do you choose to do today💬"
     }
    },
    {
@@ -430,19 +430,19 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Tem o poder de mudar seu amanhã.💭🎡🌇"
+     "text": "You have the power to change your tomorrow.💭🎡🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "A tempo de fazer acontecer!💭🌇🪐"
+     "text": "Still time to make it happen!💭🌇🪐"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Você quer?💭🌇"
+     "text": "Do you want it?💭🌇"
     }
    },
    {
@@ -454,7 +454,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Então faça acontecer!🌇🪐"
+     "text": "So make it happen!🌇🪐"
     }
    },
    {
@@ -466,13 +466,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Porque a única coisa que cai do céu é chuva.💭🌧🌇🎡"
+     "text": "Because the only thing that falls from the sky is rain.💭🌧🌇🎡"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "É você contra você.💭🌇"
+     "text": "It's you against you.💭🌇"
     }
    },
    {
@@ -484,13 +484,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Sempre foi.🌇"
+     "text": "It always was.🌇"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Todo pensamento positivo💬"
+     "text": "Every positive thought💬"
     }
    },
    {
@@ -502,13 +502,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Te impulsiona na direção certa.💭🌇♥️"
+     "text": "It pushes you in the right direction.💭🌇♥️"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Sempre pensando nos meus objetivos.💭"
+     "text": "Always thinking about my goals.💭"
     }
    },
    {
@@ -520,13 +520,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "E correndo atrás🌇♥️"
+     "text": "And chasing after it🌇♥️"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Você só irá conquistar o que deseja💬🌇"
+     "text": "You will only achieve what you desire💬🌇"
     }
    },
    {
@@ -538,7 +538,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Quando você se esforçar para isso.💭🌇"
+     "text": "When you put in the effort for it.💭🌇"
     }
    }
   ],

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Pega xereta"
+  "en": "Catch the snoop"
  },
  "description": {
   "en": "Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by harleyee (#9648, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9648"
  },
  "flow": {
-  "name": "Pega xereta",
+  "name": "Catch the snoop",
   "enabled": false,
   "steps": [
    {

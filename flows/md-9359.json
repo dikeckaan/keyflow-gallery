@@ -1,0 +1,178 @@
+{
+ "title": {
+  "en": "Prevent volume change if locked"
+ },
+ "description": {
+  "en": "Trigger: screen, key, key. 18 steps. Adapted from a MacroDroid template by FrameXX (#9359, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9359,
+  "author": "FrameXX",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9359"
+ },
+ "flow": {
+  "name": "Prevent volume change if locked",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or0"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or0",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w9"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$originalVolume",
+     "op": "!=",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w9"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w9",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "originalVolume"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   },
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

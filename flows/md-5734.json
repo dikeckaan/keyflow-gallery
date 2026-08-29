@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "打开手电筒"
+  "en": "Turn on flashlight"
  },
  "description": {
   "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by sansen (#5734, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5734"
  },
  "flow": {
-  "name": "打开手电筒",
+  "name": "Turn on flashlight",
   "enabled": false,
   "steps": [
    {

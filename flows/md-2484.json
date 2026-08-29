@@ -1,0 +1,188 @@
+{
+ "title": {
+  "en": "Flashlight torch shake pro"
+ },
+ "description": {
+  "en": "Trigger: shake. 23 steps. Adapted from a MacroDroid template by Vieites (#2484, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2484,
+  "author": "Vieites",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2484"
+ },
+ "flow": {
+  "name": "Flashlight torch shake pro",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "10"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Torch",
+     "action": "reset"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Torch",
+     "action": "start"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "A"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w7"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Torch",
+     "op": "<",
+     "right": "15"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w7"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w7",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "A"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "Torch",
+     "action": "reset"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

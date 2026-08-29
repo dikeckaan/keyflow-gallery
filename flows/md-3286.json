@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "Camera buttons 📷⚪ : On/Off 1/2"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by W!lloO (#3286, 3 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3286,
+  "author": "W!lloO",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3286"
+ },
+ "flow": {
+  "name": "Camera buttons 📷⚪ : On/Off 1/2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Camera buttons 📷⚪ : Floating buttons 2/2",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Camera buttons 📷⚪ : Floating buttons 2/2",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sonyericsson.android.camera"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.sonyericsson.android.camera"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

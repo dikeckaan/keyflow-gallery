@@ -1,0 +1,158 @@
+{
+ "title": {
+  "en": "StarLine car alarm notification read-aloud version 2"
+ },
+ "description": {
+  "en": "Trigger: notification, notification, notification, notification, notification. 13 steps. Adapted from a MacroDroid template by edw☭rdtich (#2587, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2587,
+  "author": "edw☭rdtich",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2587"
+ },
+ "flow": {
+  "name": "StarLine car alarm notification read-aloud version 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or6",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Охрана отключена"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Двигатель остановлен"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Двигатель заведен"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Дистанционный запуск"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ru.starline|Включена"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

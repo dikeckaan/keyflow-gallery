@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Battery fully charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 7 steps. Adapted from a MacroDroid template by Abolfazl7 (#1698, 0 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1698,
+  "author": "Abolfazl7",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1698"
+ },
+ "flow": {
+  "name": "Battery fully charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "The battery is fully charged."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

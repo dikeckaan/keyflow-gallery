@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Donate! Пожертвовать"
+  "en": "Donate!"
  },
  "description": {
   "en": "Trigger: shortcut. 1 step. Adapted from a MacroDroid template by Brothers Mobile (#4949, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4949"
  },
  "flow": {
-  "name": "Donate! Пожертвовать",
+  "name": "Donate!",
   "enabled": false,
   "steps": [
    {

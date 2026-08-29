@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Whatsapp messaggi"
+  "en": "Whatsapp messages"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by Defender (#148, 21 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/148"
  },
  "flow": {
-  "name": "Whatsapp messaggi",
+  "name": "Whatsapp messages",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Musica al instante"
+  "en": "Instant music"
  },
  "description": {
   "en": "Trigger: headset. 10 steps. Adapted from a MacroDroid template by Enmanuel (#7261, 7 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7261"
  },
  "flow": {
-  "name": "Musica al instante",
+  "name": "Instant music",
   "enabled": false,
   "steps": [
    {

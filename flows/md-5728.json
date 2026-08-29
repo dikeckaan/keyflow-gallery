@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Lock Screen Variable"
+ },
+ "description": {
+  "en": "Trigger: unlocked, screen. 4 steps. Adapted from a MacroDroid template by Henrianto (#5728, 3 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5728,
+  "author": "Henrianto",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5728"
+ },
+ "flow": {
+  "name": "Lock Screen Variable",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Lock Screen"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Lock Screen"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

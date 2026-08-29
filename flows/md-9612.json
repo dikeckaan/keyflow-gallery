@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "コピーした内容でTwitter検索"
+  "en": "Search Twitter with copied text"
  },
  "description": {
   "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by Dango (#9612, 6 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9612"
  },
  "flow": {
-  "name": "コピーした内容でTwitter検索",
+  "name": "Search Twitter with copied text",
   "enabled": false,
   "steps": [
    {

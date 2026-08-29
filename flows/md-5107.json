@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ekranı döndür galeride"
+  "en": "rotate screen in gallery"
  },
  "description": {
   "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by viski (#5107, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5107"
  },
  "flow": {
-  "name": "ekranı döndür galeride",
+  "name": "rotate screen in gallery",
   "enabled": false,
   "steps": [
    {

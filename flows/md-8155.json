@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Charge"
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by Zubr68 (#8155, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8155,
+  "author": "Zubr68",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8155"
+ },
+ "flow": {
+  "name": "Charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Slava, that's enough for me. Thanks. Unplug the charger."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "89"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

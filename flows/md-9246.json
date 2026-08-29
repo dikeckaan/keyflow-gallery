@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "DND on Watching Netflix"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Vinod Rama (#9246, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9246,
+  "author": "Vinod Rama",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9246"
+ },
+ "flow": {
+  "name": "DND on Watching Netflix",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.netflix.mediaclient"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.netflix.mediaclient"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

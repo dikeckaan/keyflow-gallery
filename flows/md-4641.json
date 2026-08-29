@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "使用谷歌复制翻译"
+  "en": "Translate copied text with Google"
  },
  "description": {
   "en": "Trigger: manual. 1 step. Adapted from a MacroDroid template by Honest Life (#4641, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4641"
  },
  "flow": {
-  "name": "使用谷歌复制翻译",
+  "name": "Translate copied text with Google",
   "enabled": false,
   "steps": [
    {

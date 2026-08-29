@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Laderückmeldung"
+  "en": "Charging feedback"
  },
  "description": {
   "en": "Trigger: power. 10 steps. Adapted from a MacroDroid template by droidboy (#7144, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7144"
  },
  "flow": {
-  "name": "Laderückmeldung",
+  "name": "Charging feedback",
   "enabled": false,
   "steps": [
    {
@@ -35,49 +35,49 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Danke, ich war schon am verhungern. "
+     "text": "Thanks, I was starving. "
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Wurde auch Zeit, hab vielen Dank."
+     "text": "About time, thank you very much."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Danke, ich bin ganz schön geschlaucht."
+     "text": "Thanks, I'm pretty worn out."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Danke, die Ruhe wird mir gut tun "
+     "text": "Thanks, the rest will do me good "
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Super, nur ein kleines Nickerchen, dann bin ich wieder fit."
+     "text": "Great, just a little nap and I'll be back in shape."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Okay, lass mich eben verschnaufen."
+     "text": "Okay, let me catch my breath for a moment."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Ein kleiner Snack und ich bin wieder voll da."
+     "text": "A quick snack and I'll be right back."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Nicht der Rede wert, aber ich esse kurz was."
+     "text": "Nothing worth mentioning, but I'm grabbing a quick bite."
     }
    }
   ],

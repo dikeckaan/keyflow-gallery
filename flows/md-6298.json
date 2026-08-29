@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "При понижении батареи до 30% произносится текст."
+  "en": "When the battery drops to 30%, text is spoken."
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by AtomMacro (#6298, 39 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6298"
  },
  "flow": {
-  "name": "При понижении батареи до 30% произносится текст.",
+  "name": "When the battery drops to 30%, text is spoken.",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Я кушать хочу."
+     "text": "I'm hungry."
     }
    }
   ],

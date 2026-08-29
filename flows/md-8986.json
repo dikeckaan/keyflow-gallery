@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "On /off carregamento rápido"
+  "en": "Fast charging on/off"
  },
  "description": {
   "en": "Trigger: shortcut. 13 steps. Adapted from a MacroDroid template by MLeitao (#8986, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8986"
  },
  "flow": {
-  "name": "On /off carregamento rápido",
+  "name": "Fast charging on/off",
   "enabled": false,
   "steps": [
    {

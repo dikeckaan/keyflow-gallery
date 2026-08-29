@@ -1,0 +1,160 @@
+{
+ "title": {
+  "en": "[Advanced] Spotify with Bluetooth Headset(adjust your headse"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth, unlocked. 17 steps. Adapted from a MacroDroid template by berkdo (#1240, 4 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1240,
+  "author": "berkdo",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1240"
+ },
+ "flow": {
+  "name": "[Advanced] Spotify with Bluetooth Headset(adjust your headse",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Play"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "SuccesfulStart"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "connected"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$SuccesfulStart",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Play"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "SuccesfulStart"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "SuccesfulStart"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "connected"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:SoundBuds Flow"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:SoundBuds Flow"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

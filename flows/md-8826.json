@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "BATTERY 100% CHARGED"
+ },
+ "description": {
+  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by lzneco (#8826, 7 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8826,
+  "author": "lzneco",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/8826"
+ },
+ "flow": {
+  "name": "BATTERY 100% CHARGED",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery 100% charged, please disconnect the charger to avoid damaging it. "
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "15"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

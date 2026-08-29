@@ -1,0 +1,113 @@
+{
+ "title": {
+  "en": "Mute ringer, alarm and notifications while phone is in hand"
+ },
+ "description": {
+  "en": "Trigger: unlocked, screen. 11 steps. Adapted from a MacroDroid template by Serino (#5979, 42 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5979,
+  "author": "Serino",
+  "stars": 42,
+  "url": "https://templates.macrodroid.com/view/5979"
+ },
+ "flow": {
+  "name": "Mute ringer, alarm and notifications while phone is in hand",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "off"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Used"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Used"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

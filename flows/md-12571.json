@@ -31,7 +31,7 @@
     "type": "CONFIRM",
     "params": {
      "title": "Guard",
-     "text": "Du bist leider noch zu jung komme mit 18 wieder"
+     "text": "Sorry, you're still too young, come back when you're 18"
     },
     "var": "ok"
    },
@@ -73,7 +73,7 @@
     "type": "CONFIRM",
     "params": {
      "title": "Dating App",
-     "text": "Du bist leider noch zu jung "
+     "text": "Sorry, you're still too young "
     },
     "var": "ok"
    },
@@ -99,7 +99,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "Menü",
+     "title": "Menu",
      "hint": ""
     },
     "var": "Menü"

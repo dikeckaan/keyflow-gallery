@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ekran ışığı açılır-kapanır"
+  "en": "Screen light on/off"
  },
  "description": {
   "en": "Trigger: notification. 6 steps. Adapted from a MacroDroid template by Morgion (#7443, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7443"
  },
  "flow": {
-  "name": "Ekran ışığı açılır-kapanır",
+  "name": "Screen light on/off",
   "enabled": false,
   "steps": [
    {

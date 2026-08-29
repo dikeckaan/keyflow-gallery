@@ -1,0 +1,156 @@
+{
+ "title": {
+  "en": "Battery Percentage Speaker 🇮🇳"
+ },
+ "description": {
+  "en": "Trigger: battery above, battery above, battery above, battery above, battery above, battery above. 15 steps. Adapted from a MacroDroid template by Lekisi (#9195, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9195,
+  "author": "Lekisi",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9195"
+ },
+ "flow": {
+  "name": "Battery Percentage Speaker 🇮🇳",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "20"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "20 %"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "40"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "40 %"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "60"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "60 %"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "80"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "80 %"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "90"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "90 %"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "90"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

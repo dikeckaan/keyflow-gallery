@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Sallayarak feneri aç"
+  "en": "Shake to turn on flashlight"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Tugayoz (#2822, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2822"
  },
  "flow": {
-  "name": "Sallayarak feneri aç",
+  "name": "Shake to turn on flashlight",
   "enabled": false,
   "steps": [
    {

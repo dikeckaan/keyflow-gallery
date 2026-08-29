@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Abri  Spotify"
+  "en": "Open Spotify"
  },
  "description": {
   "en": "Trigger: bluetooth. 2 steps. Adapted from a MacroDroid template by Icaro 007 (#7846, 7 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7846"
  },
  "flow": {
-  "name": "Abri  Spotify",
+  "name": "Open Spotify",
   "enabled": false,
   "steps": [
    {

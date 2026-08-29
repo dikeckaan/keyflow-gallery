@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Yanlış Doğruyu Götürür"
+  "en": "One Wrong Ruins the Right"
  },
  "description": {
   "en": "Trigger: manual. 8 steps. Adapted from a MacroDroid template by izmir (#6182, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6182"
  },
  "flow": {
-  "name": "Yanlış Doğruyu Götürür",
+  "name": "One Wrong Ruins the Right",
   "enabled": false,
   "steps": [
    {
@@ -30,7 +30,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "yanlis",
+     "title": "wrong",
      "hint": ""
     },
     "var": "yanlis"
@@ -38,7 +38,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "bos",
+     "title": "empty",
      "hint": ""
     },
     "var": "bos"
@@ -46,7 +46,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "gotur",
+     "title": "take away",
      "hint": ""
     },
     "var": "gotur"

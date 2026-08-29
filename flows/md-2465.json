@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Mezzo Giorno"
+  "en": "Noon"
  },
  "description": {
   "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by raimea (#2465, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2465"
  },
  "flow": {
-  "name": "Mezzo Giorno",
+  "name": "Noon",
   "enabled": false,
   "steps": [
    {

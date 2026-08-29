@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Scherm aan / volume aan"
+  "en": "Screen on / volume on"
  },
  "description": {
   "en": "Trigger: screen. 2 steps. Adapted from a MacroDroid template by AlmPlant (#5044, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5044"
  },
  "flow": {
-  "name": "Scherm aan / volume aan",
+  "name": "Screen on / volume on",
   "enabled": false,
   "steps": [
    {

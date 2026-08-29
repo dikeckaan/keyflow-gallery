@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "message received"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 6 steps. Adapted from a MacroDroid template by Anandssm (#10612, 0 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10612,
+  "author": "Anandssm",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/10612"
+ },
+ "flow": {
+  "name": "message received",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "whatsapp message received"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "telegram message received"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|new message"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "ir.ilmili.telegraph|new message"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

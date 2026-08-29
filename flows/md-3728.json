@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ЗУ подключено"
+  "en": "Charger connected"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by sapfir1957 (#3728, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3728"
  },
  "flow": {
-  "name": "ЗУ подключено",
+  "name": "Charger connected",
   "enabled": false,
   "steps": [
    {

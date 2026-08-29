@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Notificación de cargador conectado/desconectado 🔌🔋"
+  "en": "Charger connected/disconnected notification 🔌🔋"
  },
  "description": {
   "en": "Trigger: power, power. 10 steps. Adapted from a MacroDroid template by JCarlos456 (#2274, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2274"
  },
  "flow": {
-  "name": "Notificación de cargador conectado/desconectado 🔌🔋",
+  "name": "Charger connected/disconnected notification 🔌🔋",
   "enabled": false,
   "steps": [
    {
@@ -46,7 +46,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Dispositivo conectado. Cargando... "
+     "text": "Device connected. Charging... "
     }
    },
    {
@@ -79,7 +79,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Dispositivo desconectado. "
+     "text": "Device disconnected. "
     }
    },
    {

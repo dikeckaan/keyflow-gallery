@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Configurar Google Assistant para Applerta"
+  "en": "Set up Google Assistant for Applerta"
  },
  "description": {
   "en": "Trigger: manual. 96 steps. Adapted from a MacroDroid template by Applerta (#5350, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5350"
  },
  "flow": {
-  "name": "Configurar Google Assistant para Applerta",
+  "name": "Set up Google Assistant for Applerta",
   "enabled": false,
   "steps": [
    {
@@ -583,7 +583,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Macro ejecutada."
+     "text": "Macro executed."
     }
    }
   ],

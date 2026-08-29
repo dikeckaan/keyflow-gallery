@@ -29,7 +29,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Oyun sesi %30 "
+     "text": "Game volume 30% "
     }
    }
   ],

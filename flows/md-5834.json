@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Contador desbloqueo pantalla."
+  "en": "Screen unlock counter."
  },
  "description": {
   "en": "Trigger: screen. 2 steps. Adapted from a MacroDroid template by castigra (#5834, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5834"
  },
  "flow": {
-  "name": "Contador desbloqueo pantalla.",
+  "name": "Screen unlock counter.",
   "enabled": false,
   "steps": [
    {
@@ -29,7 +29,7 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "Desbloqueado",
+     "title": "Unlocked",
      "text": "$i veces"
     }
    }

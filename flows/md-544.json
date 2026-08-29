@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "環境別設定"
+  "en": "Per-environment settings"
  },
  "description": {
   "en": "Trigger: variable. 6 steps. Adapted from a MacroDroid template by ynFlare (#544, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/544"
  },
  "flow": {
-  "name": "環境別設定",
+  "name": "Per-environment settings",
   "enabled": false,
   "steps": [
    {

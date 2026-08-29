@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "02 - Abrir e tocar spotfy"
+  "en": "02 - Open and play Spotify"
  },
  "description": {
   "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by andersoncruz (#5286, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5286"
  },
  "flow": {
-  "name": "02 - Abrir e tocar spotfy",
+  "name": "02 - Open and play Spotify",
   "enabled": false,
   "steps": [
    {

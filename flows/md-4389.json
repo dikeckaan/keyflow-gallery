@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "sonido cada hora"
+  "en": "sound every hour"
  },
  "description": {
   "en": "Trigger: interval. 1 step. Adapted from a MacroDroid template by joseph flores (#4389, 15 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4389"
  },
  "flow": {
-  "name": "sonido cada hora",
+  "name": "sound every hour",
   "enabled": false,
   "steps": [
    {

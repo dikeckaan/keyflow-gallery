@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Garder l'écran éveillé"
+  "en": "Keep the screen awake"
  },
  "description": {
   "en": "Trigger: bluetooth. 6 steps. Adapted from a MacroDroid template by 3MMA (#6409, 11 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6409"
  },
  "flow": {
-  "name": "Garder l'écran éveillé",
+  "name": "Keep the screen awake",
   "enabled": false,
   "steps": [
    {

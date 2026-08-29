@@ -59,13 +59,13 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Pil % $battery. "
+     "text": "Battery % $battery. "
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "saat $hour $minute"
+     "text": "the time is $hour $minute"
     }
    }
   ],

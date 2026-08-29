@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Наушники"
+  "en": "Headphones"
  },
  "description": {
   "en": "Trigger: app foreground, bluetooth. 3 steps. Adapted from a MacroDroid template by DiSchut (#5213, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5213"
  },
  "flow": {
-  "name": "Наушники",
+  "name": "Headphones",
   "enabled": false,
   "steps": [
    {

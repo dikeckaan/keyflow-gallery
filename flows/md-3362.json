@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Activar  NFC"
+  "en": "Enable NFC"
  },
  "description": {
   "en": "Trigger: shortcut. 9 steps. Adapted from a MacroDroid template by *** AJCX *** (#3362, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3362"
  },
  "flow": {
-  "name": "Activar  NFC",
+  "name": "Enable NFC",
   "enabled": false,
   "steps": [
    {

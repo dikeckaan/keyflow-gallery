@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Noticias del Día"
+  "en": "News of the Day"
  },
  "description": {
   "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by Joshack (#4383, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4383"
  },
  "flow": {
-  "name": "Noticias del Día",
+  "name": "News of the Day",
   "enabled": false,
   "steps": [
    {
@@ -29,7 +29,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Buen día Señor. Estas son las noticias del Día. ¡Feliz Tarde!"
+     "text": "Good morning, Sir. Here are today's news. Have a nice afternoon!"
     }
    },
    {

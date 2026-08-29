@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Aplicação atualizada."
+  "en": "App updated."
  },
  "description": {
   "en": "Trigger: app installed. 3 steps. Adapted from a MacroDroid template by Alcion (#152, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/152"
  },
  "flow": {
-  "name": "Aplicação atualizada.",
+  "name": "App updated.",
   "enabled": false,
   "steps": [
    {
@@ -28,13 +28,13 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Aplicação atualizada com sucesso"
+     "text": "App updated successfully"
     }
    },
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Aplicação atualizada com sucesso!"
+     "text": "App updated successfully!"
     }
    }
   ],

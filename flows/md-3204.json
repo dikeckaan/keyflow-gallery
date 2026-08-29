@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Flashlight"
+ },
+ "description": {
+  "en": "Trigger: shake, proximity. 5 steps. Adapted from a MacroDroid template by EDIXONCONTRERAS  (#3204, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3204,
+  "author": "EDIXONCONTRERAS ",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3204"
+ },
+ "flow": {
+  "name": "Flashlight",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "PROXIMITY"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

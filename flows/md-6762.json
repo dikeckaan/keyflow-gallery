@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lampe"
+  "en": "Flashlight"
  },
  "description": {
   "en": "Trigger: shake. 14 steps. Adapted from a MacroDroid template by MrTnT (#6762, 13 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6762"
  },
  "flow": {
-  "name": "Lampe",
+  "name": "Flashlight",
   "enabled": false,
   "steps": [
    {
@@ -66,8 +66,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "Lampe torche ",
-     "text": "Allumer la lampe"
+     "title": "Flashlight ",
+     "text": "Turn on the flashlight"
     },
     "var": "ok"
    },

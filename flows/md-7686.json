@@ -1,0 +1,138 @@
+{
+ "title": {
+  "en": "Autoplay Music"
+ },
+ "description": {
+  "en": "Trigger: headset, bluetooth, headset, bluetooth. 16 steps. Adapted from a MacroDroid template by SteevManzo (#7686, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7686,
+  "author": "SteevManzo",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7686"
+ },
+ "flow": {
+  "name": "Autoplay Music",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Play music now ?",
+     "text": "n7player"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.n7mobile.nplayer"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Any Device"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Any Device"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

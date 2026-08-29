@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "Charging complete"
+ },
+ "description": {
+  "en": "Trigger: battery above. 4 steps. Adapted from a MacroDroid template by Nimade (#1426, 5 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1426,
+  "author": "Nimade",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1426"
+ },
+ "flow": {
+  "name": "Charging complete",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "75"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charging complete"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

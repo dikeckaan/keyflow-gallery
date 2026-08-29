@@ -336,7 +336,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Macro ejecutada."
+     "text": "Macro executed."
     }
    },
    {

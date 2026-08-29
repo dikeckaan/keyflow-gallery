@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Заряженно"
+  "en": "Charged"
  },
  "description": {
   "en": "Trigger: power, battery below. 5 steps. Adapted from a MacroDroid template by Delt82 (#8977, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8977"
  },
  "flow": {
-  "name": "Заряженно",
+  "name": "Charged",
   "enabled": false,
   "steps": [
    {
@@ -46,7 +46,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "заряженно"
+     "text": "charged"
     }
    }
   ],

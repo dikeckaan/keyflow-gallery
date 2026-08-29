@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Cargador Conectado"
+  "en": "Charger Connected"
  },
  "description": {
   "en": "Trigger: power. 10 steps. Adapted from a MacroDroid template by Arthur97 (#2361, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2361"
  },
  "flow": {
-  "name": "Cargador Conectado",
+  "name": "Charger Connected",
   "enabled": false,
   "steps": [
    {
@@ -55,7 +55,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Conectado"
+     "text": "Connected"
     }
    },
    {
@@ -67,7 +67,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Conectado "
+     "text": "Connected "
     }
    },
    {

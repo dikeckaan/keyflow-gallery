@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "触摸坐标开关"
+  "en": "Touch coordinates toggle"
  },
  "description": {
   "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Honest Life (#4325, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4325"
  },
  "flow": {
-  "name": "触摸坐标开关",
+  "name": "Touch coordinates toggle",
   "enabled": false,
   "steps": [
    {

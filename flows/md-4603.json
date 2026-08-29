@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ночной режим"
+  "en": "Night mode"
  },
  "description": {
   "en": "Trigger: manual. 7 steps. Adapted from a MacroDroid template by Langsuir (#4603, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4603"
  },
  "flow": {
-  "name": "Ночной режим",
+  "name": "Night mode",
   "enabled": false,
   "steps": [
    {
@@ -60,7 +60,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Ночной режим вкл"
+     "text": "Night mode on"
     }
    }
   ],

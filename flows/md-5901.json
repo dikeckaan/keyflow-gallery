@@ -1,0 +1,103 @@
+{
+ "title": {
+  "en": "Flashing light"
+ },
+ "description": {
+  "en": "Trigger: variable. 10 steps. Adapted from a MacroDroid template by wudywoodpecker (#5901, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5901,
+  "author": "wudywoodpecker",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5901"
+ },
+ "flow": {
+  "name": "Flashing light",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$flacker",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "VARIABLE",
+    "param": "flacker"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

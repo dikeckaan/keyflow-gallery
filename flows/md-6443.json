@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Вкл. Зар."
+  "en": "Charging on"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Cerxio (#6443, 4 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6443"
  },
  "flow": {
-  "name": "Вкл. Зар.",
+  "name": "Charging on",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Ты вставил в меня эту штуку. Как мне хорошо."
+     "text": "You put that thing in me. It feels so good."
     }
    }
   ],

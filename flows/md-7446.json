@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregador"
+  "en": "Charger"
  },
  "description": {
   "en": "Trigger: power, power. 2 steps. Adapted from a MacroDroid template by nAnDoPiNhEiRo (#7446, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7446"
  },
  "flow": {
-  "name": "Carregador",
+  "name": "Charger",
   "enabled": false,
   "steps": [
    {

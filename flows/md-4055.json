@@ -22,7 +22,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Messaggio $not_app$not_title$not_text"
+     "text": "Message $not_app$not_title$not_text"
     }
    }
   ],

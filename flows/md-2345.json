@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "INTAPMX Alertas de bateria Esp"
+  "en": "INTAPMX Battery Alerts (Spanish)"
  },
  "description": {
   "en": "Trigger: battery below, power, power. 6 steps. Adapted from a MacroDroid template by urielcg84 (#2345, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2345"
  },
  "flow": {
-  "name": "INTAPMX Alertas de bateria Esp",
+  "name": "INTAPMX Battery Alerts (Spanish)",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Queda $battery  por ciento de bateria"
+     "text": "$battery  percent battery remaining"
     }
    },
    {
@@ -50,7 +50,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": " y cargando"
+     "text": " and charging"
     }
    },
    {

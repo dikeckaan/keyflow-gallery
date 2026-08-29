@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Screen stays on in certain apps"
+ },
+ "description": {
+  "en": "Trigger: app background, app foreground. 3 steps. Adapted from a MacroDroid template by Serino (#5460, 11 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5460,
+  "author": "Serino",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/5460"
+ },
+ "flow": {
+  "name": "Screen stays on in certain apps",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.mixplorer"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.mixplorer"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

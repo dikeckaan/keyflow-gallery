@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "イヤホン取外し時音漏れ防止"
+  "en": "Prevent sound leak when earphones are removed"
  },
  "description": {
   "en": "Trigger: headset. 5 steps. Adapted from a MacroDroid template by kaz-m (#2738, 13 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2738"
  },
  "flow": {
-  "name": "イヤホン取外し時音漏れ防止",
+  "name": "Prevent sound leak when earphones are removed",
   "enabled": false,
   "steps": [
    {

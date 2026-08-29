@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Connect car BT open waze"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth, bluetooth. 5 steps. Adapted from a MacroDroid template by אהרון (#7717, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7717,
+  "author": "אהרון",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/7717"
+ },
+ "flow": {
+  "name": "Connect car BT open waze",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.waze"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.waze"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:MYCAR"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:CK-5"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Any Device"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

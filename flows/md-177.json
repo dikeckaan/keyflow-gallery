@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Prévenir pour fermer les volets"
+  "en": "Reminder to close the shutters"
  },
  "description": {
   "en": "Trigger: sun. 2 steps. Adapted from a MacroDroid template by pzajda (#177, 1 stars)."
@@ -16,14 +16,14 @@
   "url": "https://templates.macrodroid.com/view/177"
  },
  "flow": {
-  "name": "Prévenir pour fermer les volets",
+  "name": "Reminder to close the shutters",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "soleil couchant",
-     "text": "fermer les volets"
+     "title": "sunset",
+     "text": "close the shutters"
     }
    },
    {

@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "KineMaster/VideoShow"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Necromancer (#12148, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12148,
+  "author": "Necromancer",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/12148"
+ },
+ "flow": {
+  "name": "KineMaster/VideoShow",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.videoconverter.project,com.nexstreaming.app.kinemasterfree,com.xvideostudio.videoeditor"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.videoconverter.project,com.nexstreaming.app.kinemasterfree,com.xvideostudio.videoeditor"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

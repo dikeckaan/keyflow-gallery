@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Spotify + Headset"
+ },
+ "description": {
+  "en": "Trigger: app foreground, headset. 4 steps. Adapted from a MacroDroid template by VoronenokImposterYT (#9184, 10 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9184,
+  "author": "VoronenokImposterYT",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/9184"
+ },
+ "flow": {
+  "name": "Spotify + Headset",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Headset connected"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Music mode enabled"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.spotify.music"
+   },
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

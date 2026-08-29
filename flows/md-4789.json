@@ -1,0 +1,101 @@
+{
+ "title": {
+  "en": "HACHI'S  SLAVE BOT THAT PLAYS QUIZ"
+ },
+ "description": {
+  "en": "Trigger: app foreground, key. 11 steps. Adapted from a MacroDroid template by Hachikkk (#4789, 0 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4789,
+  "author": "Hachikkk",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4789"
+ },
+ "flow": {
+  "name": "HACHI'S  SLAVE BOT THAT PLAYS QUIZ",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Começar Quiz"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Sair"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.narvii.amino.x102292403"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "BOT  ESCRAVO DO HACHI QUE JOGA QUIZ ",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.narvii.amino.x102292403"
+   },
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

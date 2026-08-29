@@ -1,0 +1,127 @@
+{
+ "title": {
+  "en": "Parental control #3 - Can't open 1 app"
+ },
+ "description": {
+  "en": "Trigger: app foreground, screen. 12 steps. Adapted from a MacroDroid template by Guillaume B. (#1527, 16 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1527,
+  "author": "Guillaume B.",
+  "stars": 16,
+  "url": "https://templates.macrodroid.com/view/1527"
+ },
+ "flow": {
+  "name": "Parental control #3 - Can't open 1 app",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Password",
+     "hint": ""
+    },
+    "var": "Password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Password",
+     "op": "==",
+     "right": "1234"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.facebook.katana"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Locked"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "ROOT_FORCE_STOP",
+    "params": {
+     "value": "com.facebook.katana"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Locked"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.facebook.katana"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

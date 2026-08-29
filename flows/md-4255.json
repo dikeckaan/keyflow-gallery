@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Perfil Cama"
+  "en": "Bed Profile"
  },
  "description": {
   "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by *** AJCX *** (#4255, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4255"
  },
  "flow": {
-  "name": "Perfil Cama",
+  "name": "Bed Profile",
   "enabled": false,
   "steps": [
    {
@@ -64,7 +64,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Perfil Cama activado "
+     "text": "Bed Profile activated "
     }
    },
    {

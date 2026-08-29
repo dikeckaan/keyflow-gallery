@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Cargando"
+  "en": "Charging"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Javier tecno (#5746, 3 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/5746"
  },
  "flow": {
-  "name": "Cargando",
+  "name": "Charging",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "cargando"
+     "text": "charging"
     }
    }
   ],

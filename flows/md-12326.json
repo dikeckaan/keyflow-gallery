@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "SD card mounted/unmounted"
+ },
+ "description": {
+  "en": "Trigger: broadcast, broadcast. 6 steps. Adapted from a MacroDroid template by Necromancer (#12326, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12326,
+  "author": "Necromancer",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/12326"
+ },
+ "flow": {
+  "name": "SD card mounted/unmounted",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BROADCAST"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "SD card removed"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "ALERT!",
+     "text": "SD Card Removed"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "SD card is ready"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "ALERT!",
+     "text": "SD Card is ready"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+   },
+   {
+    "type": "BROADCAST",
+    "param": "android.intent.action.MEDIA_MOUNTED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

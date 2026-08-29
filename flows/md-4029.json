@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Bildirim Seslendirme"
+  "en": "Read Notifications Aloud"
  },
  "description": {
   "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by BDenizG (#4029, 3 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/4029"
  },
  "flow": {
-  "name": "Bildirim Seslendirme",
+  "name": "Read Notifications Aloud",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Yeni Mesaj, $not_app"
+     "text": "New Message, $not_app"
     }
    },
    {

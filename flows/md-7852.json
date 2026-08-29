@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Заряд 10 процентов"
+  "en": "Charge 10 percent"
  },
  "description": {
   "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by royelon MICRODROID (#7852, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7852"
  },
  "flow": {
-  "name": "Заряд 10 процентов",
+  "name": "Charge 10 percent",
   "enabled": false,
   "steps": [
    {

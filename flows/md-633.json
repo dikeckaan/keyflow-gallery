@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ALARM критический заряд батареи"
+  "en": "ALARM critical battery level"
  },
  "description": {
   "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below. 10 steps. Adapted from a MacroDroid template by PLAVO (#633, 14 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/633"
  },
  "flow": {
-  "name": "ALARM критический заряд батареи",
+  "name": "ALARM critical battery level",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ALARM остаток батареи $battery"
+     "text": "ALARM battery remaining $battery"
     }
    },
    {
@@ -38,7 +38,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ALARM остаток батареи $battery"
+     "text": "ALARM battery remaining $battery"
     }
    },
    {
@@ -50,7 +50,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ALARM остаток батареи $battery"
+     "text": "ALARM battery remaining $battery"
     }
    },
    {
@@ -62,7 +62,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ALARM остаток батареи $battery"
+     "text": "ALARM battery remaining $battery"
     }
    },
    {
@@ -74,7 +74,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "ALARM остаток батареи $battery"
+     "text": "ALARM battery remaining $battery"
     }
    }
   ],

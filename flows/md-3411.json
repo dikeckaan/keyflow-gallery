@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "App installed notification"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed. 4 steps. Adapted from a MacroDroid template by M7MD.9RO (#3411, 12 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3411,
+  "author": "M7MD.9RO",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/3411"
+ },
+ "flow": {
+  "name": "App installed notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "app Installed",
+     "text": "$app"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "app updated ",
+     "text": "$app"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

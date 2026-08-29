@@ -30,7 +30,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "《$hour:$minute》장비를 정지합니다."
+     "text": "《$hour:$minute》 Stopping the device."
     }
    },
    {

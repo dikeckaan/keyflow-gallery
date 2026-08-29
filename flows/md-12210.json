@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "WhatsApp eliminado MSG"
+  "en": "WhatsApp deleted MSG"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by DIEGO30LUIS@ (#12210, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/12210"
  },
  "flow": {
-  "name": "WhatsApp eliminado MSG",
+  "name": "WhatsApp deleted MSG",
   "enabled": false,
   "steps": [
    {

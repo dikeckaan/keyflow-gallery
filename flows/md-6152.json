@@ -1,0 +1,91 @@
+{
+ "title": {
+  "en": "Spotify"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 8 steps. Adapted from a MacroDroid template by D.lima (#6152, 11 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6152,
+  "author": "D.lima",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/6152"
+ },
+ "flow": {
+  "name": "Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "ROOT_FORCE_STOP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

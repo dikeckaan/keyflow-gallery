@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Alexa cascos"
+  "en": "Alexa headphones"
  },
  "description": {
   "en": "Trigger: bluetooth, bluetooth. 11 steps. Adapted from a MacroDroid template by Dekron (#12454, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/12454"
  },
  "flow": {
-  "name": "Alexa cascos",
+  "name": "Alexa headphones",
   "enabled": false,
   "steps": [
    {

@@ -28,7 +28,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "와이파이에 연결되었습니다."
+     "text": "Connected to Wi-Fi."
     }
    }
   ],

@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Battery level"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 8 steps. Adapted from a MacroDroid template by Mysterius (#3108, 6 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3108,
+  "author": "Mysterius",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/3108"
+ },
+ "flow": {
+  "name": "Battery level",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_DAY_NAME",
+    "var": "day_name"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "$battery%",
+     "text": "$hour:$minute"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "Battery level.txt",
+     "text": "\n♻️$battery $hour:$minute on $day_name ✔",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "Battery level.txt",
+     "text": "\n⚅$battery $hour:$minute on $day_name ❌",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "Battery level.txt",
+     "text": "\n$hour:$minute on $day_name  Full 🔋♻️",
+     "mode": "overwrite"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

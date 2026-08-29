@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Fully Charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 6 steps. Adapted from a MacroDroid template by simpsons (#8462, 8 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8462,
+  "author": "simpsons",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/8462"
+ },
+ "flow": {
+  "name": "Fully Charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "9"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🔋 at %100"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🔋 at %100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Flashlight on the lock screen / Lanterna na tela de bloqueio"
+  "en": "Flashlight on the lock screen"
  },
  "description": {
   "en": "Trigger: key, key. 3 steps. Adapted from a MacroDroid template by gprimoli (#5477, 6 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5477"
  },
  "flow": {
-  "name": "Flashlight on the lock screen / Lanterna na tela de bloqueio",
+  "name": "Flashlight on the lock screen",
   "enabled": false,
   "steps": [
    {

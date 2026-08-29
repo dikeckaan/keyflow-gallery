@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Масажор v0.3"
+  "en": "Massager v0.3"
  },
  "description": {
   "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by Mar4ik (#7401, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7401"
  },
  "flow": {
-  "name": "Масажор v0.3",
+  "name": "Massager v0.3",
   "enabled": false,
   "steps": [
    {

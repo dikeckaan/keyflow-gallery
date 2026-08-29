@@ -1,0 +1,241 @@
+{
+ "title": {
+  "en": "Battery charging reminder notification Reminder Low Baterry"
+ },
+ "description": {
+  "en": "Trigger: battery above, battery below, battery below, calendar, time. 26 steps. Adapted from a MacroDroid template by Japanese Translator (#5342, 10 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5342,
+  "author": "Japanese Translator",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/5342"
+ },
+ "flow": {
+  "name": "Battery charging reminder notification Reminder Low Baterry",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "5"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "23"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_ABOVE"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charging complete. Charge completed"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Charging complete!",
+     "text": "\nBattery is at $battery％"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or6"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or6",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery level is $battery percent. Charging is recommended."
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Charge?",
+     "text": "Let's charge\nBattery level is $battery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "CALENDAR"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery level is $battery percent. Charging is recommended."
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Charge?",
+     "text": "Let's charge\nBattery level is $battery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery level is $battery percent. Charging is recommended."
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Charge?",
+     "text": "Let's charge\nBattery level is $battery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "CALENDAR",
+    "param": "start,*"
+   },
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

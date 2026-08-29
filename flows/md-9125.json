@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ビズゴー定期再起動"
+  "en": "BizGo scheduled restart"
  },
  "description": {
   "en": "Trigger: time. 1 step. Adapted from a MacroDroid template by Keeyls (#9125, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9125"
  },
  "flow": {
-  "name": "ビズゴー定期再起動",
+  "name": "BizGo scheduled restart",
   "enabled": false,
   "steps": [
    {

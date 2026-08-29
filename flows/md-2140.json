@@ -1,0 +1,108 @@
+{
+ "title": {
+  "en": "Notifications"
+ },
+ "description": {
+  "en": "Trigger: notification, notification, notification. 9 steps. Adapted from a MacroDroid template by macrojúnior (#2140, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2140,
+  "author": "macrojúnior",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2140"
+ },
+ "flow": {
+  "name": "Notifications",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.facebook.mlite"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.android.vending"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.etermax.preguntados.pro"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

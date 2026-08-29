@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Testar Gatilho da Lanterna"
+  "en": "Test Flashlight Trigger"
  },
  "description": {
   "en": "Trigger: headset. 1 step. Adapted from a MacroDroid template by GuiSousa135 (#3955, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3955"
  },
  "flow": {
-  "name": "Testar Gatilho da Lanterna",
+  "name": "Test Flashlight Trigger",
   "enabled": false,
   "steps": [
    {

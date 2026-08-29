@@ -1,0 +1,267 @@
+{
+ "title": {
+  "en": "Easily play YOUTUBE in the background!! Audio keeps playing "
+ },
+ "description": {
+  "en": "Trigger: shake, app background, flip. 35 steps. Adapted from a MacroDroid template by Tomons (#7118, 21 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7118,
+  "author": "Tomons",
+  "stars": 21,
+  "url": "https://templates.macrodroid.com/view/7118"
+ },
+ "flow": {
+  "name": "Easily play YOUTUBE in the background!! Audio keeps playing ",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHAKE"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://www.youtube.com/?app=desktop"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wait a moment"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1047",
+     "y": "130"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wait a moment"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1030",
+     "y": "1500"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "x"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$x + 1"
+    },
+    "var": "x"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wait a moment"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$x",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "FLIP"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "x"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wait a moment"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "NOTIFICATIONS"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1150"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "360",
+     "y": "750"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "240",
+     "y": "750"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1100"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "x"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.youtube"
+   },
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

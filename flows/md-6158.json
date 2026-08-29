@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "⏮️ Müzik Kontrol ⏭️"
+  "en": "⏮️ Music Control ⏭️"
  },
  "description": {
   "en": "Trigger: key, key. 8 steps. Adapted from a MacroDroid template by ༆༺Mahmut TUĞ༻࿐ (#6158, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6158"
  },
  "flow": {
-  "name": "⏮️ Müzik Kontrol ⏭️",
+  "name": "⏮️ Music Control ⏭️",
   "enabled": false,
   "steps": [
    {

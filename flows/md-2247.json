@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Count time spent on whatsapp using stopwatch"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by amerkhafagi (#2247, 4 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2247,
+  "author": "amerkhafagi",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2247"
+ },
+ "flow": {
+  "name": "Count time spent on whatsapp using stopwatch",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "conditioned sw start",
+     "action": "start"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "conditioned sw start",
+     "action": "stop"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "Error message - For Swanky Abhi Fans"
+ },
+ "description": {
+  "en": "Trigger: app foreground, key. 11 steps. Adapted from a MacroDroid template by DhruvChauhan (#11669, 83 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11669,
+  "author": "DhruvChauhan",
+  "stars": 83,
+  "url": "https://templates.macrodroid.com/view/11669"
+ },
+ "flow": {
+  "name": "Error message - For Swanky Abhi Fans",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "ROOT_FORCE_STOP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "⚠️ WARNING",
+     "text": "Unfortunately, Whatsapp Crashed. Please Try Again Later !"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "temporary variable"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "temporary variable"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

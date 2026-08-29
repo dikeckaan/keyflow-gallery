@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Зарядка вкл/выкл."
+  "en": "Charging on/off."
  },
  "description": {
   "en": "Trigger: power, power. 2 steps. Adapted from a MacroDroid template by Wanlian (#8979, 2 stars)."
@@ -16,19 +16,19 @@
   "url": "https://templates.macrodroid.com/view/8979"
  },
  "flow": {
-  "name": "Зарядка вкл/выкл.",
+  "name": "Charging on/off.",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Зарядка подключена"
+     "text": "Charging connected"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Зарядка отключена"
+     "text": "Charging disconnected"
     }
    }
   ],

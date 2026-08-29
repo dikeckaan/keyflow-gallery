@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Deschidere Spotify"
+  "en": "Open Spotify"
  },
  "description": {
   "en": "Trigger: bluetooth. 1 step. Adapted from a MacroDroid template by vLoNN (#1219, 65 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1219"
  },
  "flow": {
-  "name": "Deschidere Spotify",
+  "name": "Open Spotify",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Headphone volume limit"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 8 steps. Adapted from a MacroDroid template by シューマイ (#12370, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12370,
+  "author": "シューマイ",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/12370"
+ },
+ "flow": {
+  "name": "Headphone volume limit",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "==",
+     "right": "20"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "20"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Headphones connected  Volume 20% or below"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Headphones disconnected  Volume 0%"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

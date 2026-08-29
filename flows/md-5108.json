@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "rotate screen in gallery 2"
+ },
+ "description": {
+  "en": "Trigger: app background. 1 step. Adapted from a MacroDroid template by viski (#5108, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5108,
+  "author": "viski",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5108"
+ },
+ "flow": {
+  "name": "rotate screen in gallery 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.miui.gallery"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

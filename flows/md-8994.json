@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Bateria carregada"
+  "en": "Battery charged"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by odof (#8994, 1 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8994"
  },
  "flow": {
-  "name": "Bateria carregada",
+  "name": "Battery charged",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "carregador desconectado "
+     "text": "charger disconnected "
     }
    }
   ],

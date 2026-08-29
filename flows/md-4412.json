@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "On Поворот экрана, YouTube, WhatsApp, Галерея"
+  "en": "Screen rotation On, YouTube, WhatsApp, Gallery"
  },
  "description": {
   "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Artuzik (#4412, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4412"
  },
  "flow": {
-  "name": "On Поворот экрана, YouTube, WhatsApp, Галерея",
+  "name": "Screen rotation On, YouTube, WhatsApp, Gallery",
   "enabled": false,
   "steps": [
    {

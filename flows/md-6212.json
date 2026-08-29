@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Batterie restante"
+  "en": "Battery remaining"
  },
  "description": {
   "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by KrigS (#6212, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6212"
  },
  "flow": {
-  "name": "Batterie restante",
+  "name": "Battery remaining",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "le niveau de batterie restant est de $battery %  pensez à me recharger"
+     "text": "remaining battery level is $battery %  remember to charge me"
     }
    }
   ],

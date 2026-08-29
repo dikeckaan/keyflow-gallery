@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "Music to Brightness 🎵"
+ },
+ "description": {
+  "en": "Trigger: interval, unlocked. 6 steps. Adapted from a MacroDroid template by W!lloO (#4059, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4059,
+  "author": "W!lloO",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4059"
+ },
+ "flow": {
+  "name": "Music to Brightness 🎵",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "INTERVAL"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "🎵➡️🔆"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$brightness%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

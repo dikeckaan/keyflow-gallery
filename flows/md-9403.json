@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Movies Mode (off)"
+ },
+ "description": {
+  "en": "Trigger: app background. 2 steps. Adapted from a MacroDroid template by ®£7€/#$ €₱@#$ (#9403, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9403,
+  "author": "®£7€/#$ €₱@#$",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9403"
+ },
+ "flow": {
+  "name": "Movies Mode (off)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "12"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.videos"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

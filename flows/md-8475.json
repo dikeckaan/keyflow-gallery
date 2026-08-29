@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Abrir apps brilho maximo"
+  "en": "Open apps at max brightness"
  },
  "description": {
   "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by adairfolmer (#8475, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8475"
  },
  "flow": {
-  "name": "Abrir apps brilho maximo",
+  "name": "Open apps at max brightness",
   "enabled": false,
   "steps": [
    {

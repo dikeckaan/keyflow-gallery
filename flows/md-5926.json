@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Battery fully charged."
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by chapliev (#5926, 8 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5926,
+  "author": "chapliev",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/5926"
+ },
+ "flow": {
+  "name": "Battery fully charged.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery fully charged."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

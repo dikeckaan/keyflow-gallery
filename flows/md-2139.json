@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "Battery level"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery above. 19 steps. Adapted from a MacroDroid template by macrojúnior (#2139, 51 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2139,
+  "author": "macrojúnior",
+  "stars": 51,
+  "url": "https://templates.macrodroid.com/view/2139"
+ },
+ "flow": {
+  "name": "Battery level",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery at 10%. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery at 20%. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery at 40%. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery at 60%. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery at 80%. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_ABOVE"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery full. Disconnect the cable from the device. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,76 @@
+{
+ "title": {
+  "en": "Bluetooth"
+ },
+ "description": {
+  "en": "Trigger: time, bluetooth. 6 steps. Adapted from a MacroDroid template by PablodaLousa (#4314, 7 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4314,
+  "author": "PablodaLousa",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/4314"
+ },
+ "flow": {
+  "name": "Bluetooth",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 127
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:LG-PK3(F4)"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

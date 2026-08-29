@@ -1,0 +1,164 @@
+{
+ "title": {
+  "en": "Toss a coin! ⚪⚫ V1"
+ },
+ "description": {
+  "en": "Trigger: flip. 20 steps. Adapted from a MacroDroid template by W!lloO (#746, 44 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 746,
+  "author": "W!lloO",
+  "stars": 44,
+  "url": "https://templates.macrodroid.com/view/746"
+ },
+ "flow": {
+  "name": "Toss a coin! ⚪⚫ V1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_TIMESTAMP",
+    "var": "timestamp"
+   },
+   {
+    "type": "READ_GLOBAL",
+    "params": {
+     "name": "_lastrun_746"
+    },
+    "var": "_last"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_last",
+     "op": "empty",
+     "right": ""
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_last"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$timestamp - $_last"
+    },
+    "var": "_since"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_since",
+     "op": ">",
+     "right": "3"
+    }
+   },
+   {
+    "type": "SET_GLOBAL",
+    "params": {
+     "name": "_lastrun_746",
+     "value": "$timestamp"
+    }
+   },
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "0",
+     "max": "1"
+    },
+    "var": "Coin"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Tossing..."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Coin",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Tail"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Tail"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Head"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Head"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

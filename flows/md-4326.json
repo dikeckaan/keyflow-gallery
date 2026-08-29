@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "低电量报警器"
+  "en": "Low battery alarm"
  },
  "description": {
   "en": "Trigger: battery below, power, power. 10 steps. Adapted from a MacroDroid template by Honest Life (#4326, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4326"
  },
  "flow": {
-  "name": "低电量报警器",
+  "name": "Low battery alarm",
   "enabled": false,
   "steps": [
    {
@@ -64,7 +64,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "电量低，请充电"
+     "text": "Battery low, please charge"
     }
    },
    {

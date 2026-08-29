@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Увеличить громкости"
+  "en": "Increase volume"
  },
  "description": {
   "en": "Trigger: headset. 1 step. Adapted from a MacroDroid template by phloreB (#4722, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4722"
  },
  "flow": {
-  "name": "Увеличить громкости",
+  "name": "Increase volume",
   "enabled": false,
   "steps": [
    {

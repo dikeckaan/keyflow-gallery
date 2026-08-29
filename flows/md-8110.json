@@ -1,0 +1,76 @@
+{
+ "title": {
+  "en": "Charge complete"
+ },
+ "description": {
+  "en": "Trigger: battery above. 7 steps. Adapted from a MacroDroid template by M3M3desimo (#8110, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8110,
+  "author": "M3M3desimo",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8110"
+ },
+ "flow": {
+  "name": "Charge complete",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "7"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "21"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charge complete"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "charge complete",
+     "text": "The device charge is at 100%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

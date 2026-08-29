@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "auto desligue"
+  "en": "auto power off"
  },
  "description": {
   "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by #RICK (#9673, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9673"
  },
  "flow": {
-  "name": "auto desligue",
+  "name": "auto power off",
   "enabled": false,
   "steps": [
    {

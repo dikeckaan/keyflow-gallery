@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Evitar a tela acessa no bolso V1.0"
+  "en": "Prevent screen turning on in pocket V1.0"
  },
  "description": {
   "en": "Trigger: screen. 6 steps. Adapted from a MacroDroid template by elieston (#198, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/198"
  },
  "flow": {
-  "name": "Evitar a tela acessa no bolso V1.0",
+  "name": "Prevent screen turning on in pocket V1.0",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "APAGAR pantalla con el [VOLUMEN - ] + [SENSOR CERCA]"
+  "en": "TURN OFF screen with [VOLUME - ] + [PROXIMITY SENSOR]"
  },
  "description": {
   "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by PieroZV777 (#1990, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1990"
  },
  "flow": {
-  "name": "APAGAR pantalla con el [VOLUMEN - ] + [SENSOR CERCA]",
+  "name": "TURN OFF screen with [VOLUME - ] + [PROXIMITY SENSOR]",
   "enabled": false,
   "steps": [
    {

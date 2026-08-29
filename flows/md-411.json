@@ -1,0 +1,108 @@
+{
+ "title": {
+  "en": "Speaks the time"
+ },
+ "description": {
+  "en": "Trigger: interval, interval. 11 steps. Adapted from a MacroDroid template by Александр Н. (#411, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 411,
+  "author": "Александр Н.",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/411"
+ },
+ "flow": {
+  "name": "Speaks the time",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "off"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$hour $minute"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "30"
+   },
+   {
+    "type": "INTERVAL",
+    "param": "5"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

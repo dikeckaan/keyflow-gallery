@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "APAGAR la pantalla al voltear el celular BOCA ABAJO"
+  "en": "TURN OFF the screen when the phone is flipped FACE DOWN"
  },
  "description": {
   "en": "Trigger: flip. 1 step. Adapted from a MacroDroid template by PieroZV777 (#1989, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1989"
  },
  "flow": {
-  "name": "APAGAR la pantalla al voltear el celular BOCA ABAJO",
+  "name": "TURN OFF the screen when the phone is flipped FACE DOWN",
   "enabled": false,
   "steps": [
    {

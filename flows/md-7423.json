@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Wibox Apertura"
+  "en": "Wibox Opening"
  },
  "description": {
   "en": "Trigger: shortcut. 21 steps. Adapted from a MacroDroid template by MorGotH (#7423, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7423"
  },
  "flow": {
-  "name": "Wibox Apertura",
+  "name": "Wibox Opening",
   "enabled": false,
   "steps": [
    {

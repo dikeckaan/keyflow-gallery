@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lanterna ao chacoalhar"
+  "en": "Flashlight on shake"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Tiago M. Barreto (#8602, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8602"
  },
  "flow": {
-  "name": "Lanterna ao chacoalhar",
+  "name": "Flashlight on shake",
   "enabled": false,
   "steps": [
    {

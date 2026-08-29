@@ -1,0 +1,105 @@
+{
+ "title": {
+  "en": "Flip down/up to enable/disable DND"
+ },
+ "description": {
+  "en": "Trigger: flip, flip. 11 steps. Adapted from a MacroDroid template by khairuladib (#4578, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4578,
+  "author": "khairuladib",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4578"
+ },
+ "flow": {
+  "name": "Flip down/up to enable/disable DND",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "FlipDown"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "FLIP"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "FlipDown"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   },
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

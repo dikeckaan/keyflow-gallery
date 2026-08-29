@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Auto rotate only when Maps is open"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 2 steps. Adapted from a MacroDroid template by jerry1417 (#4408, 5 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4408,
+  "author": "jerry1417",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/4408"
+ },
+ "flow": {
+  "name": "Auto rotate only when Maps is open",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.maps"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.maps"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

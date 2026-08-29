@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Недостаточно энергии!"
+  "en": "Not enough power!"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Brothers Mobile (#4937, 2 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/4937"
  },
  "flow": {
-  "name": "Недостаточно энергии!",
+  "name": "Not enough power!",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFY",
     "params": {
-     "text": "подключите зарядное устройство"
+     "text": "connect the charger"
     }
    }
   ],

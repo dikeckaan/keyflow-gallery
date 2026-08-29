@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Contador de Abdominales"
+  "en": "Sit-up Counter"
  },
  "description": {
   "en": "Trigger: flip. 5 steps. Adapted from a MacroDroid template by Futur@ (#2919, 11 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2919"
  },
  "flow": {
-  "name": "Contador de Abdominales",
+  "name": "Sit-up Counter",
   "enabled": false,
   "steps": [
    {

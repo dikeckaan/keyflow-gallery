@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Açlık"
+  "en": "Hunger"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Natsutesan (#6516, 9 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6516"
  },
  "flow": {
-  "name": "Açlık",
+  "name": "Hunger",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Reis benim karnım acıktı vallaha şuradan bir tane acılı şarj söylesene"
+     "text": "Boss, I'm hungry, I swear, order me a spicy charge from over there"
     }
    }
   ],

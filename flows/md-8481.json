@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ir pra Casa abre GPS"
+  "en": "Going Home opens GPS"
  },
  "description": {
   "en": "Trigger: shortcut. 1 step. Adapted from a MacroDroid template by adairfolmer (#8481, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8481"
  },
  "flow": {
-  "name": "Ir pra Casa abre GPS",
+  "name": "Going Home opens GPS",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Battery Level..."
+ },
+ "description": {
+  "en": "Trigger: battery above, battery below. 3 steps. Adapted from a MacroDroid template by BDenizG (#4035, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4035,
+  "author": "BDenizG",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4035"
+ },
+ "flow": {
+  "name": "Battery Level...",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery Level Percent, $battery"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Plug the phone in, $battery percent left."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

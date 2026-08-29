@@ -28,7 +28,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "와이파이 지역에서 벗어났습니다."
+     "text": "You've left the Wi-Fi area."
     }
    }
   ],

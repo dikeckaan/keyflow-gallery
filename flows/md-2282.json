@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Oops! App Lock 🔐"
+ },
+ "description": {
+  "en": "Trigger: app foreground, key, screen. 9 steps. Adapted from a MacroDroid template by andrevip87 (#2282, 61 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2282,
+  "author": "andrevip87",
+  "stars": 61,
+  "url": "https://templates.macrodroid.com/view/2282"
+ },
+ "flow": {
+  "name": "Oops! App Lock 🔐",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "applock vol"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "applock wpp"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.gbwhatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "applock wpp"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "applock vol"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.gbwhatsapp"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,136 @@
+{
+ "title": {
+  "en": "Wave & Skip 👋⏭️"
+ },
+ "description": {
+  "en": "Trigger: proximity. 17 steps. Adapted from a MacroDroid template by W!lloO (#1373, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1373,
+  "author": "W!lloO",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1373"
+ },
+ "flow": {
+  "name": "Wave & Skip 👋⏭️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_TIMESTAMP",
+    "var": "timestamp"
+   },
+   {
+    "type": "READ_GLOBAL",
+    "params": {
+     "name": "_lastrun_1373"
+    },
+    "var": "_last"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_last",
+     "op": "empty",
+     "right": ""
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_last"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$timestamp - $_last"
+    },
+    "var": "_since"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_since",
+     "op": ">",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_GLOBAL",
+    "params": {
+     "name": "_lastrun_1373",
+     "value": "$timestamp"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

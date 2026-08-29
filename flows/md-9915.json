@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "VK блокиратор | RU"
+  "en": "VK blocker | RU"
  },
  "description": {
   "en": "Trigger: app foreground. 18 steps. Adapted from a MacroDroid template by Godзя (#9915, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9915"
  },
  "flow": {
-  "name": "VK блокиратор | RU",
+  "name": "VK blocker | RU",
   "enabled": false,
   "steps": [
    {
@@ -41,7 +41,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Приложение защищено\nТребуется PIN-код"
+     "text": "App is protected\nPIN code required"
     }
    },
    {
@@ -79,7 +79,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "PIN-код подтверждён\nБлокировка приложения снята"
+     "text": "PIN code confirmed\nApp lock removed"
     }
    },
    {
@@ -126,7 +126,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Пароль введён не верно."
+     "text": "Incorrect password entered."
     }
    },
    {

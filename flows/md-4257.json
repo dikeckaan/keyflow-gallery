@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Perfil Silencio"
+  "en": "Silent Profile"
  },
  "description": {
   "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by *** AJCX *** (#4257, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4257"
  },
  "flow": {
-  "name": "Perfil Silencio",
+  "name": "Silent Profile",
   "enabled": false,
   "steps": [
    {
@@ -64,7 +64,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Perfil Silencio activado "
+     "text": "Silent Profile activated "
     }
    },
    {

@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Battery charged"
+ },
+ "description": {
+  "en": "Trigger: battery above. 3 steps. Adapted from a MacroDroid template by *** AJCX *** (#3364, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3364,
+  "author": "*** AJCX ***",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3364"
+ },
+ "flow": {
+  "name": "Battery charged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery charged"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

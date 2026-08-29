@@ -22,7 +22,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "배터리가 30% 남았습니다."
+     "text": "Battery is at 30%."
     }
    }
   ],

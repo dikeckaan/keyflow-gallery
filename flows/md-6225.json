@@ -1,0 +1,110 @@
+{
+ "title": {
+  "en": "Blocker"
+ },
+ "description": {
+  "en": "Trigger: boot, screen, variable. 10 steps. Adapted from a MacroDroid template by Langsuir (#6225, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6225,
+  "author": "Langsuir",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6225"
+ },
+ "flow": {
+  "name": "Blocker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Подтверждение владельца",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "VARIABLE",
+    "param": "Подтверждение владельца"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

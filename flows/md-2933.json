@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Выкл экран ACC"
+  "en": "Screen off ACC"
  },
  "description": {
   "en": "Trigger: headset. 1 step. Adapted from a MacroDroid template by Александр В.. (#2933, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2933"
  },
  "flow": {
-  "name": "Выкл экран ACC",
+  "name": "Screen off ACC",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Falar horas"
+  "en": "Speak the time"
  },
  "description": {
   "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by Wenderson Paz (#6267, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6267"
  },
  "flow": {
-  "name": "Falar horas",
+  "name": "Speak the time",
   "enabled": false,
   "steps": [
    {
@@ -30,7 +30,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "são $hour horas e $minute minutos"
+     "text": "it's $hour hours and $minute minutes"
     }
    }
   ],

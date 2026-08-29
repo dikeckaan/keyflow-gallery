@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Efecto"
+  "en": "Effect"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by liftfish75 (#6451, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6451"
  },
  "flow": {
-  "name": "Efecto",
+  "name": "Effect",
   "enabled": false,
   "steps": [
    {
@@ -28,7 +28,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Desconectado"
+     "text": "Disconnected"
     }
    }
   ],

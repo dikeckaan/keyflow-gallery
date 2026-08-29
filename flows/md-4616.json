@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "■(Triggar)TinderAuto"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by 九龍飯店 (#4616, 18 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4616,
+  "author": "九龍飯店",
+  "stars": 18,
+  "url": "https://templates.macrodroid.com/view/4616"
+ },
+ "flow": {
+  "name": "■(Triggar)TinderAuto",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.tinder"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "■(Action)Tinder",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "80"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tinder"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.tinder"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

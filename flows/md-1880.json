@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Tenta abrir app ele fecha!"
+  "en": "Try to open the app and it closes!"
  },
  "description": {
   "en": "Trigger: app foreground. 6 steps. Adapted from a MacroDroid template by FederalBru (#1880, 871 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1880"
  },
  "flow": {
-  "name": "Tenta abrir app ele fecha!",
+  "name": "Try to open the app and it closes!",
   "enabled": false,
   "steps": [
    {

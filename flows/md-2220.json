@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Linterna cuando la pantalla esta bloqueada"
+  "en": "Flashlight when the screen is locked"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by lotso0115X (#2220, 20 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2220"
  },
  "flow": {
-  "name": "Linterna cuando la pantalla esta bloqueada",
+  "name": "Flashlight when the screen is locked",
   "enabled": false,
   "steps": [
    {

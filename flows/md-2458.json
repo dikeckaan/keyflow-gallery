@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Accensione Cell"
+  "en": "Phone Power On"
  },
  "description": {
   "en": "Trigger: boot. 9 steps. Adapted from a MacroDroid template by raimea (#2458, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2458"
  },
  "flow": {
-  "name": "Accensione Cell",
+  "name": "Phone Power On",
   "enabled": false,
   "steps": [
    {

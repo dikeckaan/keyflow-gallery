@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Battery 100%"
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by Rem74 (#8587, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8587,
+  "author": "Rem74",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8587"
+ },
+ "flow": {
+  "name": "Battery 100%",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "battery full, charged to 100%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

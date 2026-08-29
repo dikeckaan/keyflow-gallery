@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Keep Device Awake (Quick settings tile Toggle ON)"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 2 steps. Adapted from a MacroDroid template by jvseph (#4634, 12 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4634,
+  "author": "jvseph",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/4634"
+ },
+ "flow": {
+  "name": "Keep Device Awake (Quick settings tile Toggle ON)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "QUICK_TILE"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

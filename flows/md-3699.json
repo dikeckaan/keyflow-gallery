@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "a (Extinction automatique)"
+  "en": "a (Auto power off)"
  },
  "description": {
   "en": "Trigger: unlocked. 7 steps. Adapted from a MacroDroid template by MDR Forever (#3699, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3699"
  },
  "flow": {
-  "name": "a (Extinction automatique)",
+  "name": "a (Auto power off)",
   "enabled": false,
   "steps": [
    {

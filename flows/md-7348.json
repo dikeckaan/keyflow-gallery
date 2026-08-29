@@ -22,7 +22,7 @@
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "conta",
+     "title": "account",
      "hint": ""
     },
     "var": "conta"

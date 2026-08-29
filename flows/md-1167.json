@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Activate and Deactivate Silent Mode Automatically"
+ },
+ "description": {
+  "en": "Trigger: time, time. 4 steps. Adapted from a MacroDroid template by mcicekler (#1167, 96 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1167,
+  "author": "mcicekler",
+  "stars": 96,
+  "url": "https://templates.macrodroid.com/view/1167"
+ },
+ "flow": {
+  "name": "Activate and Deactivate Silent Mode Automatically",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 62
+   },
+   {
+    "type": "TIME",
+    "param": "07:30",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

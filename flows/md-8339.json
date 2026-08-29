@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Full charge notification"
+ },
+ "description": {
+  "en": "Trigger: battery above, power. 2 steps. Adapted from a MacroDroid template by jai raj (#8339, 8 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8339,
+  "author": "jai raj",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/8339"
+ },
+ "flow": {
+  "name": "Full charge notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Hey bro, the phone is charged"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   },
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

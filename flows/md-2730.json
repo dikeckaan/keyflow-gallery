@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Günlük Alarm"
+  "en": "Daily Alarm"
  },
  "description": {
   "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by radyougur (#2730, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2730"
  },
  "flow": {
-  "name": "Günlük Alarm",
+  "name": "Daily Alarm",
   "enabled": false,
   "steps": [
    {
@@ -28,8 +28,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "Eylemleri Onayla",
-     "text": "Alarmı Durdur"
+     "title": "Confirm Actions",
+     "text": "Stop Alarm"
     },
     "var": "ok"
    },

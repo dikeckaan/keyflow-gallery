@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Linterna"
+  "en": "Flashlight"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by cynmai (#2553, 31 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2553"
  },
  "flow": {
-  "name": "Linterna",
+  "name": "Flashlight",
   "enabled": false,
   "steps": [
    {

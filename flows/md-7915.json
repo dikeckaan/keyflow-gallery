@@ -1,0 +1,201 @@
+{
+ "title": {
+  "en": "Battery Charge"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery below, battery above, battery above. 15 steps. Adapted from a MacroDroid template by Sérgio Diniz (#7915, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7915,
+  "author": "Sérgio Diniz",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7915"
+ },
+ "flow": {
+  "name": "Battery Charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery charging, $battery% charged!"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery at 100% charge! If you like, disconnect the charger!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Temperature, $battery_temp degrees Celsius"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery discharging, $battery% charged!"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "15"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Critical level reached! Connect the charger!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "60"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "70"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "70"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

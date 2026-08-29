@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Torchlight - Proximity Near"
+ },
+ "description": {
+  "en": "Trigger: proximity, proximity. 4 steps. Adapted from a MacroDroid template by Vinod Acharya (#1822, 91 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1822,
+  "author": "Vinod Acharya",
+  "stars": 91,
+  "url": "https://templates.macrodroid.com/view/1822"
+ },
+ "flow": {
+  "name": "Torchlight - Proximity Near",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "PROXIMITY"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "PROXIMITY"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   },
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

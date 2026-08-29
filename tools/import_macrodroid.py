@@ -27,6 +27,23 @@ CATS = {1:"Auto & Vehicles",2:"Battery Saving",3:"Call Handling",4:"Communicatio
 class Unsupported(Exception):
     pass
 
+# Ingilizce disi baslik/metinler: tools/translations.json (orijinal -> Ingilizce).
+# Harita elle/ajanla uretiliyor; haritada olmayan dize oldugu gibi kalir ve
+# --untranslated ile listelenir.
+try:
+    TR = json.load(open(os.path.join(HERE, "translations.json"), encoding="utf-8"))
+except Exception:
+    TR = {}
+UNTRANSLATED = set()
+NO_TR_STEPS = {"CLICK_TEXT","LONG_CLICK_TEXT","TYPE_TEXT","READ_VIEW_TEXT","SET_VAR","LAUNCH_APP","ROOT_SHELL",
+               "HTTP_GET","HTTP_POST","SEND_BROADCAST","LAUNCH_INTENT","WRITE_FILE","COPY_TO_CLIPBOARD","DIAL"}
+TR_KEYS = {"text","title","message","options","hint"}
+
+def tr_text(s):
+    if not s or s.startswith("$") or not re.search(r"[A-Za-z\u00c0-\uffff]", s): return s
+    if s in TR: return TR[s] or s
+    UNTRANSLATED.add(s); return s
+
 # ---------- sihirli metin ----------
 MAGIC = {"battery":"READ_BATTERY","hour":"READ_HOUR","minute":"READ_MINUTE","clipboard":"READ_CLIPBOARD",
  "fg_app_package":"READ_FOREGROUND_APP","ssid":"READ_WIFI_SSID","dayofweek":"READ_DAY_NAME","dayofmonth":"READ_DAY_OF_MONTH",
@@ -66,6 +83,8 @@ def magic(text, needed):
 def S(t, var=None, **p):
     d = {"type": t}
     p = {k: str(v) for k, v in p.items() if v is not None}
+    if t not in NO_TR_STEPS:
+        p = {k: (tr_text(v) if k in TR_KEYS else v) for k, v in p.items()}
     if p: d["params"] = p
     if var: d["var"] = var
     return d
@@ -80,12 +99,22 @@ def trig(x):
     ct = x.get("m_classType")
     if ct == "EmptyTrigger": return None
     if ct == "ApplicationLaunchedTrigger":
-        if not x.get("m_launched", True): raise Unsupported(ct+":closed")
         p = pkgs(x)
-        return {"type":"APP_FOREGROUND","param":",".join(p)}
+        return {"type":"APP_FOREGROUND" if x.get("m_launched", True) else "APP_BACKGROUND","param":",".join(p)}
     if ct == "BatteryLevelTrigger":
-        if not x.get("m_decreasesTo", True): raise Unsupported(ct+":increase")
-        return {"type":"BATTERY_BELOW","param":str(int(x.get("m_batteryLevel",20)))}
+        lvl = str(int(x.get("m_batteryLevel",20)))
+        return {"type":"BATTERY_BELOW" if x.get("m_decreasesTo", True) else "BATTERY_ABOVE","param":lvl}
+    if ct == "WebHookTrigger":
+        ident = str(x.get("identifier","") or "").strip()
+        if not ident or any(c in ident for c in "[]{} /?"): raise Unsupported(ct)
+        return {"type":"HTTP_REQUEST","param":"/"+ident}
+    if ct == "DataOnOffTrigger": return {"type":"NETWORK","param":"mobile" if x.get("m_dataAvailable",True) else "none"}
+    if ct == "DayTrigger":
+        # option 0: ayin gunu + saat -> TIME + gun kontrolu; option 1: haftanin gunu (TimerTrigger ile ayni)
+        opt = x.get("m_option",0); hm = "%02d:%02d" % (int(x.get("m_hour",0)), int(x.get("m_minute",0)))
+        if opt == 0 and int(x.get("m_dayOfMonth",0)) > 0:
+            return {"type":"TIME","param":hm,"days":127,"_dom":int(x["m_dayOfMonth"])}
+        raise Unsupported(ct)
     if ct == "NotificationTrigger":
         p = pkgs(x); txt = x.get("m_textContent","") or ""
         if x.get("m_excludeApps"): p = []
@@ -204,14 +233,29 @@ def cond(c, needed):
         cmpv = c.get("m_comparison",0); op = {0:"<",1:"==",2:">"}.get(cmpv,"==")
         return rif("READ_VOLUME","volume",op,str(int(c.get("m_volume",0))))
     if ct == "TriggerThatInvokedConstraint":
-        # "Hangi tetikleyici calistirdi" -> $trigger == TUR (FlowTriggers tohumu)
-        tr = c.get("m_trigger") or {}
+        # "Hangi tetikleyici calistirdi" -> $trigger == TUR (FlowTriggers tohumu).
+        # Tetikleyici SIGUID ile makronun listesinden bulunuyor.
+        guid = c.get("m_siGuidThatInvoked")
+        src = next((x for x in CUR_TRIGGERS if x.get("m_SIGUID") == guid), None)
+        if src is None: raise Unsupported(ct+":noguid")
         try:
-            t = trig(tr)
+            t = trig(src)
         except Unsupported:
             raise Unsupported(ct)
         if t is None: raise Unsupported(ct+":manual")
-        return ([], S("IF", left="$trigger", op="==" if c.get("m_invoked", True) else "!=", right=t["type"]))
+        return ([], S("IF", left="$trigger", op="!=" if c.get("m_not") else "==", right=t["type"]))
+    if ct == "LastRunTimeConstraint":
+        # "Bu makro son N saniyede calismadi": kalici degiskende zaman damgasi.
+        names = c.get("m_macroNames") or []
+        if len(names) != 1 or not str(names[0]).startswith("["): raise Unsupported(ct+":other")
+        n = int(c.get("m_timePeriodSeconds", 0))
+        if n <= 0: raise Unsupported(ct)
+        key = "_lastrun_" + str(CUR_ID)
+        steps = [S("READ_TIMESTAMP", var="timestamp"), S("READ_GLOBAL", var="_last", name=key),
+                 S("IF", left="$_last", op="empty", right=""), S("SET_VAR", var="_last", value="0"), S("END_IF"),
+                 S("MATH", var="_since", expr="$timestamp - $_last")]
+        LASTRUN_KEYS.append(key)
+        return steps, S("IF", left="$_since", op="<=" if c.get("m_invoked") else ">", right=str(n))
     if ct == "StopWatchConstraint":
         n = c.get("m_stopwatchName","t")
         return ([S("READ_STOPWATCH", var="sw", name=n)], S("IF", left="$sw", op=">" if c.get("m_greaterThan",True) else "<", right=str(int(c.get("m_timePeriodSeconds",0)))))
@@ -251,13 +295,14 @@ def action(x, needed, out, ifstack):
             out.append(S("IF", left="$ok", op="==", right="1")); n = 1
         # Kosullar eylemin m_constraintList'inde (m_conditionList degil).
         conds = x.get("m_constraintList") or x.get("m_conditionList") or []
-        if x.get("m_isOrCondition") and len(conds) > 1: raise Unsupported("IF:or")
-        for c in conds:
-            readers, ifs = cond(c, needed)
-            if c.get("m_isOrCondition") and len(conds) > 1: raise Unsupported("IF:or")
-            out.extend(readers)
-            for i in (ifs if isinstance(ifs, list) else [ifs]):
-                out.append(i); n += 1
+        if x.get("m_isOrCondition") and len(conds) > 1:
+            out.extend(or_block(conds, needed, "_or%d" % len(out))); n += 1
+        else:
+            for c in conds:
+                readers, ifs = cond(c, needed)
+                out.extend(readers)
+                for i in (ifs if isinstance(ifs, list) else [ifs]):
+                    out.append(i); n += 1
         if n == 0: raise Unsupported("IF:empty")
         ifstack.append(n); return
     if ct == "ElseAction":
@@ -268,10 +313,28 @@ def action(x, needed, out, ifstack):
         for _ in range(ifstack.pop()): out.append(S("END_IF"))
         return
     if ct == "LoopAction":
-        cnt = int(x.get("m_fixedOptionCount",0))
-        if x.get("m_option",0) != 0 and cnt <= 0: raise Unsupported(ct+":while")
-        if cnt <= 0: raise Unsupported(ct+":count")
-        out.append(S("REPEAT", times=cnt)); ifstack.append(-1); return
+        cnt = int(x.get("m_fixedOptionCount",0)); opt = x.get("m_option",0)
+        if opt == 0:
+            if cnt <= 0: raise Unsupported(ct+":count")
+            out.append(S("REPEAT", times=cnt)); ifstack.append(-1); return
+        conds = x.get("m_constraintList") or []
+        if not conds: raise Unsupported(ct+":while:empty")
+        # opt 1: kosul dogruyken don; opt 2: kosul dogru olana kadar don
+        out.append(S("REPEAT", times=1000))
+        flag = "_w%d" % len(out)
+        blk = or_block(conds, needed, flag) if (x.get("m_isOrCondition") and len(conds) > 1) else None
+        if blk is None:
+            blk = [S("SET_VAR", var=flag, value="0")]
+            n = 0
+            for c in conds:
+                readers, ifs = cond(c, needed); ifs = ifs if isinstance(ifs, list) else [ifs]
+                blk.extend(readers); blk.extend(ifs); n += len(ifs)
+            blk.append(S("SET_VAR", var=flag, value="1")); blk.extend([S("END_IF")] * n)
+            blk.append(S("IF", left="$"+flag, op="==", right="1"))
+        out.extend(blk[:-1])
+        out.append(S("IF", left="$"+flag, op="==", right="0" if opt == 1 else "1"))
+        out.append(S("BREAK")); out.append(S("END_IF"))
+        ifstack.append(-1); return
     if ct == "EndLoopAction":
         if not ifstack or ifstack[-1] != -1: raise Unsupported("ENDLOOP")
         ifstack.pop(); out.append(S("END_REPEAT")); return
@@ -427,8 +490,28 @@ def action(x, needed, out, ifstack):
     if ct == "SetHotspotAction": raise Unsupported(ct)
     raise Unsupported(ct)
 
+def or_block(conds, needed, flag):
+    """a OR b OR c -> _flag=0; IF a: _flag=1; IF b: _flag=1; ...; IF _flag==1.
+    Motorda OR yok; bayrak yontemi okunakli ve her kosul turuyle calisiyor."""
+    out = [S("SET_VAR", var=flag, value="0")]
+    for c in conds:
+        readers, ifs = cond(c, needed)
+        ifs = ifs if isinstance(ifs, list) else [ifs]
+        out.extend(readers)
+        out.extend(ifs)
+        out.append(S("SET_VAR", var=flag, value="1"))
+        out.extend([S("END_IF")] * len(ifs))
+    out.append(S("IF", left="$"+flag, op="==", right="1"))
+    return out
+
+CUR_TRIGGERS = []
+CUR_ID = 0
+LASTRUN_KEYS = []
+
 def convert(t, report):
+    global CUR_TRIGGERS, CUR_ID, LASTRUN_KEYS
     m = json.loads(urllib.parse.unquote_plus(t["json"]))
+    CUR_TRIGGERS = m.get("m_triggerList", []); CUR_ID = t.get("id") or 0; LASTRUN_KEYS = []
     needed = set(); triggers = []; steps = []; ifstack = []
     manual = False
     for x in m.get("m_triggerList", []):
@@ -439,10 +522,20 @@ def convert(t, report):
     # makro seviyesi kisitlar -> koruma IF'leri (basa)
     guard = []
     conds = m.get("m_constraintList") or []
-    if m.get("m_isOrCondition") and len(conds) > 1: raise Unsupported("constraint:or")
-    for c in conds:
-        readers, ifs = cond(c, needed)
-        guard.extend(readers); guard.extend(ifs if isinstance(ifs, list) else [ifs])
+    if m.get("m_isOrCondition") and len(conds) > 1:
+        guard.extend(or_block(conds, needed, "_orc"))
+    else:
+        for c in conds:
+            readers, ifs = cond(c, needed)
+            guard.extend(readers); guard.extend(ifs if isinstance(ifs, list) else [ifs])
+    # DayTrigger: ayin belli gunu -> koruma
+    for tr in triggers:
+        if "_dom" in tr:
+            guard.append(S("READ_DAY_OF_MONTH", var="day_of_month"))
+            guard.append(S("IF", left="$day_of_month", op="==", right=str(tr.pop("_dom"))))
+    # Son calisma zamani: korumalar gectikten hemen sonra damgala
+    for key in LASTRUN_KEYS:
+        guard.append(S("SET_GLOBAL", name=key, value="$timestamp"))
     for x in m.get("m_actionList", []):
         action(x, needed, steps, ifstack)
     if ifstack: raise Unsupported("block:unclosed")
@@ -450,7 +543,12 @@ def convert(t, report):
     if not real: raise Unsupported("actions:none")
     if len(steps) > 150: raise Unsupported("actions:toolong")
     pre = [S(r, var=READER_VAR[r]) for r in sorted(needed)]
-    flow = {"name": (t.get("name") or "").strip()[:60] or "Template", "enabled": False,
+    name = (t.get("name") or "").strip()
+    # Ceviri haritasi > MacroDroid'in kendi makine cevirisi (nameTranslated) > ozgun ad
+    if name in TR and TR[name]: name = TR[name]
+    elif t.get("language") not in ("en", None) and t.get("nameTranslated"): name = t["nameTranslated"].strip()
+    else: name = tr_text(name)
+    flow = {"name": name[:60] or "Template", "enabled": False,
             "steps": pre + guard + steps, "triggers": triggers}
     return flow
 
@@ -485,6 +583,9 @@ def main():
         json.dump(doc, open(os.path.join(outdir, f"md-{tid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         ok += 1; written.append(tid)
     print(f"donusturuldu: {ok} / {len(data)}")
+    if UNTRANSLATED:
+        json.dump(sorted(UNTRANSLATED), open(os.path.join(HERE, "untranslated.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        print(f"cevrilmemis dize: {len(UNTRANSLATED)} -> tools/untranslated.json")
     print("dusurulme sebepleri (top 40):")
     for k, c in bad.most_common(40): print(f"{c:6} {k}")
 

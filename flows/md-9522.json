@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "02 Stop user 2"
+ },
+ "description": {
+  "en": "Trigger: app background, app foreground. 1 step. Adapted from a MacroDroid template by SuperTv (#9522, 8 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9522,
+  "author": "SuperTv",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/9522"
+ },
+ "flow": {
+  "name": "02 Stop user 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "iptables  -D INPUT -p tcp --dport 80 -j DROP\niptables  -D OUTPUT -p tcp --dport 80 -j DROP\niptables  -D INPUT -p tcp --dport 8080 -j DROP\niptables  -D OUTPUT -p tcp --dport 8080 -j DROP\niptables  -D INPUT -p tcp --dport 8880 -j DROP\niptables  -D OUTPUT -p tcp --dport 8880 -j DROP\niptables  -D INPUT -p tcp --dport 2595 -j DROP\niptables  -D OUTPUT -p tcp --dport 2595 -j DROP\niptables  -D INPUT -p tcp --dport 8086 -j DROP\niptables  -D OUTPUT -p tcp --dport 8086 -j DROP\niptables  -D INPUT -p tcp --dport 2095 -j DROP\niptables  -D OUTPUT -p tcp --dport 2095 -j DROP\niptables  -D INPUT -p tcp --dport 2086 -j DROP\niptables  -D OUTPUT -p tcp --dport 2086 -j DROP\niptables  -D INPUT -p tcp --dport 9001 -j DROP\niptables  -D OUTPUT -p tcp --dport 9001 -j DROP"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.mm.droid.livetv.express,com.tv.odeon,com.mm.droid.livetv.duoprime,com.mm.droid.livetv.redplaybox,tk.playtv,com.valor.mfc.droid.tvapp.generic,com.mm.droid.livetv.tve,com.mm.droid.livetv.bluetv"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.oranth.tvlauncher"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

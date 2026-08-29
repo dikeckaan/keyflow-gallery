@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "Quick Change Brightness"
+ },
+ "description": {
+  "en": "Trigger: key, key. 14 steps. Adapted from a MacroDroid template by GiraffeCubed (#10654, 22 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10654,
+  "author": "GiraffeCubed",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/10654"
+ },
+ "flow": {
+  "name": "Quick Change Brightness",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$clicks + 1"
+    },
+    "var": "clicks"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$clicks",
+     "op": "==",
+     "right": "3"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "clicks"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "KEY"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$clicks + 1"
+    },
+    "var": "clicks"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$clicks",
+     "op": "==",
+     "right": "3"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "clicks"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

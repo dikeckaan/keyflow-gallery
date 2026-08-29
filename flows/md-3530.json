@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Уведомление о низком зарядя батареи"
+  "en": "Low battery notification"
  },
  "description": {
   "en": "Trigger: battery below. 3 steps. Adapted from a MacroDroid template by Dastish (#3530, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3530"
  },
  "flow": {
-  "name": "Уведомление о низком зарядя батареи",
+  "name": "Low battery notification",
   "enabled": false,
   "steps": [
    {
@@ -34,7 +34,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Аккумулятор разряжен"
+     "text": "Battery is drained"
     }
    }
   ],

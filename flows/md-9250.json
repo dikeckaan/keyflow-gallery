@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Encender-Apagar linterna"
+  "en": "Flashlight on/off"
  },
  "description": {
   "en": "Trigger: key. 1 step. Adapted from a MacroDroid template by LuisPark (#9250, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9250"
  },
  "flow": {
-  "name": "Encender-Apagar linterna",
+  "name": "Flashlight on/off",
   "enabled": false,
   "steps": [
    {

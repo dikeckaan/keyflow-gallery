@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "How Many Time You Open WhatsApp In A Day?"
+ },
+ "description": {
+  "en": "Trigger: app foreground, time. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2810, 57 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2810,
+  "author": "Ihtsham-ulhuq",
+  "stars": 57,
+  "url": "https://templates.macrodroid.com/view/2810"
+ },
+ "flow": {
+  "name": "How Many Time You Open WhatsApp In A Day?",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$WhatsApp + 1"
+    },
+    "var": "WhatsApp"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "WhatsApp",
+     "text": "WhatsApp:-$WhatsApp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "WhatsApp"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "TIME",
+    "param": "23:00",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

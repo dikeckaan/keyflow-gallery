@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Mute"
+ },
+ "description": {
+  "en": "Trigger: time, time. 4 steps. Adapted from a MacroDroid template by Scotty10002000 (#1230, 3 stars)."
+ },
+ "tags": [
+  "location-based",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1230,
+  "author": "Scotty10002000",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1230"
+ },
+ "flow": {
+  "name": "Mute",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 62
+   },
+   {
+    "type": "TIME",
+    "param": "07:30",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

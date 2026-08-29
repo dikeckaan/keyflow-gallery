@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Son en journée"
+  "en": "Sound during the day"
  },
  "description": {
   "en": "Trigger: key. 9 steps. Adapted from a MacroDroid template by Lavallee Sebastien (#7312, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7312"
  },
  "flow": {
-  "name": "Son en journée",
+  "name": "Sound during the day",
   "enabled": false,
   "steps": [
    {

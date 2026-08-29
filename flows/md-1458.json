@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Fully charged notification"
+ },
+ "description": {
+  "en": "Trigger: battery above. 4 steps. Adapted from a MacroDroid template by Subfocus (#1458, 13 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1458,
+  "author": "Subfocus",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/1458"
+ },
+ "flow": {
+  "name": "Fully charged notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "6"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "23"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charge complete"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

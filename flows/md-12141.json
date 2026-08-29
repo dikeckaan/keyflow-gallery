@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Camera Brightness"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 8 steps. Adapted from a MacroDroid template by Necromancer (#12141, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12141,
+  "author": "Necromancer",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/12141"
+ },
+ "flow": {
+  "name": "Camera Brightness",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "brightness"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "30"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "10"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.oppo.camera"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.oppo.camera"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

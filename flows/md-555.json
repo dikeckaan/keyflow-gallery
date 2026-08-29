@@ -22,7 +22,7 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "Confirmer la suite ",
+     "title": "Confirm to continue ",
      "text": "Flash ? "
     },
     "var": "ok"

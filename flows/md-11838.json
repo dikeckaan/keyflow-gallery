@@ -1,0 +1,154 @@
+{
+ "title": {
+  "en": "⚠️▪WARNING TEACHER NETWORK"
+ },
+ "description": {
+  "en": "Trigger: notification, notification, notification. 15 steps. Adapted from a MacroDroid template by Fredomnom (#11838, 8 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11838,
+  "author": "Fredomnom",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/11838"
+ },
+ "flow": {
+  "name": "⚠️▪WARNING TEACHER NETWORK",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "Befehl"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "2"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "3"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|!w 1"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "|!w 2"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "|!w 3"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

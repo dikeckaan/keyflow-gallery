@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Al agitar el tlf encender dispositivo compatible con  IFTTT"
+  "en": "Shake the phone to turn on an IFTTT-compatible device"
  },
  "description": {
   "en": "Trigger: shake. 9 steps. Adapted from a MacroDroid template by crloslm (#4041, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4041"
  },
  "flow": {
-  "name": "Al agitar el tlf encender dispositivo compatible con  IFTTT",
+  "name": "Shake the phone to turn on an IFTTT-compatible device",
   "enabled": false,
   "steps": [
    {

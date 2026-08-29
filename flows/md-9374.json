@@ -1,0 +1,89 @@
+{
+ "title": {
+  "en": "Notification Banner For A While (Pomodoro)"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#9374, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9374,
+  "author": "Ihtsham-ulhuq",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9374"
+ },
+ "flow": {
+  "name": "Notification Banner For A While (Pomodoro)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHORTCUT"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Timer",
+     "hint": ""
+    },
+    "var": "Timer"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Time Over \"NB\"",
+     "text": "Do You Want To Set Timer Again Or You Want To Receive Notifications?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

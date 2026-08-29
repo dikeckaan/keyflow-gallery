@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Homebildschirm"
+  "en": "Home screen"
  },
  "description": {
   "en": "Trigger: screen. 1 step. Adapted from a MacroDroid template by JH1 (#5544, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5544"
  },
  "flow": {
-  "name": "Homebildschirm",
+  "name": "Home screen",
   "enabled": false,
   "steps": [
    {

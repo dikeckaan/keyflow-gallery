@@ -1,0 +1,149 @@
+{
+ "title": {
+  "en": "is.gd Short URL (is.gd URL Shortener)"
+ },
+ "description": {
+  "en": "Trigger: manual. 16 steps. Adapted from a MacroDroid template by ㅤあみつけ️️️ (#2005, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2005,
+  "author": "ㅤあみつけ️️️",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2005"
+ },
+ "flow": {
+  "name": "is.gd Short URL (is.gd URL Shortener)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "url",
+     "hint": ""
+    },
+    "var": "url"
+   },
+   {
+    "type": "HTTP_GET",
+    "params": {
+     "url": "https://is.gd/create.php?format=simple&url=$url"
+    },
+    "var": "surl"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$surl",
+     "op": "==",
+     "right": ""
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w4"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$surl",
+     "op": "==",
+     "right": ""
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w4"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w4",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "HTTP_GET",
+    "params": {
+     "url": "https://is.gd/create.php?format=simple&url=$url"
+    },
+    "var": "surl"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$n+1"
+    },
+    "var": "n"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$n",
+     "op": ">",
+     "right": "5.0"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Failed to get the short URL"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": "$surl"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Short URL copied to clipboard ($surl)"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

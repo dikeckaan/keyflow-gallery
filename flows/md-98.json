@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Кнопка громкости следующего трека"
+  "en": "Volume button next track"
  },
  "description": {
   "en": "Trigger: key. 5 steps. Adapted from a MacroDroid template by Billard (#98, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/98"
  },
  "flow": {
-  "name": "Кнопка громкости следующего трека",
+  "name": "Volume button next track",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Desligar tela agitando"
+  "en": "Turn off screen by shaking"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by adairfolmer (#8487, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8487"
  },
  "flow": {
-  "name": "Desligar tela agitando",
+  "name": "Turn off screen by shaking",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Stumm_aus_Woche"
+  "en": "Mute_off_Weekday"
  },
  "description": {
   "en": "Trigger: time. 1 step. Adapted from a MacroDroid template by volli (#4664, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4664"
  },
  "flow": {
-  "name": "Stumm_aus_Woche",
+  "name": "Mute_off_Weekday",
   "enabled": false,
   "steps": [
    {

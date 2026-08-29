@@ -1,0 +1,156 @@
+{
+ "title": {
+  "en": "Battery full Alert"
+ },
+ "description": {
+  "en": "Trigger: battery above. 19 steps. Adapted from a MacroDroid template by ABAIDULLAH PAKISTANI (#11520, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11520,
+  "author": "ABAIDULLAH PAKISTANI",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/11520"
+ },
+ "flow": {
+  "name": "Battery full Alert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Mr. Abaidullah your battery is $battery%    . "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Please disconnect the charger     ."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w7"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "100"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w7"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w7",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "unplug the charger"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Thank you"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

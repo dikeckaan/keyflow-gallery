@@ -40,13 +40,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Συνδέθηκε στο ρεύμα ⚡🔋🔌🔁"
+     "text": "Plugged into power ⚡🔋🔌🔁"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Η μπαταρία ξεκίνησε να φορτίζει "
+     "text": "Battery started charging "
     }
    },
    {
@@ -73,13 +73,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Αποσυνδεθηκε απο το ρεύμα ⚡ 🔋 🔌 🔁 "
+     "text": "Unplugged from power ⚡ 🔋 🔌 🔁 "
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Η φόρτιση σταμάτησε. Αποσυνδέθηκε από το ρεύμα "
+     "text": "Charging stopped. Unplugged from power "
     }
    },
    {

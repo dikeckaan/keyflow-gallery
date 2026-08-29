@@ -1,0 +1,82 @@
+{
+ "title": {
+  "en": "🔇 Spotify Ads Muter"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 6 steps. Adapted from a MacroDroid template by _riuzaki_ (#9552, 14 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9552,
+  "author": "_riuzaki_",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/9552"
+ },
+ "flow": {
+  "name": "🔇 Spotify Ads Muter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "Get Volume"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "10"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.spotify.music|Advertisement"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.spotify.music|Advertisement"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

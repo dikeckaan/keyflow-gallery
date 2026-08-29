@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Internet is available again"
+ },
+ "description": {
+  "en": "Trigger: network. 1 step. Adapted from a MacroDroid template by Hiroshimapc (#6733, 4 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6733,
+  "author": "Hiroshimapc",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6733"
+ },
+ "flow": {
+  "name": "Internet is available again",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Internet is available again"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NETWORK",
+    "param": "mobile"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

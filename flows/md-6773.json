@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "Battery charge monitor ver 1.0"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 11 steps. Adapted from a MacroDroid template by SancheZ2Z (#6773, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6773,
+  "author": "SancheZ2Z",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6773"
+ },
+ "flow": {
+  "name": "Battery charge monitor ver 1.0",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger connected. Current charge $battery %"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery fully charged. Please unplug the charger."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger disconnected. Battery charged to $battery %"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery low"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

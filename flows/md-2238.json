@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "YouTube"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 2 steps. Adapted from a MacroDroid template by Amadeus (#2238, 8 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2238,
+  "author": "Amadeus",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/2238"
+ },
+ "flow": {
+  "name": "YouTube",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

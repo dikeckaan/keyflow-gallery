@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Hide navigation bar when playing"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 4 steps. Adapted from a MacroDroid template by AdrianJael (#9007, 4 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9007,
+  "author": "AdrianJael",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9007"
+ },
+ "flow": {
+  "name": "Hide navigation bar when playing",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put secure back_gesture_inset_scale_left 1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put secure back_gesture_inset_scale_left -1"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.asus.gamewidget"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.asus.gamewidget"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

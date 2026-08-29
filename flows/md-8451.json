@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Fone desconectado"
+  "en": "Headphones disconnected"
  },
  "description": {
   "en": "Trigger: headset. 1 step. Adapted from a MacroDroid template by Guui ギエルメ (#8451, 3 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8451"
  },
  "flow": {
-  "name": "Fone desconectado",
+  "name": "Headphones disconnected",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Fone desconectado"
+     "text": "Headphones disconnected"
     }
    }
   ],

@@ -1,0 +1,99 @@
+{
+ "title": {
+  "en": "Speak battery % when charger connected"
+ },
+ "description": {
+  "en": "Trigger: power, power. 9 steps. Adapted from a MacroDroid template by Yamoshi (#5450, 6 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5450,
+  "author": "Yamoshi",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5450"
+ },
+ "flow": {
+  "name": "Speak battery % when charger connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "30"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charging"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery at $battery %"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "30"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger disconnected"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery at $battery %"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

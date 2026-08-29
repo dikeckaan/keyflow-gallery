@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "充電器off時画面off"
+  "en": "Screen off when charger off"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by momo99 (#12271, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/12271"
  },
  "flow": {
-  "name": "充電器off時画面off",
+  "name": "Screen off when charger off",
   "enabled": false,
   "steps": [
    {

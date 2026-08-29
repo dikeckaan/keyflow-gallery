@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Launch Applerta"
+ },
+ "description": {
+  "en": "Trigger: http request. 1 step. Adapted from a MacroDroid template by Applerta (#6944, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6944,
+  "author": "Applerta",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6944"
+ },
+ "flow": {
+  "name": "Launch Applerta",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "es.com.esoluzion.applerta.SEND_REMOTE_ALERT",
+     "data": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HTTP_REQUEST",
+    "param": "/send-alert"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

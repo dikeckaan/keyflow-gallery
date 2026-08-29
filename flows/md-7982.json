@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Şarj kalemi"
+  "en": "Charging stylus"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by bnemir (#7982, 2 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/7982"
  },
  "flow": {
-  "name": "Şarj kalemi",
+  "name": "Charging stylus",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "şarja ihtiyacım mı var? "
+     "text": "do I need charging? "
     }
    }
   ],

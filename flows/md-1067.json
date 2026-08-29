@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Neue Nachricht empfangen"
+  "en": "New message received"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by K.H. (#1067, 6 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/1067"
  },
  "flow": {
-  "name": "Neue Nachricht empfangen",
+  "name": "New message received",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "neue Nachricht empfangen"
+     "text": "new message received"
     }
    }
   ],

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Всплывающие уведомления"
+  "en": "Pop-up notifications"
  },
  "description": {
   "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by VoronenokImposterYT (#9123, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9123"
  },
  "flow": {
-  "name": "Всплывающие уведомления",
+  "name": "Pop-up notifications",
   "enabled": false,
   "steps": [
    {

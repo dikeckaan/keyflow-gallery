@@ -1,0 +1,170 @@
+{
+ "title": {
+  "en": "Richnid Clone"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 20 steps. Adapted from a MacroDroid template by Nur Ikhsan (#7739, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7739,
+  "author": "Nur Ikhsan",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7739"
+ },
+ "flow": {
+  "name": "Richnid Clone",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "10"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Continue"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Dari Rp 20,000"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Ambil sekarang"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "200"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "OK"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "550",
+     "y": "1400"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Kirim order"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "id.richnx306,id.richnx307,id.richnx308,id.richnx309,id.richnx310,id.richnx200,id.richnx201,id.richnx202,id.richnx203,id.richnx204,id.richnx205,id.richnx206,id.richnx207,id.richnx208,id.richnx209,id.richnx210,id.richnx211,id.richnx212,id.richnx213,id.richnx214,id.richnx215,id.richnx216,id.richnx217,id.richnx218,id.richnx219,id.richnx220,id.richnx221,id.richnx101,id.richnx222,id.richnx223,id.richnx102,id.richnx224,id.richnx103,id.richnx225,id.richnx104,id.richnx226,id.richnx105,id.richnx227,id.richnx106,id.richnx228,id.richnx107,id.richnx229,id.richnx108,id.richnx109,id.richnx230,id.richnx110,id.richnx231,id.richnx111,id.richnx232,id.richnx112,id.richnx233,id.richnx113,id.richnx234,id.richnx235,id.richnx114,id.richnx236,id.richnx115,id.richnx237,id.richnx116,id.richnx238,id.richnx117,id.richnx239,id.richnx118,id.richnx119,id.richnx240,id.richnx241,id.richnx120,id.richnx242,id.richnx121,id.richnx243,id.richnx122,id.richnx244,id.richnx123,id.richnx245,id.richnx124,id.richnx246,id.richnx125,id.richnx247,id.richnx126,id.richnx248,id.richnx127,id.richnx249,id.richnx128,id.richnx129,id.richnx250,id.richnx251,id.richnx130,id.richnx252,id.richnx131,id.richnx253,id.richnx132,id.richnx254,id.richnx133,id.richnx255,id.richnx134,id.richnx256,id.richnx135,id.richnx257,id.richnx136,id.richnx258,id.richnx137,id.richnx259,id.richnx138,id.richnx139,id.richn.app,id.richnx260,id.richnx261,id.richnx140,id.richnx262,id.richnx141,id.richnx263,id.richnx142,id.richnx264,id.richnx143,id.richnx265,id.richnx144,id.richnx266,id.richnx145,id.richnx267,id.richnx146,id.richnx268,id.richnx147,id.richnx269,id.richnx148,id.richnx149,id.richnx270,id.richnx271,id.richnx150,id.richnx272,id.richnx151,id.richnx273,id.richnx152,id.richnx274,id.richnx153,id.richnx275,id.richnx154,id.richnx276,id.richnx155,id.richnx277,id.richnx156,id.richnx278,id.richnx157,id.richnx279,id.richnx158,id.richnx159,id.richnx280,id.richnx281,id.richnx160,id.richnx282,id.richnx161,id.richnx283,id.richnx162,id.richnx284,id.richnx163,id.richnx285,id.richnx164,id.richnx286,id.richnx165,id.richnx287,id.richnx166,id.richnx288,id.richnx167,id.richnx289,id.richnx168,id.richnx169,id.richnx290,id.richnx291,id.richnx170,id.richnx292,id.richnx171,id.richnx293,id.richnx172,id.richnx294,id.richnx173,id.richnx295,id.richnx174,id.richnx296,id.richnx175,id.richnx297,id.richnx176,id.richnx298,id.richnx177,id.richnx299,id.richnx178,id.richnx179,id.richnx180,id.richnx181,id.richnx182,id.richnx183,id.richnx184,id.richnx185,id.richnx186,id.richnx187,id.richnx188,id.richnx189,id.richnx190,id.richnx191,id.richnx192,id.richnx193,id.richnx194,id.richnx195,id.richnx196,id.richnx197,id.richnx198,id.richnx199,id.richnx300,id.richnx301,id.richnx302,id.richnx303,id.richnx304,id.richnx305"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,221 @@
+{
+ "title": {
+  "en": "NetGuard firewall and lock configurator"
+ },
+ "description": {
+  "en": "Trigger: app installed. 27 steps. Adapted from a MacroDroid template by Lawsonator (#254, 13 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 254,
+  "author": "Lawsonator",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/254"
+ },
+ "flow": {
+  "name": "NetGuard firewall and lock configurator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$app"
+    },
+    "var": "NewApp"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "New app",
+     "text": "Press for new app config"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$NewApp"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "!=",
+     "right": "APP_INSTALLED"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Options",
+     "text": "Configure firewall?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "eu.faircode.netguard"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "600",
+     "y": "156"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Back"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "5 seconds until next action, use this time to configure firewall"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Options",
+     "text": "Configure lock?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "mstoic.apps.applock"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Search"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Back"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "999",
+     "y": "506"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "WhatsApp için farklı bildirim"
+  "en": "Different notification for WhatsApp"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by paprika (#665, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/665"
  },
  "flow": {
-  "name": "WhatsApp için farklı bildirim",
+  "name": "Different notification for WhatsApp",
   "enabled": false,
   "steps": [
    {

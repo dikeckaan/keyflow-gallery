@@ -60,7 +60,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "entrada"
+     "text": "input"
     }
    },
    {

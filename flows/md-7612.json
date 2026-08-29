@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "자동 자가진단"
+  "en": "Auto self-diagnosis"
  },
  "description": {
   "en": "Trigger: time. 1 step. Adapted from a MacroDroid template by hacker J (#7612, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7612"
  },
  "flow": {
-  "name": "자동 자가진단",
+  "name": "Auto self-diagnosis",
   "enabled": false,
   "steps": [
    {

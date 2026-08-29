@@ -1,0 +1,95 @@
+{
+ "title": {
+  "en": "Set volume"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 8 steps. Adapted from a MacroDroid template by InternetMC (#4890, 4 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4890,
+  "author": "InternetMC",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4890"
+ },
+ "flow": {
+  "name": "Set volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "50"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume set to $media_1%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume set to $media_0%"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.miui.videoplayer,com.andevapps.ontv,com.mxtech.videoplayer.ad,com.android.soundrecorder,com.miui.fm"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.miui.videoplayer,com.andevapps.ontv,com.mxtech.videoplayer.ad,com.android.soundrecorder,com.miui.fm"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

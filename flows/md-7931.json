@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "充電してください"
+  "en": "Please charge"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by クリシェ (#7931, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7931"
  },
  "flow": {
-  "name": "充電してください",
+  "name": "Please charge",
   "enabled": false,
   "steps": [
    {

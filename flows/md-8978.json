@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Charge monitor."
+ },
+ "description": {
+  "en": "Trigger: battery above, battery below. 2 steps. Adapted from a MacroDroid template by Wanlian (#8978, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8978,
+  "author": "Wanlian",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8978"
+ },
+ "flow": {
+  "name": "Charge monitor.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery charged to 100%. Unplug the charger."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery down to 15%. Connect the charger."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

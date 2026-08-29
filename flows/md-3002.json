@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Huawei Freebuds 3 mute on connect"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth. 4 steps. Adapted from a MacroDroid template by Romanglem (#3002, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3002,
+  "author": "Romanglem",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3002"
+ },
+ "flow": {
+  "name": "Huawei Freebuds 3 mute on connect",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:FreeBuds 3"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:FreeBuds 3"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "YouTube açtığında Telefonu sessize al"
+  "en": "Mute phone when YouTube opens"
  },
  "description": {
   "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by viski (#5105, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5105"
  },
  "flow": {
-  "name": "YouTube açtığında Telefonu sessize al",
+  "name": "Mute phone when YouTube opens",
   "enabled": false,
   "steps": [
    {

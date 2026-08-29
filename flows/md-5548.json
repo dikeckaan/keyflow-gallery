@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Battery full🔋🔋"
+ },
+ "description": {
+  "en": "Trigger: battery above. 4 steps. Adapted from a MacroDroid template by BB¹²RISINGշx (#5548, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5548,
+  "author": "BB¹²RISINGշx",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5548"
+ },
+ "flow": {
+  "name": "Battery full🔋🔋",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Battery is full.",
+     "text": "$battery_temp°C"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

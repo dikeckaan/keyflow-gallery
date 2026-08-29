@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Display an bei aufklappen"
+  "en": "Screen on when flipped open"
  },
  "description": {
   "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by Goku (#489, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/489"
  },
  "flow": {
-  "name": "Display an bei aufklappen",
+  "name": "Screen on when flipped open",
   "enabled": false,
   "steps": [
    {

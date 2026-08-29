@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Screen awake(will never close when the specific app on foreg"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 1 step. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2649, 179 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2649,
+  "author": "Ihtsham-ulhuq",
+  "stars": 179,
+  "url": "https://templates.macrodroid.com/view/2649"
+ },
+ "flow": {
+  "name": "Screen awake(will never close when the specific app on foreg",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp,com.snaptube.premium,com.facebook.katana,com.google.android.youtube,com.instagram.android,com.android.chrome"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.whatsapp,com.snaptube.premium,com.facebook.katana,com.google.android.youtube,com.instagram.android,com.android.chrome"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

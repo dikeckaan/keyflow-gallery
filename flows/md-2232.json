@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Perfil de som"
+  "en": "Sound profile"
  },
  "description": {
   "en": "Trigger: shortcut. 11 steps. Adapted from a MacroDroid template by macrojúnior (#2232, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2232"
  },
  "flow": {
-  "name": "Perfil de som",
+  "name": "Sound profile",
   "enabled": false,
   "steps": [
    {
@@ -48,7 +48,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "modo normal"
+     "text": "normal mode"
     }
    },
    {
@@ -83,7 +83,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "modo vibração ativo"
+     "text": "vibrate mode on"
     }
    },
    {

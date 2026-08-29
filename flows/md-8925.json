@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "Programmable Do Not Disturb"
+ },
+ "description": {
+  "en": "Trigger: time, time. 4 steps. Adapted from a MacroDroid template by macrojúnior (#8925, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8925,
+  "author": "macrojúnior",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8925"
+ },
+ "flow": {
+  "name": "Programmable Do Not Disturb",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "02:30",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "09:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

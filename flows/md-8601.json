@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "🇧🇷 Ler mensagem apagada do WhatsApp"
+  "en": "🇧🇷 Read deleted WhatsApp message"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by Tiago M. Barreto (#8601, 98 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8601"
  },
  "flow": {
-  "name": "🇧🇷 Ler mensagem apagada do WhatsApp",
+  "name": "🇧🇷 Read deleted WhatsApp message",
   "enabled": false,
   "steps": [
    {

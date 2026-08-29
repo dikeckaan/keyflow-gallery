@@ -1,0 +1,162 @@
+{
+ "title": {
+  "en": "Config W.U.C."
+ },
+ "description": {
+  "en": "Trigger: shortcut. 16 steps. Adapted from a MacroDroid template by Vince77 (#6593, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6593,
+  "author": "Vince77",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6593"
+ },
+ "flow": {
+  "name": "Config W.U.C.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wSleepVol",
+     "hint": ""
+    },
+    "var": "wSleepVol"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wSleepFlip",
+     "hint": ""
+    },
+    "var": "wSleepFlip"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or2"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wSleepFlip",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or2"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wSleepVol",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or2"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or2",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$wSleepDur/60"
+    },
+    "var": "wSleepDur"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wSleepDur",
+     "hint": ""
+    },
+    "var": "wSleepDur"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$wSleepDur*60"
+    },
+    "var": "wSleepDur"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wVolMin",
+     "hint": ""
+    },
+    "var": "wVolMin"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wVolMax",
+     "hint": ""
+    },
+    "var": "wVolMax"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wStopUSB",
+     "hint": ""
+    },
+    "var": "wStopUSB"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wPowerPause",
+     "hint": ""
+    },
+    "var": "wPowerPause"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "wNotDisturb",
+     "hint": ""
+    },
+    "var": "wNotDisturb"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

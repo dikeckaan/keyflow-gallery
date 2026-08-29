@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "Sync maps with volume"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by リリア (#11624, 5 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11624,
+  "author": "リリア",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/11624"
+ },
+ "flow": {
+  "name": "Sync maps with volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume $volume%"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume $volume%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.maps"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.maps"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

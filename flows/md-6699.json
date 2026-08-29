@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Alarma Spotify 2⏲️🎶"
+  "en": "Spotify Alarm 2⏲️🎶"
  },
  "description": {
   "en": "Trigger: time. 8 steps. Adapted from a MacroDroid template by estebanofff (#6699, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6699"
  },
  "flow": {
-  "name": "Alarma Spotify 2⏲️🎶",
+  "name": "Spotify Alarm 2⏲️🎶",
   "enabled": false,
   "steps": [
    {

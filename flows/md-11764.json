@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "イヤホンを抜くと消音する"
+  "en": "Mute when earphones are unplugged"
  },
  "description": {
   "en": "Trigger: headset. 5 steps. Adapted from a MacroDroid template by とも！ (#11764, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/11764"
  },
  "flow": {
-  "name": "イヤホンを抜くと消音する",
+  "name": "Mute when earphones are unplugged",
   "enabled": false,
   "steps": [
    {

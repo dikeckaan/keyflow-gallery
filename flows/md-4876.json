@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Desligar tela"
+  "en": "Turn off screen"
  },
  "description": {
   "en": "Trigger: flip. 1 step. Adapted from a MacroDroid template by Gustavo_56 (#4876, 15 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4876"
  },
  "flow": {
-  "name": "Desligar tela",
+  "name": "Turn off screen",
   "enabled": false,
   "steps": [
    {

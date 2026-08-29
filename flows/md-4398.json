@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Foto SPY"
+  "en": "SPY Photo"
  },
  "description": {
   "en": "Trigger: screen. 1 step. Adapted from a MacroDroid template by Jarekcom (#4398, 10 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4398"
  },
  "flow": {
-  "name": "Foto SPY",
+  "name": "SPY Photo",
   "enabled": false,
   "steps": [
    {

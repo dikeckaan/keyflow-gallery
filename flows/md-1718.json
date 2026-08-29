@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Bluetooth接続"
+  "en": "Bluetooth Connection"
  },
  "description": {
   "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by 椎名 純 (#1718, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1718"
  },
  "flow": {
-  "name": "Bluetooth接続",
+  "name": "Bluetooth Connection",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "mobile data only (wifion) 2"
+ },
+ "description": {
+  "en": "Trigger: app background. 4 steps. Adapted from a MacroDroid template by Gevin (#5146, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5146,
+  "author": "Gevin",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5146"
+ },
+ "flow": {
+  "name": "mobile data only (wifion) 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.facebook.lite,com.facebook.katana,com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

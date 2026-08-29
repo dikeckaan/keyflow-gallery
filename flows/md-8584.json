@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "100% batery"
+ },
+ "description": {
+  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by TerryCDuarte (#8584, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8584,
+  "author": "TerryCDuarte",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8584"
+ },
+ "flow": {
+  "name": "100% batery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery full, unplug from charger"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

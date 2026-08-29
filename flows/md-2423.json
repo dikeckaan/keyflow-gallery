@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "音量ライト"
+  "en": "Volume light"
  },
  "description": {
   "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by ぷーたん (#2423, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2423"
  },
  "flow": {
-  "name": "音量ライト",
+  "name": "Volume light",
   "enabled": false,
   "steps": [
    {

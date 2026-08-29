@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Берет зарядку"
+  "en": "It's charging"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Gor Mazhinyan (#6721, 44 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6721"
  },
  "flow": {
-  "name": "Берет зарядку",
+  "name": "It's charging",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Спасибо Сэр"
+     "text": "Thank you Sir"
     }
    }
   ],

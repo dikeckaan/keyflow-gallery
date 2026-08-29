@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Spotify Auto Fones"
+  "en": "Spotify Auto Headphones"
  },
  "description": {
   "en": "Trigger: headset. 3 steps. Adapted from a MacroDroid template by Ângelo Carvalho (#11019, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/11019"
  },
  "flow": {
-  "name": "Spotify Auto Fones",
+  "name": "Spotify Auto Headphones",
   "enabled": false,
   "steps": [
    {

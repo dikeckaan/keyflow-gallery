@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "Whatsapp ready"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 5 steps. Adapted from a MacroDroid template by João Farias (#9533, 5 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9533,
+  "author": "João Farias",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9533"
+ },
+ "flow": {
+  "name": "Whatsapp ready",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "40"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "55"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Шаринган"
+  "en": "Sharingan"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Uzumaki Naruto (#6886, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6886"
  },
  "flow": {
-  "name": "Шаринган",
+  "name": "Sharingan",
   "enabled": false,
   "steps": [
    {

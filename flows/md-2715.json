@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Atalho lanterna"
+  "en": "Flashlight shortcut"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by h-cyber (#2715, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2715"
  },
  "flow": {
-  "name": "Atalho lanterna",
+  "name": "Flashlight shortcut",
   "enabled": false,
   "steps": [
    {

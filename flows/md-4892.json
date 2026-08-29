@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Şarj bağlantısı bildirimi"
+  "en": "Charger connection notification"
  },
  "description": {
   "en": "Trigger: power, power. 7 steps. Adapted from a MacroDroid template by berkaycnty (#4892, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4892"
  },
  "flow": {
-  "name": "Şarj bağlantısı bildirimi",
+  "name": "Charger connection notification",
   "enabled": false,
   "steps": [
    {
@@ -38,7 +38,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "⚠️ŞARJ ÇIKARTILDI⚠️\n              PİL: %$battery"
+     "text": "⚠️CHARGER UNPLUGGED⚠️\n              BATTERY: $battery%"
     }
    },
    {
@@ -59,7 +59,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "⚡⚡HIZLI ŞARJ BAĞLANDI⚡⚡\n                      PİL: %$battery"
+     "text": "⚡⚡FAST CHARGER CONNECTED⚡⚡\n                      BATTERY: $battery%"
     }
    },
    {

@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Puoi scollegare il telefono, la batteria è al $battery%"
+     "text": "You can unplug the phone, the battery is at $battery%"
     }
    }
   ],

@@ -1,0 +1,162 @@
+{
+ "title": {
+  "en": "headphones"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 20 steps. Adapted from a MacroDroid template by Anurag Shukla (#5730, 4 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5730,
+  "author": "Anurag Shukla",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5730"
+ },
+ "flow": {
+  "name": "headphones",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🎧 Headphones Connected"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Playing Music in 3 ..."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Playing Music in 2 ..."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Playing Music in 1 ..."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Now Playing"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "🎧 Headphones Removed"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Music Paused"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Удобная блокировка/Convenient lock"
+  "en": "Convenient lock"
  },
  "description": {
   "en": "Trigger: flip. 7 steps. Adapted from a MacroDroid template by Morli_k2 (#2419, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2419"
  },
  "flow": {
-  "name": "Удобная блокировка/Convenient lock",
+  "name": "Convenient lock",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "WIDGET"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 4 steps. Adapted from a MacroDroid template by NAKHUMPUTA28 (#8139, 1 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8139,
+  "author": "NAKHUMPUTA28",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8139"
+ },
+ "flow": {
+  "name": "WIDGET",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHORTCUT"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "cancel",
+     "text": "action"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

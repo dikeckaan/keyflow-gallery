@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Talking charger"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 3 steps. Adapted from a MacroDroid template by VladossKawaii (#6064, 7 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6064,
+  "author": "VladossKawaii",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/6064"
+ },
+ "flow": {
+  "name": "Talking charger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger connected."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charger disconnected."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charging complete."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

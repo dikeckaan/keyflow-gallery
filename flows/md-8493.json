@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregador conectado"
+  "en": "Charger connected"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by adairfolmer (#8493, 4 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8493"
  },
  "flow": {
-  "name": "Carregador conectado",
+  "name": "Charger connected",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Carregador conectado. Iniciando carregamento. Avisarei quando estiver carregado."
+     "text": "Charger connected. Charging started. I'll let you know when it's charged."
     }
    },
    {

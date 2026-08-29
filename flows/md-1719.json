@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Bluetooth connection off"
+ },
+ "description": {
+  "en": "Trigger: app background. 3 steps. Adapted from a MacroDroid template by 椎名 純 (#1719, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1719,
+  "author": "椎名 純",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1719"
+ },
+ "flow": {
+  "name": "Bluetooth connection off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BLUETOOTH_ON",
+    "var": "bluetooth_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$bluetooth_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.topstep.fitcloud,com.amazon.mp3,com.sonyericsson.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

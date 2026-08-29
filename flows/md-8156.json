@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Разряд"
+  "en": "Discharge"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Zubr68 (#8156, 1 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8156"
  },
  "flow": {
-  "name": "Разряд",
+  "name": "Discharge",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Слав,ну ты чего?Забыл про меня? мне пипец заряда почти нет"
+     "text": "Slava, what's up? Forgot about me? I'm almost out of charge, damn it"
     }
    }
   ],

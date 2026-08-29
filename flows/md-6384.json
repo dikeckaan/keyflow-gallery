@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lanza botón rojo fichar"
+  "en": "Launch red clock-in button"
  },
  "description": {
   "en": "Trigger: time. 1 step. Adapted from a MacroDroid template by FCM (#6384, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6384"
  },
  "flow": {
-  "name": "Lanza botón rojo fichar",
+  "name": "Launch red clock-in button",
   "enabled": false,
   "steps": [
    {

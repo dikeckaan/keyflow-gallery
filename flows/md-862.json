@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Lightning screen rotate"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 2 steps. Adapted from a MacroDroid template by pr3jker (#862, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 862,
+  "author": "pr3jker",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/862"
+ },
+ "flow": {
+  "name": "Lightning screen rotate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "acr.browser.lightning"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "acr.browser.lightning"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

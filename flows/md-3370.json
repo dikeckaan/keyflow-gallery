@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Olvido de teléfono"
+  "en": "Forgotten phone"
  },
  "description": {
   "en": "Trigger: bluetooth. 5 steps. Adapted from a MacroDroid template by *** AJCX *** (#3370, 14 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3370"
  },
  "flow": {
-  "name": "Olvido de teléfono",
+  "name": "Forgotten phone",
   "enabled": false,
   "steps": [
    {
@@ -29,14 +29,14 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "¡¡¡ ATENCIÓN !!!",
-     "text": "Se olvida su teléfono, recójalo."
+     "title": "ATTENTION !!!",
+     "text": "You're forgetting your phone, pick it up."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "¡¡Atención!!.   Se olvida su teléfono.   Recójalo, por favor."
+     "text": "Attention!!.   You're forgetting your phone.   Please pick it up."
     }
    },
    {

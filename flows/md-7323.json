@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Вввввв"
+  "en": "Vvvvvv"
  },
  "description": {
   "en": "Trigger: power. 5 steps. Adapted from a MacroDroid template by romanqw (#7323, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7323"
  },
  "flow": {
-  "name": "Вввввв",
+  "name": "Vvvvvv",
   "enabled": false,
   "steps": [
    {

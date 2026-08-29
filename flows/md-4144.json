@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Screen auto-rotate"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Kratos410 (#4144, 15 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4144,
+  "author": "Kratos410",
+  "stars": 15,
+  "url": "https://templates.macrodroid.com/view/4144"
+ },
+ "flow": {
+  "name": "Screen auto-rotate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube,com.mxtech.videoplayer.pro,com.cifrasoft.telefm,ru.iptvremote.android.iptv.pro,dkc.video.hdbox"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "us.zoom.videomeetings,com.google.android.youtube,com.mxtech.videoplayer.pro,com.cifrasoft.telefm,ru.iptvremote.android.iptv.pro,dkc.video.hdbox"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "插耳机音量调节"
+  "en": "Adjust volume when earphones plugged in"
  },
  "description": {
   "en": "Trigger: bluetooth, headset. 4 steps. Adapted from a MacroDroid template by 似若、尘埃 (#9384, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9384"
  },
  "flow": {
-  "name": "插耳机音量调节",
+  "name": "Adjust volume when earphones plugged in",
   "enabled": false,
   "steps": [
    {

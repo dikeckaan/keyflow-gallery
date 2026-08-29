@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Фонарик"
+  "en": "Flashlight"
  },
  "description": {
   "en": "Trigger: manual. 1 step. Adapted from a MacroDroid template by ARCHOS31 (#7330, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7330"
  },
  "flow": {
-  "name": "Фонарик",
+  "name": "Flashlight",
   "enabled": false,
   "steps": [
    {

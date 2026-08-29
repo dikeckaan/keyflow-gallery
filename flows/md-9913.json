@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "WhatsApp блокиратор | RU"
+  "en": "WhatsApp blocker | RU"
  },
  "description": {
   "en": "Trigger: app foreground. 18 steps. Adapted from a MacroDroid template by Godзя (#9913, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9913"
  },
  "flow": {
-  "name": "WhatsApp блокиратор | RU",
+  "name": "WhatsApp blocker | RU",
   "enabled": false,
   "steps": [
    {
@@ -41,7 +41,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Приложение защищено\nТребуется PIN-код"
+     "text": "App is protected\nPIN code required"
     }
    },
    {
@@ -79,7 +79,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "PIN-код подтверждён\nБлокировка приложения снята"
+     "text": "PIN code confirmed\nApp lock removed"
     }
    },
    {
@@ -126,7 +126,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Пароль введён не верно."
+     "text": "Incorrect password entered."
     }
    },
    {

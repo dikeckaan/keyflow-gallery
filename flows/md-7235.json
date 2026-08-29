@@ -38,7 +38,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "подключено,заряд $battery %"
+     "text": "connected,charge $battery %"
     }
    },
    {
@@ -59,7 +59,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "отключено, заряд $battery %"
+     "text": "disconnected, charge $battery %"
     }
    },
    {

@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Ringer Auto On/Off"
+ },
+ "description": {
+  "en": "Trigger: screen, screen. 4 steps. Adapted from a MacroDroid template by BlackShadow2804 (#7616, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7616,
+  "author": "BlackShadow2804",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7616"
+ },
+ "flow": {
+  "name": "Ringer Auto On/Off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

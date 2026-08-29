@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lade Begrüßung"
+  "en": "Charging greeting"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Linopix (#7371, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7371"
  },
  "flow": {
-  "name": "Lade Begrüßung",
+  "name": "Charging greeting",
   "enabled": false,
   "steps": [
    {
@@ -27,7 +27,7 @@
     "type": "NOTIFICATION",
     "params": {
      "title": "$battery %",
-     "text": "Du Hast Gerade $battery % dein Handy wird Geladen"
+     "text": "You're at $battery % right now, your phone is charging"
     }
    }
   ],

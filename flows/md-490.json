@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Display aus, wenn gesperrt zugeklappt"
+  "en": "Screen off when locked and closed"
  },
  "description": {
   "en": "Trigger: proximity. 5 steps. Adapted from a MacroDroid template by Goku (#490, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/490"
  },
  "flow": {
-  "name": "Display aus, wenn gesperrt zugeklappt",
+  "name": "Screen off when locked and closed",
   "enabled": false,
   "steps": [
    {

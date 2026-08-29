@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Bluetooth"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth. 6 steps. Adapted from a MacroDroid template by macrojúnior (#2135, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2135,
+  "author": "macrojúnior",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2135"
+ },
+ "flow": {
+  "name": "Bluetooth",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "bluetooth device connected. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "bluetooth device disconnected. "
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Qualquer dispositivo"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

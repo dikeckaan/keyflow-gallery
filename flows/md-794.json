@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "SlowBrightnes"
+ },
+ "description": {
+  "en": "Trigger: screen, screen. 10 steps. Adapted from a MacroDroid template by Knowledge is Power (#794, 9 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 794,
+  "author": "Knowledge is Power",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/794"
+ },
+ "flow": {
+  "name": "SlowBrightnes",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "bright_level"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "next_bright"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "30"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$next_bright + 1"
+    },
+    "var": "next_bright"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

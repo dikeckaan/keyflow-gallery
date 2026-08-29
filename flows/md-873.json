@@ -1,0 +1,87 @@
+{
+ "title": {
+  "en": "Battery Doctor"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery above, battery above, battery above, battery above, battery above. 2 steps. Adapted from a MacroDroid template by Serkaj (#873, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 873,
+  "author": "Serkaj",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/873"
+ },
+ "flow": {
+  "name": "Battery Doctor",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "15"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "25"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "35"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "85"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "95"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

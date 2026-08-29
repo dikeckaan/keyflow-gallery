@@ -28,7 +28,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "알림사항이 있습니다."
+     "text": "You have a notification."
     }
    }
   ],

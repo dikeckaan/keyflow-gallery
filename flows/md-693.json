@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "動画アプリ再生制御"
+  "en": "Video app playback control"
  },
  "description": {
   "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by hana (#693, 7 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/693"
  },
  "flow": {
-  "name": "動画アプリ再生制御",
+  "name": "Video app playback control",
   "enabled": false,
   "steps": [
    {
@@ -37,8 +37,8 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "動画を観るならWi-Fi接続で！",
-     "text": "現在Wi-Fi接続されていません。\nLTE接続時に動画を視聴し過ぎるとデータ量超過となり、通信料金が上がったり速度制限がかかったりするので注意しましょう。"
+     "title": "Watch videos on Wi-Fi!",
+     "text": "Not currently connected to Wi-Fi.\nWatching too many videos on LTE can exceed your data allowance, raising your bill or triggering speed throttling, so be careful."
     }
    },
    {

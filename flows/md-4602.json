@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Дневной режим"
+  "en": "Day mode"
  },
  "description": {
   "en": "Trigger: manual. 7 steps. Adapted from a MacroDroid template by Langsuir (#4602, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4602"
  },
  "flow": {
-  "name": "Дневной режим",
+  "name": "Day mode",
   "enabled": false,
   "steps": [
    {
@@ -60,7 +60,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Дневной режим вкл"
+     "text": "Day mode on"
     }
    }
   ],

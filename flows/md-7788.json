@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "音を鳴らす"
+  "en": "Play a sound"
  },
  "description": {
   "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by スライム (#7788, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7788"
  },
  "flow": {
-  "name": "音を鳴らす",
+  "name": "Play a sound",
   "enabled": false,
   "steps": [
    {

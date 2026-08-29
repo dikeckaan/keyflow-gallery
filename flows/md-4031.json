@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ekran Kilidi Karşılaması"
+  "en": "Lock Screen Greeting"
  },
  "description": {
   "en": "Trigger: unlocked. 1 step. Adapted from a MacroDroid template by BDenizG (#4031, 1 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/4031"
  },
  "flow": {
-  "name": "Ekran Kilidi Karşılaması",
+  "name": "Lock Screen Greeting",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Merhaba Nasıl Yardımcı Olabilirim"
+     "text": "Hello, how can I help you"
     }
    }
   ],

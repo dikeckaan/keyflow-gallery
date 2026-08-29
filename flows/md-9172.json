@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "For SHAREit (Exiting)"
+ },
+ "description": {
+  "en": "Trigger: app background. 2 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#9172, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9172,
+  "author": "HADIZGAMER06",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9172"
+ },
+ "flow": {
+  "name": "For SHAREit (Exiting)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.lenovo.anyshare.gps"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "하늘이시여 삼성"
+  "en": "Oh Heavens Samsung"
  },
  "description": {
   "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by seng (#4620, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4620"
  },
  "flow": {
-  "name": "하늘이시여 삼성",
+  "name": "Oh Heavens Samsung",
   "enabled": false,
   "steps": [
    {

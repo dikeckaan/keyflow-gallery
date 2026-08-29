@@ -1,0 +1,87 @@
+{
+ "title": {
+  "en": "Pill taken"
+ },
+ "description": {
+  "en": "Trigger: unlocked, time. 6 steps. Adapted from a MacroDroid template by Develop-it (#6671, 27 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6671,
+  "author": "Develop-it",
+  "stars": 27,
+  "url": "https://templates.macrodroid.com/view/6671"
+ },
+ "flow": {
+  "name": "Pill taken",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Pill taken"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Pill taken",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Pill",
+     "text": "Is the pill taken ?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Pill taken"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "TIME",
+    "param": "12:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

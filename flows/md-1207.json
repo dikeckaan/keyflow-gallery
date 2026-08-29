@@ -1,0 +1,114 @@
+{
+ "title": {
+  "en": "Reminder for missed WhatsApp messages"
+ },
+ "description": {
+  "en": "Trigger: screen, notification. 10 steps. Adapted from a MacroDroid template by deepak027 (#1207, 5 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1207,
+  "author": "deepak027",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1207"
+ },
+ "flow": {
+  "name": "Reminder for missed WhatsApp messages",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "telegram"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$telegram",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "2"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "message(s) missed"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Message(s) missed",
+     "text": "have you checked?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "telegram"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

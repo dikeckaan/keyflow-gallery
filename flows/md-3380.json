@@ -1,0 +1,211 @@
+{
+ "title": {
+  "en": "Car Mode"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, power, bluetooth, power. 26 steps. Adapted from a MacroDroid template by Swain (#3380, 12 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3380,
+  "author": "Swain",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/3380"
+ },
+ "flow": {
+  "name": "Car Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "de.blitzer.plus"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.waze"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "de.blitzer.plus"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.waze"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "POWER"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "de.blitzer.KILL_APP",
+     "data": ""
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "200"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "Eliran_Close_Intent",
+     "data": ""
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "de.blitzer.KILL_APP",
+     "data": ""
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "200"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "Eliran_Close_Intent",
+     "data": ""
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:MVH-S300BT"
+   },
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:MVH-S300BT"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,117 @@
+{
+ "title": {
+  "en": "💪Show volume control buttons in media playback apps(🔹2)"
+ },
+ "description": {
+  "en": "Trigger: app background, app foreground. 11 steps. Adapted from a MacroDroid template by Tomons (#9926, 12 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9926,
+  "author": "Tomons",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/9926"
+ },
+ "flow": {
+  "name": "💪Show volume control buttons in media playback apps(🔹2)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Youtubeや音楽アプリを開いたときにだけ音量を調整するフロートボタンが登場!①（②のマクロも共にダウンロードすることが必須です。）＃ ⚠注意 ＃ You tube を開いている時以外はこのマクロは無効の状態になっているはずです。",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Youtubeや音楽アプリを開いたときにだけ音量を調整するフロートボタンが登場!①（②のマクロも共にダウンロードすることが必須です。）＃ ⚠注意 ＃ You tube を開いている時以外はこのマクロは無効の状態になっているはずです。",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "5"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Youtubeや音楽アプリを開いたときにだけ音量を調整するフロートボタンが登場!①（②のマクロも共にダウンロードすることが必須です。）＃ ⚠注意 ＃ You tube を開いている時以外はこのマクロは無効の状態になっているはずです。",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "org.mozilla.firefox,jp.linecorp.linemusic.android,com.google.android.youtube"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "org.chromium.webapk.ad4dabe16b0cd7233,com.felicanetworks.mfm.main,com.google.android.keep,jp.wifishare.townwifi,org.nixgame.ruler,com.eyefilter.nightmode.bluelightfilter,jp.co.minds_net.msgnotifypro,jp.tanyu.SmartAlarmFree,com.sonyericsson.android.camera,com.github.ericytsang.screenfilter.app.android,com.whicons.iconpack,com.kddi.android.au_wifi_connect2,com.mogmet.onenightwerewolf,com.kddi.datacharge,com.tombayley.statusbar,com.somc.sov42.onlinemanual,jp.co.bronco.app.bronco,com.google.android.apps.docs.editors.slides,com.google.android.deskclock,com.google.android.apps.photos,com.kddi.android.mamoru,org.kustom.lockscreen,jettoast.copyhistory,com.discord,com.sonyericsson.androidapp.sehome,com.google.android.apps.maps,com.google.android.apps.tachyon,com.droidinfinity.heartratemonitor,com.kwakami.tv_japan,us.zoom.videomeetings,com.Picturesque.FingerSignatureLockScreen,com.kddi.android.cmail,com.anddoes.notifier,com.google.android.googlequicksearchbox,com.google.ar.lens,org.mozilla.firefox,org.mightyfrog.android.simplenotepad,com.ksxkq.autoclick,com.gamestar.pianoperfect,jp.snowlife01.android.autooptimization,jp.naver.line.android,com.arlosoft.macrodroid.helper,ninja.sesame.app.edge,com.exovoid.weather.app,com.google.android.calculator,org.kustom.widget,com.sony.nfx.app.sfrc,com.android.settings,com.brave.browser,com.kddi.android.aumail,com.google.android.apps.youtube.music,jp.co.vish.bconnect,com.kouzoh.mercari,jp.moppy.app,com.minma.icon.free,com.mobisystems.fileman,song.y.j.mygesturefree,com.kddi.market,jp.kaikatsu.official,com.google.android.apps.docs.editors.docs,com.google.android.apps.meetings,com.android.vending,com.kddi.cs.app001,com.google.android.apps.nbu.files,com.ryanmkelly.me.orbis,com.android.chrome,com.google.android.apps.paidtasks,org.chromium.webapk.a59a2c15c3031c401,hukkwgt.kustom.pack,com.google.android.apps.docs,jp.snowlife01.android.optimization,com.google.android.youtube,com.google.android.apps.subscriptions.red,rk.android.app.shortcutmaker,com.kddi.selfcare.client,jp.wowma.app,com.jongho.silentCamera,com.google.android.apps.classroom,com.droidfoundry.tools,com.sonymobile.xperia.guide,com.google.android.videos,com.arlosoft.macrodroid,com.google.android.contacts,com.hecorat.screenrecorder.free,qlocker.gesture,com.camel.corp.universalcopy,com.example.myapplicationnavigation,com.facebook.orca,com.teslacoilsw.launcher,com.whatsapp,com.anddoes.launcher,jp.linecorp.linemusic.android,com.google.android.apps.docs.editors.sheets,com.google.android.dialer,com.google.android.gm,nu.nav.bar,com.android.traceur,com.google.android.apps.magazines,com.activesofthk.backbutton,com.google.android.calendar"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

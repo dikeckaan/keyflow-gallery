@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Notificacion al Desbloquear"
+  "en": "Notification on Unlock"
  },
  "description": {
   "en": "Trigger: unlocked. 3 steps. Adapted from a MacroDroid template by Malgenio (#4531, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4531"
  },
  "flow": {
-  "name": "Notificacion al Desbloquear",
+  "name": "Notification on Unlock",
   "enabled": false,
   "steps": [
    {
@@ -32,7 +32,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Bienvenido  $battery% de carga"
+     "text": "Welcome  $battery% charge"
     }
    }
   ],

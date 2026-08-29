@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Macro Teste do sistema."
+  "en": "System test macro."
  },
  "description": {
   "en": "Trigger: interval. 64 steps. Adapted from a MacroDroid template by Alcion (#505, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/505"
  },
  "flow": {
-  "name": "Macro Teste do sistema.",
+  "name": "System test macro.",
   "enabled": false,
   "steps": [
    {
@@ -41,7 +41,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Iniciar Sistema"
+     "text": "Start System"
     }
    },
    {
@@ -53,7 +53,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Iniciando Sistema"
+     "text": "Starting System"
     }
    },
    {
@@ -124,7 +124,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "calculando...."
+     "text": "calculating...."
     }
    },
    {
@@ -136,7 +136,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Cauculando"
+     "text": "Calculating"
     }
    },
    {
@@ -167,7 +167,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "reajustando......"
+     "text": "readjusting......"
     }
    },
    {
@@ -185,7 +185,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "reajustado...."
+     "text": "readjusted...."
     }
    },
    {
@@ -216,7 +216,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "calibrando sistema......"
+     "text": "calibrating system......"
     }
    },
    {
@@ -228,7 +228,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "calibrando sistema....."
+     "text": "calibrating system....."
     }
    },
    {
@@ -258,7 +258,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Aguarde um pouco....."
+     "text": "Please wait a moment....."
     }
    },
    {
@@ -270,7 +270,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "aguarde um pouco...."
+     "text": "please wait a moment...."
     }
    },
    {
@@ -369,7 +369,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Sistema pronto para uso...."
+     "text": "System ready for use...."
     }
    },
    {
@@ -393,13 +393,13 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Sistema pronto para uso..."
+     "text": "System ready for use..."
     }
    },
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "tudo fora de perigo ",
+     "title": "all out of danger ",
      "text": "$battery_temp C° $day_name $day_of_month $year"
     }
    }

@@ -1,0 +1,83 @@
+{
+ "title": {
+  "en": "Toggle volume on WhatsApp open close"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by manishsethi (#2295, 0 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2295,
+  "author": "manishsethi",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2295"
+ },
+ "flow": {
+  "name": "Toggle volume on WhatsApp open close",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume changed to 0%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "60"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume changed to 60%"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

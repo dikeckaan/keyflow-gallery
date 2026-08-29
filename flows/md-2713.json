@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "サイレント モードの切り替え"
+  "en": "Toggle silent mode"
  },
  "description": {
   "en": "Trigger: shake, shortcut. 6 steps. Adapted from a MacroDroid template by maeda (#2713, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2713"
  },
  "flow": {
-  "name": "サイレント モードの切り替え",
+  "name": "Toggle silent mode",
   "enabled": false,
   "steps": [
    {

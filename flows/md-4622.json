@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "하늘이시여 앱"
+  "en": "Oh Heavens App"
  },
  "description": {
   "en": "Trigger: interval. 6 steps. Adapted from a MacroDroid template by seng (#4622, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4622"
  },
  "flow": {
-  "name": "하늘이시여 앱",
+  "name": "Oh Heavens App",
   "enabled": false,
   "steps": [
    {

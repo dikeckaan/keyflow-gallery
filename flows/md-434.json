@@ -22,8 +22,8 @@
    {
     "type": "CONFIRM",
     "params": {
-     "title": "ʀᴇɪɴɪᴄɪᴀʟɪᴢᴀçãᴏ ᴅᴏ ᴅɪsᴘᴏsɪᴛɪᴠᴏ",
-     "text": "  ᴇɴᴛʀᴀʀ ᴇᴍ ᴍᴏᴅᴏ ʀᴇᴄᴏᴠᴇʀʏ ⁉⚠"
+     "title": "device restart",
+     "text": "  Enter recovery mode ⁉⚠"
     },
     "var": "ok"
    },

@@ -28,7 +28,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "충전이 시작되었습니다."
+     "text": "Charging has started."
     }
    }
   ],

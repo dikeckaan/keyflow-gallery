@@ -1,0 +1,77 @@
+{
+ "title": {
+  "en": "Mi Home turn Bluetooth on/off"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by Dwchiky (#2153, 0 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2153,
+  "author": "Dwchiky",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2153"
+ },
+ "flow": {
+  "name": "Mi Home turn Bluetooth on/off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.xiaomi.smarthome"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.xiaomi.smarthome"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.xiaomi.smarthome"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.xiaomi.smarthome"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

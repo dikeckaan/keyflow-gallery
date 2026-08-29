@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "📳 de la linterna"
+  "en": "📳 flashlight"
  },
  "description": {
   "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by liftfish75 (#6453, 13 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6453"
  },
  "flow": {
-  "name": "📳 de la linterna",
+  "name": "📳 flashlight",
   "enabled": false,
   "steps": [
    {

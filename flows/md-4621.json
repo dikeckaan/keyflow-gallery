@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "하늘이시여 크롬(기본)"
+  "en": "Oh Heavens Chrome (default)"
  },
  "description": {
   "en": "Trigger: interval. 7 steps. Adapted from a MacroDroid template by seng (#4621, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4621"
  },
  "flow": {
-  "name": "하늘이시여 크롬(기본)",
+  "name": "Oh Heavens Chrome (default)",
   "enabled": false,
   "steps": [
    {

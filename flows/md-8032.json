@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lüfter Fan Startup"
+  "en": "Fan Startup"
  },
  "description": {
   "en": "Trigger: boot. 1 step. Adapted from a MacroDroid template by Louis herke (#8032, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8032"
  },
  "flow": {
-  "name": "Lüfter Fan Startup",
+  "name": "Fan Startup",
   "enabled": false,
   "steps": [
    {

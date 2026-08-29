@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Alerta Bat"
+  "en": "Battery Alert"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by hforonda (#5395, 0 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/5395"
  },
  "flow": {
-  "name": "Alerta Bat",
+  "name": "Battery Alert",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Batería menor a 40 porciento"
+     "text": "Battery below 40 percent"
     }
    }
   ],

@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Telegram cleaner(customizable)"
+ },
+ "description": {
+  "en": "Trigger: app background. 1 step. Adapted from a MacroDroid template by ARCHOS31 (#8460, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8460,
+  "author": "ARCHOS31",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/8460"
+ },
+ "flow": {
+  "name": "Telegram cleaner(customizable)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "cd /storage/emulated/0\nrm -rR Telegram"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "ir.ilmili.telegraph"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

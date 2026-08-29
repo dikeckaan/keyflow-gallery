@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Auto-rotate"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Bagatella (#3512, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3512,
+  "author": "Bagatella",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3512"
+ },
+ "flow": {
+  "name": "Auto-rotate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.photos,com.google.android.youtube,com.adobe.reader,com.netflix.mediaclient"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.apps.photos,com.google.android.youtube,com.adobe.reader,com.netflix.mediaclient"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

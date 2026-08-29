@@ -25,7 +25,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "O app está bloqueado"
+     "text": "The app is locked"
     }
    }
   ],

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregamento bateria 100%"
+  "en": "Battery charging 100%"
  },
  "description": {
   "en": "Trigger: power, power. 11 steps. Adapted from a MacroDroid template by Jeanbr26 (#8065, 23 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8065"
  },
  "flow": {
-  "name": "Carregamento bateria 100%",
+  "name": "Battery charging 100%",
   "enabled": false,
   "steps": [
    {
@@ -34,7 +34,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Carregando"
+     "text": "Charging"
     }
    },
    {
@@ -58,7 +58,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Bateria cem% Carregada"
+     "text": "Battery 100% Charged"
     }
    },
    {
@@ -91,7 +91,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Obrigado. "
+     "text": "Thank you. "
     }
    },
    {

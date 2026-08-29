@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "зарятка\\charging"
+  "en": "charging"
  },
  "description": {
   "en": "Trigger: battery below, battery below, battery below. 3 steps. Adapted from a MacroDroid template by redne (#1750, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1750"
  },
  "flow": {
-  "name": "зарятка\\charging",
+  "name": "charging",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "зарядка $battery%",
+     "title": "charging $battery%",
      "text": ">20%"
     }
    },

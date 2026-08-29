@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Set Screen Timeout"
+ },
+ "description": {
+  "en": "Trigger: quick tile, quick tile. 4 steps. Adapted from a MacroDroid template by Calvin3oo (#3640, 0 stars)."
+ },
+ "tags": [
+  "quick-setting-tiles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3640,
+  "author": "Calvin3oo",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3640"
+ },
+ "flow": {
+  "name": "Set Screen Timeout",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "QUICK_TILE"
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "1800"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "30"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   },
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Pesquisa Rápida"
+  "en": "Quick Search"
  },
  "description": {
   "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Gustavo_56 (#6079, 3 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/6079"
  },
  "flow": {
-  "name": "Pesquisa Rápida",
+  "name": "Quick Search",
   "enabled": false,
   "steps": [
    {
     "type": "INPUT_DIALOG",
     "params": {
-     "title": "Pesquisa",
+     "title": "Search",
      "hint": ""
     },
     "var": "Pesquisa"

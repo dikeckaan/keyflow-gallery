@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "lanterna"
+  "en": "flashlight"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by #RICK (#9671, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9671"
  },
  "flow": {
-  "name": "lanterna",
+  "name": "flashlight",
   "enabled": false,
   "steps": [
    {

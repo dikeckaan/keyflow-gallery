@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "start new heure"
+  "en": "start new hour"
  },
  "description": {
   "en": "Trigger: time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time. 1 step. Adapted from a MacroDroid template by DDLNSS (#9813, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9813"
  },
  "flow": {
-  "name": "start new heure",
+  "name": "start new hour",
   "enabled": false,
   "steps": [
    {

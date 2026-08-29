@@ -1,0 +1,130 @@
+{
+ "title": {
+  "en": "Dynamic FSync (with root)"
+ },
+ "description": {
+  "en": "Trigger: screen, unlocked. 13 steps. Adapted from a MacroDroid template by ievan polka (#11599, 6 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11599,
+  "author": "ievan polka",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/11599"
+ },
+ "flow": {
+  "name": "Dynamic FSync (with root)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "check"
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "cat /sys/module/sync/parameters/fsync_enabled"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_or3"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$check",
+     "op": "==",
+     "right": "Y"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or3"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$check",
+     "op": "==",
+     "right": "N"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_or3"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_or3",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "echo Y > /sys/module/sync/parameters/fsync_enabled"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "echo N > /sys/module/sync/parameters/fsync_enabled"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Dynamic FSync",
+     "text": "your kernel does not support FSync or you ain't even rooted, bruh. better get rid of this macro. it's useless to you. "
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

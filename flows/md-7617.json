@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Notify when at 100%"
+ },
+ "description": {
+  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by Hey Edge (#7617, 2 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7617,
+  "author": "Hey Edge",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7617"
+ },
+ "flow": {
+  "name": "Notify when at 100%",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

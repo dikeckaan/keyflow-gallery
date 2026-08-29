@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Évitez que les enfants m'être trop fort"
+  "en": "Keep the kids from turning me up too loud"
  },
  "description": {
   "en": "Trigger: key. 1 step. Adapted from a MacroDroid template by 卩尺ㄖ乂丨爪卂 (#9129, 5 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9129"
  },
  "flow": {
-  "name": "Évitez que les enfants m'être trop fort",
+  "name": "Keep the kids from turning me up too loud",
   "enabled": false,
   "steps": [
    {

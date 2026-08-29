@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "How Many Time You Open TeleGram In A Day?"
+ },
+ "description": {
+  "en": "Trigger: app foreground, time. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2809, 54 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2809,
+  "author": "Ihtsham-ulhuq",
+  "stars": 54,
+  "url": "https://templates.macrodroid.com/view/2809"
+ },
+ "flow": {
+  "name": "How Many Time You Open TeleGram In A Day?",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$TeleGram + 1"
+    },
+    "var": "TeleGram"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "TeleGram",
+     "text": "TeleGram:-$TeleGram"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "TeleGram"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "org.telegram.messenger"
+   },
+   {
+    "type": "TIME",
+    "param": "23:00",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

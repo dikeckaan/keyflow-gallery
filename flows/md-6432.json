@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Talking charge"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 3 steps. Adapted from a MacroDroid template by Fatal (#6432, 9 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6432,
+  "author": "Fatal",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/6432"
+ },
+ "flow": {
+  "name": "Talking charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Low Battery"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Disconnected"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Over 9000!!!!!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

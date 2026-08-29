@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Ватсап"
+  "en": "WhatsApp"
  },
  "description": {
   "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Kavutar (#12320, 12 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/12320"
  },
  "flow": {
-  "name": "Ватсап",
+  "name": "WhatsApp",
   "enabled": false,
   "steps": [
    {

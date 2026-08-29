@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Vorlesen"
+  "en": "Read aloud"
  },
  "description": {
   "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Koala0815 (#4077, 11 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4077"
  },
  "flow": {
-  "name": "Vorlesen",
+  "name": "Read aloud",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Message de bienvenue"
+  "en": "Welcome message"
  },
  "description": {
   "en": "Trigger: unlocked. 2 steps. Adapted from a MacroDroid template by Joliebobo (#7827, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7827"
  },
  "flow": {
-  "name": "Message de bienvenue",
+  "name": "Welcome message",
   "enabled": false,
   "steps": [
    {
@@ -29,7 +29,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Bienvenue maître, ravi de vous voir"
+     "text": "Welcome master, glad to see you"
     }
    }
   ],

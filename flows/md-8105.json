@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "Tira foto com timer"
+ },
+ "description": {
+  "en": "Trigger: manual. 12 steps. Adapted from a MacroDroid template by TomSilva2812 (#8105, 1 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8105,
+  "author": "TomSilva2812",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8105"
+ },
+ "flow": {
+  "name": "Tira foto com timer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "20"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "back"
+    },
+    "var": "photo"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.apps.photos"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

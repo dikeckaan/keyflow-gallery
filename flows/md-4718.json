@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Off Screen Turn, YouTube, WhatsApp, Gallery"
+ },
+ "description": {
+  "en": "Trigger: app background. 2 steps. Adapted from a MacroDroid template by EmzJoeJoe (#4718, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4718,
+  "author": "EmzJoeJoe",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4718"
+ },
+ "flow": {
+  "name": "Off Screen Turn, YouTube, WhatsApp, Gallery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.android.gallery3d,com.google.android.youtube,com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "50 % droide voz"
+  "en": "50 % droid voice"
  },
  "description": {
   "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Ge͈͓r͛alD (#7292, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7292"
  },
  "flow": {
-  "name": "50 % droide voz",
+  "name": "50 % droid voice",
   "enabled": false,
   "steps": [
    {

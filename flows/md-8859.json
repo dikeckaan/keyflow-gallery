@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Stop unitv"
+ },
+ "description": {
+  "en": "Trigger: app background, app foreground. 1 step. Adapted from a MacroDroid template by juniordenita (#8859, 2 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8859,
+  "author": "juniordenita",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8859"
+ },
+ "flow": {
+  "name": "Stop unitv",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "iptables  -D INPUT -p tcp --dport 80 -j DROP\niptables  -D OUTPUT -p tcp --dport 80 -j DROP\niptables  -D INPUT -p tcp --dport 8080 -j DROP\niptables  -D OUTPUT -p tcp --dport 8080 -j DROP\niptables  -D INPUT -p tcp --dport 2595 -j DROP\niptables  -D OUTPUT -p tcp --dport 2595 -j DROP\niptables  -D INPUT -p tcp --dport 8086 -j DROP\niptables  -D OUTPUT -p tcp --dport 8086 -j DROP\niptables  -D INPUT -p tcp --dport 2095 -j DROP\niptables  -D OUTPUT -p tcp --dport 2095 -j DROP\niptables  -D INPUT -p tcp --dport 2086 -j DROP\niptables  -D OUTPUT -p tcp --dport 2086 -j DROP"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.integration.unitviptv"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.plexip.tvlancador.boxbr"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

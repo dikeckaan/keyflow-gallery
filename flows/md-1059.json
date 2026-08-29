@@ -1,0 +1,119 @@
+{
+ "title": {
+  "en": "Force Logres"
+ },
+ "description": {
+  "en": "Trigger: time, time, time, time, screen. 10 steps. Adapted from a MacroDroid template by 茶々丸 (#1059, 4 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1059,
+  "author": "茶々丸",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1059"
+ },
+ "flow": {
+  "name": "Force Logres",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "jp.MarvelousAQL.logres"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "19:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "20:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "23:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   },
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

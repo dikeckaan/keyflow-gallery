@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Battery"
+ },
+ "description": {
+  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by SpaceMaker (#569, 15 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 569,
+  "author": "SpaceMaker",
+  "stars": 15,
+  "url": "https://templates.macrodroid.com/view/569"
+ },
+ "flow": {
+  "name": "Battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "battery 99%",
+     "text": "Unplug charger"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "99"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

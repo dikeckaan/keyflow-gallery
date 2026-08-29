@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "TripLogOff"
+ },
+ "description": {
+  "en": "Trigger: app background, bluetooth. 1 step. Adapted from a MacroDroid template by hoyafan (#4594, 1 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4594,
+  "author": "hoyafan",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4594"
+ },
+ "flow": {
+  "name": "TripLogOff",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.bizlog.triplog"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.bizlog.triplog"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:U2"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Clear history"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 4 steps. Adapted from a MacroDroid template by marciosoriano (#7264, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7264,
+  "author": "marciosoriano",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7264"
+ },
+ "flow": {
+  "name": "Clear history",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Recentes"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "600"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Fechar tudo"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

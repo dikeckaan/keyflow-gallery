@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "charger connector : Reloj led verde"
+  "en": "charger connector : Green LED clock"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Ge͈͓r͛alD (#7108, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7108"
  },
  "flow": {
-  "name": "charger connector : Reloj led verde",
+  "name": "charger connector : Green LED clock",
   "enabled": false,
   "steps": [
    {

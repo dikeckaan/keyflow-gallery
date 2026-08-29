@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "IP адрес"
+  "en": "IP address"
  },
  "description": {
   "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by Faglo (#521, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/521"
  },
  "flow": {
-  "name": "IP адрес",
+  "name": "IP address",
   "enabled": false,
   "steps": [
    {
@@ -30,8 +30,8 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "Подключен к $wifi_ssid",
-     "text": "IP адрес: $ip"
+     "title": "Connected to $wifi_ssid",
+     "text": "IP address: $ip"
     }
    }
   ],

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "家に着きました"
+  "en": "Arrived home"
  },
  "description": {
   "en": "Trigger: wifi ssid. 1 step. Adapted from a MacroDroid template by スライム (#8180, 11 stars)."
@@ -16,14 +16,14 @@
   "url": "https://templates.macrodroid.com/view/8180"
  },
  "flow": {
-  "name": "家に着きました",
+  "name": "Arrived home",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFICATION",
     "params": {
      "title": "Wi-Fi",
-     "text": "家に着きました"
+     "text": "Arrived home"
     }
    }
   ],

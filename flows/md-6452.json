@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Efecto c"
+  "en": "Effect c"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by liftfish75 (#6452, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6452"
  },
  "flow": {
-  "name": "Efecto c",
+  "name": "Effect c",
   "enabled": false,
   "steps": [
    {
@@ -28,7 +28,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Conectado"
+     "text": "Connected"
     }
    }
   ],

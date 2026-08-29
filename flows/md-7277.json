@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "La carica è al $battery%"
+     "text": "Charge is at $battery%"
     }
    }
   ],

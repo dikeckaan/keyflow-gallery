@@ -1,0 +1,158 @@
+{
+ "title": {
+  "en": "Charging feedback"
+ },
+ "description": {
+  "en": "Trigger: power. 19 steps. Adapted from a MacroDroid template by droidboy (#7205, 1 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7205,
+  "author": "droidboy",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7205"
+ },
+ "flow": {
+  "name": "Charging feedback",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "95"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "95"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_orc"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_orc",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "90"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "40"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Thanks, I was starving. "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "About time, thank you very much."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Thanks, I'm pretty worn out."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Thanks, the rest will do me good "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Great, just a little nap and I'll be back in shape."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Okay, let me catch my breath for a moment."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "A quick snack and I'll be right back."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Nothing worth mentioning, but I'm grabbing a quick bite."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Internet status notification"
+ },
+ "description": {
+  "en": "Trigger: network, network. 4 steps. Adapted from a MacroDroid template by marciosoriano (#7294, 7 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7294,
+  "author": "marciosoriano",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/7294"
+ },
+ "flow": {
+  "name": "Internet status notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NETWORK"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "No internet 😭"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NETWORK"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Internet available 😀"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NETWORK",
+    "param": "mobile"
+   },
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

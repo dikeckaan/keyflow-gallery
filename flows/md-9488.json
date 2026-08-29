@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "LIGAR LANTERNA SHAKE"
+  "en": "TURN ON FLASHLIGHT ON SHAKE"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by MadoxX (#9488, 4 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9488"
  },
  "flow": {
-  "name": "LIGAR LANTERNA SHAKE",
+  "name": "TURN ON FLASHLIGHT ON SHAKE",
   "enabled": false,
   "steps": [
    {

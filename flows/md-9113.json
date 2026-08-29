@@ -1,0 +1,89 @@
+{
+ "title": {
+  "en": "Auto Uninstall"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 8 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#9113, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9113,
+  "author": "HADIZGAMER06",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9113"
+ },
+ "flow": {
+  "name": "Auto Uninstall",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.packageinstaller"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "OK"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.packageinstaller"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

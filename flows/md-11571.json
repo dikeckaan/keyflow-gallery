@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Trova il mio telefono"
+  "en": "Find my phone"
  },
  "description": {
   "en": "Trigger: notification. 26 steps. Adapted from a MacroDroid template by JenXoX (#11571, 7 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/11571"
  },
  "flow": {
-  "name": "Trova il mio telefono",
+  "name": "Find my phone",
   "enabled": false,
   "steps": [
    {
@@ -67,7 +67,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "SONO QUI"
+     "text": "I'M HERE"
     }
    },
    {

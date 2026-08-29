@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Leer mensaje"
+  "en": "Read message"
  },
  "description": {
   "en": "Trigger: bluetooth, notification. 1 step. Adapted from a MacroDroid template by luis Alfonso (#1005, 16 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1005"
  },
  "flow": {
-  "name": "Leer mensaje",
+  "name": "Read message",
   "enabled": false,
   "steps": [
    {

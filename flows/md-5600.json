@@ -1,0 +1,111 @@
+{
+ "title": {
+  "en": "Battery lifespan prolonger"
+ },
+ "description": {
+  "en": "Trigger: battery above, battery below. 11 steps. Adapted from a MacroDroid template by xef6 (#5600, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5600,
+  "author": "xef6",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5600"
+ },
+ "flow": {
+  "name": "Battery lifespan prolonger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_ABOVE"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Unplug the charger, battery full:",
+     "text": "%$battery"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BATTERY_BELOW"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Plug in the charger, battery is low:",
+     "text": "%$battery"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "90"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

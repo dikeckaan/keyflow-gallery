@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "подключение зарядного устройства"
+  "en": "charger connection"
  },
  "description": {
   "en": "Trigger: power, power. 3 steps. Adapted from a MacroDroid template by danil fm (#6183, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6183"
  },
  "flow": {
-  "name": "подключение зарядного устройства",
+  "name": "charger connection",
   "enabled": false,
   "steps": [
    {
@@ -34,7 +34,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "От души братан. Спасибо что поставил меня на зарядку"
+     "text": "Much appreciated, bro. Thanks for putting me on charge"
     }
    }
   ],

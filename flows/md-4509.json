@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "App Lock Lite"
+ },
+ "description": {
+  "en": "Trigger: shortcut, app foreground. 4 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#4509, 15 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4509,
+  "author": "Ihtsham-ulhuq",
+  "stars": 15,
+  "url": "https://templates.macrodroid.com/view/4509"
+ },
+ "flow": {
+  "name": "App Lock Lite",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHORTCUT"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Lock",
+     "hint": ""
+    },
+    "var": "Lock"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Lock",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube,com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "UYARI(WARNING)"
+  "en": "WARNING"
  },
  "description": {
   "en": "Trigger: battery below, power. 1 step. Adapted from a MacroDroid template by SAVAŞ03 (#8398, 5 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8398"
  },
  "flow": {
-  "name": "UYARI(WARNING)",
+  "name": "WARNING",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "TEŞEKKÜRLER"
+     "text": "THANK YOU"
     }
    }
   ],

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "USB : Transfert de fichiers 📂"
+  "en": "USB : File transfer 📂"
  },
  "description": {
   "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by W!lloO (#517, 7 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/517"
  },
  "flow": {
-  "name": "USB : Transfert de fichiers 📂",
+  "name": "USB : File transfer 📂",
   "enabled": false,
   "steps": [
    {

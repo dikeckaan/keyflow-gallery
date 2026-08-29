@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Open Agenda"
+ },
+ "description": {
+  "en": "Trigger: time. 2 steps. Adapted from a MacroDroid template by gerty_l (#3017, 3 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3017,
+  "author": "gerty_l",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3017"
+ },
+ "flow": {
+  "name": "Open Agenda",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.appgenix.bizcal"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "08:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,131 @@
+{
+ "title": {
+  "en": "German Maneuver"
+ },
+ "description": {
+  "en": "Trigger: app background, shortcut. 16 steps. Adapted from a MacroDroid template by Dr Kanax (#9511, 4 stars)."
+ },
+ "tags": [
+  "weather",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9511,
+  "author": "Dr Kanax",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9511"
+ },
+ "flow": {
+  "name": "German Maneuver",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SHORTCUT"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "NOTIFICATIONS"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "920",
+     "y": "420"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "org.german_maneuver_free"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "NOTIFICATIONS"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "920",
+     "y": "420"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "ROOT_FORCE_STOP",
+    "params": {
+     "value": "org.german_maneuver_free"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "org.german_maneuver_free"
+   },
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

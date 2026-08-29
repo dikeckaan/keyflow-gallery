@@ -29,7 +29,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "오분 알림을 시작합니다."
+     "text": "Starting five-minute reminders."
     }
    }
   ],

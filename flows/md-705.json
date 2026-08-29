@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregador desconectado"
+  "en": "Charger disconnected"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by B3Galahad (#705, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/705"
  },
  "flow": {
-  "name": "Carregador desconectado",
+  "name": "Charger disconnected",
   "enabled": false,
   "steps": [
    {
@@ -26,7 +26,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "carregador desconectado, bateria em $battery%"
+     "text": "charger disconnected, battery at $battery%"
     }
    }
   ],

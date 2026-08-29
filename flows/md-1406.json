@@ -23,7 +23,7 @@
     "type": "NOTIFICATION",
     "params": {
      "title": "security (locked)",
-     "text": "ваша устроиство успешно разблокировна"
+     "text": "your device has been unlocked successfully"
     }
    }
   ],

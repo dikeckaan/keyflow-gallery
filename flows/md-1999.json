@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "notification\\уведомление"
+  "en": "notification"
  },
  "description": {
   "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by redne (#1999, 6 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1999"
  },
  "flow": {
-  "name": "notification\\уведомление",
+  "name": "notification",
   "enabled": false,
   "steps": [
    {

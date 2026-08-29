@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Чтобы запустить Google Music при подключении гарнитуры Bluet"
+  "en": "To start Google Music when a Bluetooth headset connects"
  },
  "description": {
   "en": "Trigger: bluetooth. 3 steps. Adapted from a MacroDroid template by Billard (#97, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/97"
  },
  "flow": {
-  "name": "Чтобы запустить Google Music при подключении гарнитуры Bluet",
+  "name": "To start Google Music when a Bluetooth headset connects",
   "enabled": false,
   "steps": [
    {

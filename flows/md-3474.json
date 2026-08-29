@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Wifi activado alertar"
+  "en": "Wifi enabled alert"
  },
  "description": {
   "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by Pedritochi (#3474, 14 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3474"
  },
  "flow": {
-  "name": "Wifi activado alertar",
+  "name": "Wifi enabled alert",
   "enabled": false,
   "steps": [
    {

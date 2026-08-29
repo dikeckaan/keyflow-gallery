@@ -23,7 +23,7 @@
     "type": "NOTIFICATION",
     "params": {
      "title": "security (battery power)",
-     "text": "устроиство зарежается"
+     "text": "device is charging"
     }
    }
   ],

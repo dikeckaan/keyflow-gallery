@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "SpecsX Full Battery"
+ },
+ "description": {
+  "en": "Trigger: battery above. 5 steps. Adapted from a MacroDroid template by SpecsX (#2145, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2145,
+  "author": "SpecsX",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/2145"
+ },
+ "flow": {
+  "name": "SpecsX Full Battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "BATTERY 100%"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Your Battery Level is 100%! "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Please unplug the phone's charging cable"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Unplug the phone from the charging cable."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

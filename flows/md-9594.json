@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "電話アプリを定期的に起動"
+  "en": "Launch phone app periodically"
  },
  "description": {
   "en": "Trigger: interval. 9 steps. Adapted from a MacroDroid template by マイケル (#9594, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/9594"
  },
  "flow": {
-  "name": "電話アプリを定期的に起動",
+  "name": "Launch phone app periodically",
   "enabled": false,
   "steps": [
    {

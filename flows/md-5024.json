@@ -1,0 +1,445 @@
+{
+ "title": {
+  "en": "ADB Hack - Instruction & Download Links"
+ },
+ "description": {
+  "en": "Trigger: manual. 62 steps. Adapted from a MacroDroid template by Vinod Acharya (#5024, 563 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5024,
+  "author": "Vinod Acharya",
+  "stars": 563,
+  "url": "https://templates.macrodroid.com/view/5024"
+ },
+ "flow": {
+  "name": "ADB Hack - Instruction & Download Links",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w2"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$loop",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w2"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w2",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Option Dialog",
+     "text": "Open Download Page or Instructions"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "loop"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "\nTOPIC:⤵\nSet ADB hack on Non-rooted phone to perform all rooted phone features\n"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3500"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "In order to perfom an ADB Hack, you will need a Google's ADB tool, installed on a Windows, or Linux based PC, or a Mac plus\n"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "ADB Essentials⤵",
+     "text": "In order to perform an ADB Hack, you will need a Google's ADB tool installed on a Windows/Linux based PC or a Mac plus\n"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Instructions for configuring your device to connect via adb, please follow information by visiting the url mentioned below"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Device Connect Info⤵",
+     "text": "Instructions for configuring your device to connect via adb, please follow information by visiting url:\n\nhttps://developer.android.com/studio/command-line/adb.html\n"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Once you have a working adb connection, you need to run the following 2 command from the command line or terminal on your computer"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Command Run - 1⤵",
+     "text": "Once you have a working adb connection, you need to run the following command from the command line/terminal on your computer:\n\nadb shell pm grant com.arlosoft.macrodroid android.permission.WRITE_SECURE_SETTINGS\n\nfollowed by:\n\nadb shell pm grant com.arlosoft.macrodroid android.permission.CHANGE_CONFIGURATION\n"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "If you are using the demo mode action you will also need the following permission"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Command Run - 2⤵",
+     "text": "If you are using the demo mode action you will also need the following permission:\n\nadb shell pm grant com.arlosoft.macrodroid android.permission.DUMP\n"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "& If you are using the volume button long press trigger you will need the following permission"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Command Run - 3⤵",
+     "text": "If you are using the volume button long press trigger you will need the following permission:\n\nadb shell pm grant com.arlosoft.macrodroid android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER\n"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Lastly, if you are using the Logcat trigger you will need the following permission"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Command Run - 4⤵",
+     "text": "If you are using the Logcat trigger you will need the following permission:\n\nadb shell pm grant com.arlosoft.macrodroid android.permission.READ_LOGS\n"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "WANT TO CHAT or DISCUSS..?",
+     "text": "Confirm Your Action Below\n\n⚠ Please note that chat links are only provided for your convenience to direct message me, for any discussion/suggestion/query/help or anything related to macro or automation topic\n\nThanks & Regards\nVinod Acharya (INDIA)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "🙋 DIRECT CHAT LINKS",
+     "text": "\nWhatsApp or Telegram\n"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://api.whatsapp.com/send?phone=919426718758&text=hi"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://t.me/joinchat/KrWyNRM7xXBQ4qyU9aS-vA"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "THANKS FOR CONSIDERING THIS MACRO"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "IT WOULD BE NICE TO CONNECT YOU LATER"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Confirm to Proceed",
+     "text": "RETURN TO MAIN MENU FOR DOWNLOAD"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "RETURNING TO MAIN MENU"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "loop"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "option"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "option",
+     "hint": ""
+    },
+    "var": "option"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "Google Tool for Windows"
+    },
+    "var": "option_tag"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "Google Tool for Linux"
+    },
+    "var": "option_tag"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "Google Tool for MacOS"
+    },
+    "var": "option_tag"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "Visit webpage for instructions, to connect a device"
+    },
+    "var": "option_tag"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Confirm to",
+     "text": "$option_tag ?\n\n🔴Note: Needs Chrome Installed"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://dl.google.com/android/repository/platform-tools-latest-windows.zip"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://dl.google.com/android/repository/platform-tools-latest-linux.zip"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://dl.google.com/android/repository/platform-tools-latest-darwin.zip"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://developer.android.com/studio/command-line/adb.html"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

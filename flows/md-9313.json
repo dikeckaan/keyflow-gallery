@@ -1,0 +1,95 @@
+{
+ "title": {
+  "en": "Speak Message"
+ },
+ "description": {
+  "en": "Trigger: notification, notification, unlocked. 7 steps. Adapted from a MacroDroid template by Jaysell (#9313, 7 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9313,
+  "author": "Jaysell",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/9313"
+ },
+ "flow": {
+  "name": "Speak Message",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "text received from $not_title"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "chat received from $not_title"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.google.android.apps.messaging"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.facebook.orca"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

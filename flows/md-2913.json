@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Minute"
+ },
+ "description": {
+  "en": "Trigger: interval, interval. 4 steps. Adapted from a MacroDroid template by Lin + (#2913, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2913,
+  "author": "Lin +",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2913"
+ },
+ "flow": {
+  "name": "Minute",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "INTERVAL"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "INTERVAL"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   },
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

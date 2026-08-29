@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Day counter"
+ },
+ "description": {
+  "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by alex rosas (#3638, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3638,
+  "author": "alex rosas",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/3638"
+ },
+ "flow": {
+  "name": "Day counter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$contador - 1"
+    },
+    "var": "contador"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": " ",
+     "text": "Race finished in $contador days!!"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "19:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "1tm.HibernateRakutenLink"
+ },
+ "description": {
+  "en": "Trigger: app background. 5 steps. Adapted from a MacroDroid template by tanutanu (#8267, 3 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8267,
+  "author": "tanutanu",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8267"
+ },
+ "flow": {
+  "name": "1tm.HibernateRakutenLink",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.oasisfeng.greenify"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Link"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "771",
+     "y": "2193"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "jp.co.rakuten.mobile.rcs"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

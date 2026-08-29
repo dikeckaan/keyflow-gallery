@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "打开MacroDroid侧边栏 v1.0"
+  "en": "Open MacroDroid sidebar v1.0"
  },
  "description": {
   "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by AngeS (#7308, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7308"
  },
  "flow": {
-  "name": "打开MacroDroid侧边栏 v1.0",
+  "name": "Open MacroDroid sidebar v1.0",
   "enabled": false,
   "steps": [
    {

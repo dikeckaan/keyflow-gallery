@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Audible charger and battery alert"
+ },
+ "description": {
+  "en": "Trigger: power, power, battery above. 4 steps. Adapted from a MacroDroid template by Hendrix2209 (#5780, 39 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5780,
+  "author": "Hendrix2209",
+  "stars": 39,
+  "url": "https://templates.macrodroid.com/view/5780"
+ },
+ "flow": {
+  "name": "Audible charger and battery alert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Connected $battery %"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Disconnected $battery %"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charged to 100%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

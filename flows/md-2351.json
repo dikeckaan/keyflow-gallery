@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Abrir Titanium Backup"
+  "en": "Open Titanium Backup"
  },
  "description": {
   "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by Wenes Aquino (#2351, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2351"
  },
  "flow": {
-  "name": "Abrir Titanium Backup",
+  "name": "Open Titanium Backup",
   "enabled": false,
   "steps": [
    {

@@ -1,0 +1,155 @@
+{
+ "title": {
+  "en": "Wake Up Reminder @ Sunrise"
+ },
+ "description": {
+  "en": "Trigger: sun, sun, sun, unlocked. 14 steps. Adapted from a MacroDroid template by Vinod Acharya (#1326, 410 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1326,
+  "author": "Vinod Acharya",
+  "stars": 410,
+  "url": "https://templates.macrodroid.com/view/1326"
+ },
+ "flow": {
+  "name": "Wake Up Reminder @ Sunrise",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SUN"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "3"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Good Morning"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Sun will rise shortly."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Be ready to wake & get up in time."
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SUN"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "3"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Sunrise. Good morning"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "wake & get up."
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SUN"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "3"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Sunrise. Good morning"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "wake & get up. fast. you are already 15 minutes late."
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "UNLOCKED"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SUN",
+    "param": "sunrise"
+   },
+   {
+    "type": "SUN",
+    "param": "sunrise"
+   },
+   {
+    "type": "SUN",
+    "param": "sunrise"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

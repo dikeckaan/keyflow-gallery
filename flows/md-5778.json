@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Cierra WhatsApp"
+  "en": "Close WhatsApp"
  },
  "description": {
   "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by Hendrix2209 (#5778, 2 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/5778"
  },
  "flow": {
-  "name": "Cierra WhatsApp",
+  "name": "Close WhatsApp",
   "enabled": false,
   "steps": [
    {

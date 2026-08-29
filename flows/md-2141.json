@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Wi fi"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid, network. 6 steps. Adapted from a MacroDroid template by macrojúnior (#2141, 6 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2141,
+  "author": "macrojúnior",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/2141"
+ },
+ "flow": {
+  "name": "Wi fi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "WIFI_SSID"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Wi-Fi connected. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NETWORK"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Wi-Fi disconnected. "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Qualquer rede"
+   },
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

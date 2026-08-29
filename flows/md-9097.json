@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Multi RB Stop"
+ },
+ "description": {
+  "en": "Trigger: app background, app foreground. 2 steps. Adapted from a MacroDroid template by multibox (#9097, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9097,
+  "author": "multibox",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9097"
+ },
+ "flow": {
+  "name": "Multi RB Stop",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "iptables  -D INPUT -p tcp --dport 80 -j DROP\niptables  -D OUTPUT -p tcp --dport 80 -j DROP\niptables  -D INPUT -p tcp --dport 8080 -j DROP\niptables  -D OUTPUT -p tcp --dport 8080 -j DROP\niptables  -D INPUT -p tcp --dport 2595 -j DROP\niptables  -D OUTPUT -p tcp --dport 2595 -j DROP\niptables  -D INPUT -p tcp --dport 8086 -j DROP\niptables  -D OUTPUT -p tcp --dport 8086 -j DROP\niptables  -D INPUT -p tcp --dport 2095 -j DROP\niptables  -D OUTPUT -p tcp --dport 2095 -j DROP\niptables  -D INPUT -p tcp --dport 2086 -j DROP\niptables  -D OUTPUT -p tcp --dport 2086 -j DROP\niptables  -D OUTPUT -p tcp --dport 5741 -j DROP\niptables  -D OUTPUT -p tcp --dport 25106 -j DROP\niptables  -D OUTPUT -p tcp --dport 23196 -j DROP\niptables  -D OUTPUT -p tcp --dport 20977 -j DROP\niptables  -D OUTPUT -p tcp --dport 40000 -j DROP\niptables  -D OUTPUT -p tcp --dport 9001 -j DROP\niptables  -D INPUT -p tcp --dport 5741 -j DROP\niptables  -D INPUT -p tcp --dport 25106 -j DROP\niptables  -D INPUT -p tcp --dport 23196 -j DROP\niptables  -D INPUT -p tcp --dport 20977 -j DROP\niptables  -D INPUT -p tcp --dport 40000 -j DROP\niptables  -D INPUT -p tcp --dport 9001 -j DROP\n\n\n"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "iptables -D INPUT -s 54.146.113.28 -j DROP\niptables -D INPUT -s 54.144.111.66 -j DROP\niptables -D INPUT -s 172.64.129.18 -j DROP\niptables -D INPUT -s 172.67.221.89 -j DROP\niptables -D INPUT -s 104.21.19.70 -j DROP\niptables -D INPUT -s 171.67.185.155 -j DROP\niptables -D INPUT -s 104.21.75.107 -j DROP\niptables -D INPUT -s 172.164.111.18 -j DROP\niptables -D INPUT -s 172.64.110.18 -j DROP\niptables -D INPUT -s 172.64.128.18 -j DROP\niptables -D INPUT -s 104.21.88.37 -j DROP"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.mm.droid.livetv.redpro,com.mm.droid.livetv.redplaybox,com.mm.droid.livetv.bluetv"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.zidoo.ziui5"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

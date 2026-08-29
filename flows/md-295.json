@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "✴️BR - Encontrar Celular Perdido V2"
+  "en": "✴️BR - Find Lost Phone V2"
  },
  "description": {
   "en": "Trigger: notification. 16 steps. Adapted from a MacroDroid template by Article (#295, 13 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/295"
  },
  "flow": {
-  "name": "✴️BR - Encontrar Celular Perdido V2",
+  "name": "✴️BR - Find Lost Phone V2",
   "enabled": false,
   "steps": [
    {

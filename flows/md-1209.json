@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Scroll up/down ⬆️⬇️ 1/2 : On/Off"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 2 steps. Adapted from a MacroDroid template by W!lloO (#1209, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1209,
+  "author": "W!lloO",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/1209"
+ },
+ "flow": {
+  "name": "Scroll up/down ⬆️⬇️ 1/2 : On/Off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Scroll up/down ⬆️⬇️ 2/2 : Floating buttons",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Scroll up/down ⬆️⬇️ 2/2 : Floating buttons",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "mark.via.gp,com.google.android.apps.docs.editors.docs,com.sirma.mobile.bible.android,com.socialnmobile.dictapps.notepad.color.note,com.google.android.gm,com.mobisystems.editor.office_registered"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "mark.via.gp,com.google.android.apps.docs.editors.docs,com.sirma.mobile.bible.android,com.socialnmobile.dictapps.notepad.color.note,com.google.android.gm,com.mobisystems.editor.office_registered"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

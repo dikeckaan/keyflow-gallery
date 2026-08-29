@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Говорящая Зарядка"
+  "en": "Talking Charger"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by LenaBelyaev (#8063, 1 stars)."
@@ -16,13 +16,13 @@
   "url": "https://templates.macrodroid.com/view/8063"
  },
  "flow": {
-  "name": "Говорящая Зарядка",
+  "name": "Talking Charger",
   "enabled": false,
   "steps": [
    {
     "type": "SPEAK",
     "params": {
-     "text": "Привет"
+     "text": "Hi"
     }
    }
   ],

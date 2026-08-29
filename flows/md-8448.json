@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregador conectado"
+  "en": "Charger connected"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Guui ギエルメ (#8448, 22 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8448"
  },
  "flow": {
-  "name": "Carregador conectado",
+  "name": "Charger connected",
   "enabled": false,
   "steps": [
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Озвучка зарядки"
+  "en": "Charging voice-over"
  },
  "description": {
   "en": "Trigger: power, power. 4 steps. Adapted from a MacroDroid template by AlexLuzik (#6026, 8 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/6026"
  },
  "flow": {
-  "name": "Озвучка зарядки",
+  "name": "Charging voice-over",
   "enabled": false,
   "steps": [
    {
@@ -26,19 +26,19 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Зарядка пошла. Заряд составляет $battery процентов."
+     "text": "Charging started. Charge is at $battery percent."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Ану быстро подключи обратно"
+     "text": "Hey, plug it back in right now"
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Ну все, снимай с зарядки, а то взорвусь"
+     "text": "Okay, that's it, unplug me or I'll explode"
     }
    }
   ],

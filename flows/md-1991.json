@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "ENCENDER la pantalla al AGITAR"
+  "en": "TURN ON the screen on SHAKE"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by PieroZV777 (#1991, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1991"
  },
  "flow": {
-  "name": "ENCENDER la pantalla al AGITAR",
+  "name": "TURN ON the screen on SHAKE",
   "enabled": false,
   "steps": [
    {

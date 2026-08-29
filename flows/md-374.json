@@ -1,0 +1,82 @@
+{
+ "title": {
+  "en": "Mute and restore media volume For Certain Apps"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by judas (#374, 18 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 374,
+  "author": "judas",
+  "stars": 18,
+  "url": "https://templates.macrodroid.com/view/374"
+ },
+ "flow": {
+  "name": "Mute and restore media volume For Certain Apps",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "oldVolume"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.gsn.android.tripeaks"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.gsn.android.tripeaks"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

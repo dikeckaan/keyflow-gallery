@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "тряси"
+  "en": "shake"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by popove (#1003, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/1003"
  },
  "flow": {
-  "name": "тряси",
+  "name": "shake",
   "enabled": false,
   "steps": [
    {

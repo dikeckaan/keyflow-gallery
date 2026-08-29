@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Perfil Medio"
+  "en": "Medium Profile"
  },
  "description": {
   "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by *** AJCX *** (#4256, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4256"
  },
  "flow": {
-  "name": "Perfil Medio",
+  "name": "Medium Profile",
   "enabled": false,
   "steps": [
    {
@@ -64,7 +64,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Perfil Medio activado "
+     "text": "Medium Profile activated "
     }
    },
    {

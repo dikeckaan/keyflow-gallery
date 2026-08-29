@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "Event logging"
+ },
+ "description": {
+  "en": "Trigger: notification, notification. 5 steps. Adapted from a MacroDroid template by jBen (#5858, 2 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5858,
+  "author": "jBen",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5858"
+ },
+ "flow": {
+  "name": "Event logging",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "Event 1 Cleared - $not_text - $not_title\n"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "NOTIFICATION"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "Event 2 Received $not_text- $not_title\n"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "Time Interval - $not_text - $not_title\n"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.republicwireless.tel"
+   },
+   {
+    "type": "NOTIFICATION",
+    "param": "com.republicwireless.tel"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,124 @@
+{
+ "title": {
+  "en": "Automatically open media player and play music"
+ },
+ "description": {
+  "en": "Trigger: headset, bluetooth, headset, bluetooth. 11 steps. Adapted from a MacroDroid template by mcicekler (#1283, 477 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1283,
+  "author": "mcicekler",
+  "stars": 477,
+  "url": "https://templates.macrodroid.com/view/1283"
+ },
+ "flow": {
+  "name": "Automatically open media player and play music",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Listen to music? ",
+     "text": "Do you wanna listen music? "
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "HEADSET"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "BLUETOOTH"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Samsung Level U"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Samsung Level U"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

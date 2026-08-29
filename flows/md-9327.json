@@ -1,0 +1,119 @@
+{
+ "title": {
+  "en": "click all"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 13 steps. Adapted from a MacroDroid template by myself macrodroid (#9327, 5 stars)."
+ },
+ "tags": [
+  "shopping",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9327,
+  "author": "myself macrodroid",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9327"
+ },
+ "flow": {
+  "name": "click all",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.amazon.rabbit"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "_w1"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$_w1",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BREAK"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "REFRESH"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Fresh"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Whole Foods"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Amazon.com"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "1700"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Swipe to Schedule"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.amazon.rabbit"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

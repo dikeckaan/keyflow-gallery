@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "SpecsX Fener"
+  "en": "SpecsX Flashlight"
  },
  "description": {
   "en": "Trigger: shake. 1 step. Adapted from a MacroDroid template by SpecsX (#2146, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/2146"
  },
  "flow": {
-  "name": "SpecsX Fener",
+  "name": "SpecsX Flashlight",
   "enabled": false,
   "steps": [
    {

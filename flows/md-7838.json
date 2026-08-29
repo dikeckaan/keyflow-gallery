@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "YouTube Auto Rotate"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by AmrElBahloul (#7838, 0 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7838,
+  "author": "AmrElBahloul",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7838"
+ },
+ "flow": {
+  "name": "YouTube Auto Rotate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube,com.vanced.android.youtube"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.google.android.youtube,com.vanced.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

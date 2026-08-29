@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "No olvides tus audífonos bluetooth"
+  "en": "Don't forget your Bluetooth headphones"
  },
  "description": {
   "en": "Trigger: bluetooth. 4 steps. Adapted from a MacroDroid template by DANKO506 (#3285, 7 stars)."
@@ -16,14 +16,14 @@
   "url": "https://templates.macrodroid.com/view/3285"
  },
  "flow": {
-  "name": "No olvides tus audífonos bluetooth",
+  "name": "Don't forget your Bluetooth headphones",
   "enabled": false,
   "steps": [
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "olvídas tus audífonos bluetooth ",
-     "text": "No los olvides "
+     "title": "you're forgetting your bluetooth headphones ",
+     "text": "Don't forget them "
     }
    },
    {
@@ -41,7 +41,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "olvídas tus audífonos bluetooth "
+     "text": "you're forgetting your bluetooth headphones "
     }
    }
   ],

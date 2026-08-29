@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "How Many Time You Open YouTube In A Day?"
+ },
+ "description": {
+  "en": "Trigger: app foreground, time. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2813, 47 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2813,
+  "author": "Ihtsham-ulhuq",
+  "stars": 47,
+  "url": "https://templates.macrodroid.com/view/2813"
+ },
+ "flow": {
+  "name": "How Many Time You Open YouTube In A Day?",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$YouTube + 1"
+    },
+    "var": "YouTube"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "TIME"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "YouTube",
+     "text": "YouTube:-$YouTube"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "YouTube"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube"
+   },
+   {
+    "type": "TIME",
+    "param": "23:00",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -60,7 +60,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "podłączyłeś ładowarkę"
+     "text": "you plugged in the charger"
     }
    },
    {
@@ -69,7 +69,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "odłączyłeś ładowarkę "
+     "text": "you unplugged the charger "
     }
    },
    {

@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Notificacion de carga"
+  "en": "Charging notification"
  },
  "description": {
   "en": "Trigger: power, power. 3 steps. Adapted from a MacroDroid template by Malgenio (#4538, 3 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/4538"
  },
  "flow": {
-  "name": "Notificacion de carga",
+  "name": "Charging notification",
   "enabled": false,
   "steps": [
    {

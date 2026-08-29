@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Luminosité"
+  "en": "Brightness"
  },
  "description": {
   "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Valdy (#3223, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/3223"
  },
  "flow": {
-  "name": "Luminosité",
+  "name": "Brightness",
   "enabled": false,
   "steps": [
    {

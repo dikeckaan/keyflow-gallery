@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Battery Notification"
+ },
+ "description": {
+  "en": "Trigger: battery above. 4 steps. Adapted from a MacroDroid template by bendix9009 (#2642, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2642,
+  "author": "bendix9009",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2642"
+ },
+ "flow": {
+  "name": "Battery Notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery at $battery% and $battery_temp°C"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_ABOVE",
+    "param": "80"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

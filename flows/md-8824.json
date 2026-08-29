@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Automatic tethering (Root)"
+ },
+ "description": {
+  "en": "Trigger: power, network. 1 step. Adapted from a MacroDroid template by Serino (#8824, 6 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8824,
+  "author": "Serino",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/8824"
+ },
+ "flow": {
+  "name": "Automatic tethering (Root)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "svc usb setFunctions rndis"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "NETWORK",
+    "param": "mobile"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

@@ -1,0 +1,138 @@
+{
+ "title": {
+  "en": "Auto Private Mode for Opera Mini"
+ },
+ "description": {
+  "en": "Trigger: app foreground, app background. 15 steps. Adapted from a MacroDroid template by Vinod Acharya (#2902, 28 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2902,
+  "author": "Vinod Acharya",
+  "stars": 28,
+  "url": "https://templates.macrodroid.com/view/2902"
+ },
+ "flow": {
+  "name": "Auto Private Mode for Opera Mini",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_FOREGROUND"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "👉 switching to private mode 👈"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "2"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "✋ please wait"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Open tab bar"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Private"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Toggle tab bar menu"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "APP_BACKGROUND"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.opera.mini.native"
+   },
+   {
+    "type": "APP_BACKGROUND",
+    "param": "com.opera.mini.native"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

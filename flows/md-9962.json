@@ -44,7 +44,7 @@
    {
     "type": "NOTIFY",
     "params": {
-     "text": "Телефон разблокирован"
+     "text": "Phone unlocked"
     }
    },
    {

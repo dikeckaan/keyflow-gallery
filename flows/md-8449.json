@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Carregador desconectado"
+  "en": "Charger disconnected"
  },
  "description": {
   "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Guui ギエルメ (#8449, 17 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/8449"
  },
  "flow": {
-  "name": "Carregador desconectado",
+  "name": "Charger disconnected",
   "enabled": false,
   "steps": [
    {

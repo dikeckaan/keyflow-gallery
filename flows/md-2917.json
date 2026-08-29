@@ -22,7 +22,7 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Sie sind mit Louis Headset verbunden"
+     "text": "You are connected to Louis's headset"
     }
    }
   ],

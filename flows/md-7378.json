@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Lecker"
+  "en": "Yummy"
  },
  "description": {
   "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Linopix (#7378, 1 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/7378"
  },
  "flow": {
-  "name": "Lecker",
+  "name": "Yummy",
   "enabled": false,
   "steps": [
    {
@@ -26,8 +26,8 @@
    {
     "type": "NOTIFICATION",
     "params": {
-     "title": "Danke ",
-     "text": "Danke mHhh das hat gut geschmeckt jetzt habe ich wieder $battery%"
+     "title": "Thanks ",
+     "text": "Thanks, mmm that tasted good, now I'm back at $battery%"
     }
    }
   ],

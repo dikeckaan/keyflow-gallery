@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "自動通知読み上げ"
+  "en": "Auto notification read-aloud"
  },
  "description": {
   "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by terorin (#11882, 0 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/11882"
  },
  "flow": {
-  "name": "自動通知読み上げ",
+  "name": "Auto notification read-aloud",
   "enabled": false,
   "steps": [
    {

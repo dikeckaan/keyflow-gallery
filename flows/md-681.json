@@ -1,0 +1,153 @@
+{
+ "title": {
+  "en": "App Lock ² ( credits deepak027)"
+ },
+ "description": {
+  "en": "Trigger: app foreground, screen. 17 steps. Adapted from a MacroDroid template by andrevip87 (#681, 26 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 681,
+  "author": "andrevip87",
+  "stars": 26,
+  "url": "https://templates.macrodroid.com/view/681"
+ },
+ "flow": {
+  "name": "App Lock ² ( credits deepak027)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "!=",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "App Locked\nEnter Password"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "app password",
+     "hint": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app password",
+     "op": "==",
+     "right": "$hour$minute"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "app password2"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Password Match\nApps Lock Now Disabled"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app password",
+     "op": "!=",
+     "right": ""
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wrong Password!"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$trigger",
+     "op": "==",
+     "right": "SCREEN"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "app password2"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

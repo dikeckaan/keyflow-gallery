@@ -34,13 +34,13 @@
    {
     "type": "SPEAK",
     "params": {
-     "text": "Bateria Completa."
+     "text": "Battery Full."
     }
    },
    {
     "type": "SPEAK",
     "params": {
-     "text": "Bateria em 15%"
+     "text": "Battery at 15%"
     }
    }
   ],

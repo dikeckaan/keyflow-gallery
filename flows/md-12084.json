@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Apps im Hintergrund schließen (ohne root)"
+  "en": "Close background apps (no root)"
  },
  "description": {
   "en": "Trigger: flip. 7 steps. Adapted from a MacroDroid template by makes (#12084, 9 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/12084"
  },
  "flow": {
-  "name": "Apps im Hintergrund schließen (ohne root)",
+  "name": "Close background apps (no root)",
   "enabled": false,
   "steps": [
    {

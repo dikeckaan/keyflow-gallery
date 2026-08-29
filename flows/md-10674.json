@@ -1,6 +1,6 @@
 {
  "title": {
-  "en": "Сохранение Истории Сообщений"
+  "en": "Save Message History"
  },
  "description": {
   "en": "Trigger: notification. 1 step. Adapted from a MacroDroid template by EXID (#10674, 12 stars)."
@@ -16,7 +16,7 @@
   "url": "https://templates.macrodroid.com/view/10674"
  },
  "flow": {
-  "name": "Сохранение Истории Сообщений",
+  "name": "Save Message History",
   "enabled": false,
   "steps": [
    {
