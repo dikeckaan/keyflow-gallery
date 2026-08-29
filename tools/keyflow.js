@@ -35,8 +35,8 @@ function encodeFlow(flow) {
 
 // --- Sema ---------------------------------------------------------------
 
-const OPENS = new Set(['IF', 'REPEAT', 'TRY']);
-const CLOSES = { END_IF: 'IF', END_REPEAT: 'REPEAT', END_TRY: 'TRY' };
+const OPENS = new Set(['IF', 'REPEAT', 'TRY', 'FOR_EACH']);
+const CLOSES = { END_IF: 'IF', END_REPEAT: 'REPEAT', END_TRY: 'TRY', END_FOR: 'FOR_EACH' };
 const SPLITS = { ELSE: 'IF', CATCH: 'TRY' };
 
 /** Uygulamadaki Blocks ile ayni eslestirme. */
@@ -127,7 +127,7 @@ function toMermaid(flow) {
         else { exits = exits.concat([id]); pending = 'no'; }
         prev = exits; i = e + 1; continue;
       }
-      if (t === 'REPEAT') {
+      if (t === 'REPEAT' || t === 'FOR_EACH') {
         const e = end[i];
         const id = node(i, stepLabel(s), 'h');
         prev.forEach((p) => edge(p, id, pending)); pending = null;
