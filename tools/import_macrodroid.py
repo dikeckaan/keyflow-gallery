@@ -504,6 +504,11 @@ def or_block(conds, needed, flag):
     out.append(S("IF", left="$"+flag, op="==", right="1"))
     return out
 
+# Play incelemesi icin: "hack/spy/cheat" gibi adlar galeride olmasin.
+# Icerik zararsiz olsa da magaza listesinde bu kelimeler inceleyiciye
+# kirmizi bayrak; kullanicinin karari (29 Agu 2026).
+BLOCK_TITLE = re.compile(r"hack|crack|exploit|bypass|spy|snoop|cheat|steal|pirat|hijack|jailbreak|spoof", re.I)
+
 CUR_TRIGGERS = []
 CUR_ID = 0
 LASTRUN_KEYS = []
@@ -548,6 +553,7 @@ def convert(t, report):
     if name in TR and TR[name]: name = TR[name]
     elif t.get("language") not in ("en", None) and t.get("nameTranslated"): name = t["nameTranslated"].strip()
     else: name = tr_text(name)
+    if BLOCK_TITLE.search(name) or BLOCK_TITLE.search(t.get("name") or ""): raise Unsupported("blocked:title")
     flow = {"name": name[:60] or "Template", "enabled": False,
             "steps": pre + guard + steps, "triggers": triggers}
     return flow

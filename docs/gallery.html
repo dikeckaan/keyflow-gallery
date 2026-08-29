@@ -6042,28 +6042,6 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
-  <article class="card" id="md-169">
-    <h2>Spy conversations</h2>
-    <p class="desc">Trigger: flip. 1 step. Adapted from a MacroDroid template by pqL (#169, 123 stars).</p>
-    <p class="meta">
-      <span>1 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">utilities</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["FLIP: down"])
-  s0["RECORD_AUDIO"]
-  start --&gt; s0
-  done(["Done"])
-  s0 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU3B5IGNvbnZlcnNhdGlvbnMiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUNPUkRfQVVESU8iLCJwYXJhbXMiOnsic2Vjb25kcyI6IjMwMCIsIm5hbWUiOiIifSwidmFyIjoicmVjb3JkaW5nIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IkZMSVAiLCJwYXJhbSI6ImRvd24ifV19</textarea>
-    </details>
-  </article>
-
   <article class="card" id="md-1698">
     <h2>Battery fully charged</h2>
     <p class="desc">Trigger: battery above. 7 steps. Adapted from a MacroDroid template by Abolfazl7 (#1698, 0 stars).</p>
@@ -7211,36 +7189,6 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTGJvYm9ixLFixLFixLEgxLEgxLFixLFixLFixLFiIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiQlJJR0hUTkVTUyIsInBhcmFtcyI6eyJsZXZlbCI6IjcwIn19LHsidHlwZSI6IkJSSUdIVE5FU1MiLCJwYXJhbXMiOnsibGV2ZWwiOiI5OTkifX1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlVOTE9DS0VEIn1dfQ</textarea>
-    </details>
-  </article>
-
-  <article class="card" id="md-1928">
-    <h2>Snoopers!</h2>
-    <p class="desc">Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#1928, 484 stars).</p>
-    <p class="meta">
-      <span>5 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">security</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["APP_FOREGROUND: com.sec.android.app.myfiles,com.facebook.lit…"])
-  s0["BACK"]
-  start --&gt; s0
-  s1["WAIT: 70"]
-  s0 --&gt; s1
-  s2["BACK"]
-  s1 --&gt; s2
-  s3["WAIT: 70"]
-  s2 --&gt; s3
-  s4["BACK"]
-  s3 --&gt; s4
-  done(["Done"])
-  s4 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU25vb3BlcnMhIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiQkFDSyJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiI3MCJ9fSx7InR5cGUiOiJCQUNLIn0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjcwIn19LHsidHlwZSI6IkJBQ0sifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQVBQX0ZPUkVHUk9VTkQiLCJwYXJhbSI6ImNvbS5zZWMuYW5kcm9pZC5hcHAubXlmaWxlcyxjb20uZmFjZWJvb2subGl0ZSxjb20uc2VjLmFuZHJvaWQuYXBwLnNicm93c2VyLGNvbS5mb292aWV3LmFuZHJvaWQuZm9vdmlldyxjb20uc3Vrcm9ubW9oLmJ3aS5nZXRhcGtmaWxlLGNvbS5pbnN0YWdyYW0uYW5kcm9pZCxjb20udWZvbmVzZWxmY2FyZSxjb20uc2VjLmFuZHJvaWQuZ2FsbGVyeTNkLGNvbS5zZWMuYW5kcm9pZC5hcHAuY2FtZXJhLGNvbS5nb29nbGUuYW5kcm9pZC55b3V0dWJlLGNvbS5hbmRyb2lkLnNldHRpbmdzLGNvbS5teHRlY2gudmlkZW9wbGF5ZXIuYWQsY29tLmRhcmF6LmFuZHJvaWQsY29tLmtpbmcuY2FuZHljcnVzaHNhZ2EsY29tLm1pY3Ryb25pY3guZGF3bixjb20uZ29vZ2xlLmFuZHJvaWQuZ20sY29tLnNlYy5hbmRyb2lkLmFwcC5jbG9ja3BhY2thZ2UsY29tLmZhY2Vib29rLm1saXRlLGNvbS5hbmRyb2lkLnZlbmRpbmcsY29tLmphenouamF6endvcmxkLGNvbS5jYXJlZW0uYWNtYSxjb20uYW5kcm9pZC5tbXMsY29tLndoYXRzYXBwLGNvbS56aGlsaWFvYXBwLm11c2ljYWxseSJ9XX0</textarea>
     </details>
   </article>
 
@@ -15984,28 +15932,6 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
-  <article class="card" id="md-4398">
-    <h2>SPY Photo</h2>
-    <p class="desc">Trigger: screen. 1 step. Adapted from a MacroDroid template by Jarekcom (#4398, 10 stars).</p>
-    <p class="meta">
-      <span>1 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">security</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["SCREEN: on"])
-  s0["TAKE_PICTURE"]
-  start --&gt; s0
-  done(["Done"])
-  s0 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU1BZIFBob3RvIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiVEFLRV9QSUNUVVJFIiwicGFyYW1zIjp7ImZhY2luZyI6ImZyb250In0sInZhciI6InBob3RvIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlNDUkVFTiIsInBhcmFtIjoib24ifV19</textarea>
-    </details>
-  </article>
-
   <article class="card" id="md-4401">
     <h2>Turn screen off when wireless charging</h2>
     <p class="desc">Trigger: power, power. 7 steps. Adapted from a MacroDroid template by Shazzkid (#4401, 2 stars).</p>
@@ -16523,87 +16449,6 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTm90aWZpY2F0aW9uIG9uIFVubG9jayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfQkFUVEVSWSIsInZhciI6ImJhdHRlcnkifSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTAwIn19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiV2VsY29tZSAgJGJhdHRlcnklIGNoYXJnZSJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiVU5MT0NLRUQifV19</textarea>
-    </details>
-  </article>
-
-  <article class="card" id="md-4532">
-    <h2>Egg inc. Time cheat</h2>
-    <p class="desc">Trigger: quick tile. 30 steps. Adapted from a MacroDroid template by JudgerLe (#4532, 8 stars).</p>
-    <p class="meta">
-      <span>31 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">games</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["QUICK_TILE"])
-  s0["INPUT_DIALOG"]
-  start --&gt; s0
-  s1{{"REPEAT: 30"}}
-  s0 --&gt; s1
-  s2["LAUNCH_APP: com.android.settings"]
-  s1 --&gt; s2
-  s3["WAIT: 450"]
-  s2 --&gt; s3
-  s4["CLICK_TEXT: Allgemeine Verwaltung"]
-  s3 --&gt; s4
-  s5["WAIT: 450"]
-  s4 --&gt; s5
-  s6["CLICK_TEXT: Datum und Uhrzeit"]
-  s5 --&gt; s6
-  s7["WAIT: 630"]
-  s6 --&gt; s7
-  s8["CLICK_TEXT: Datum einstellen"]
-  s7 --&gt; s8
-  s9["WAIT: 360"]
-  s8 --&gt; s9
-  s10["CLICK_TEXT: Nächster Monat"]
-  s9 --&gt; s10
-  s11["WAIT: 550"]
-  s10 --&gt; s11
-  s12["TAP"]
-  s11 --&gt; s12
-  s13["WAIT: 170"]
-  s12 --&gt; s13
-  s14["CLICK_TEXT: Fertig"]
-  s13 --&gt; s14
-  s15["LAUNCH_APP: com.auxbrain.egginc"]
-  s14 --&gt; s15
-  s16["WAIT: 1230"]
-  s15 --&gt; s16
-  s17["WAIT: 640"]
-  s16 --&gt; s17
-  s18["TAP"]
-  s17 --&gt; s18
-  s19["WAIT: 600"]
-  s18 --&gt; s19
-  s20["WAIT: 540"]
-  s19 --&gt; s20
-  s21["TAP"]
-  s20 --&gt; s21
-  s22["WAIT: 1450"]
-  s21 --&gt; s22
-  s23["TAP"]
-  s22 --&gt; s23
-  s24["WAIT: 520"]
-  s23 --&gt; s24
-  s25["CLICK_TEXT: COLLECT"]
-  s24 --&gt; s25
-  s26["WAIT: 380"]
-  s25 --&gt; s26
-  s27["WAIT: 450"]
-  s26 --&gt; s27
-  s28["TAP"]
-  s27 --&gt; s28
-  s29["WAIT: 240"]
-  s28 --&gt; s29
-  s29 -- "repeat" --&gt; s1
-  done(["Done"])
-  s1 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiRWdnIGluYy4gVGltZSBjaGVhdCIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IklOUFVUX0RJQUxPRyIsInBhcmFtcyI6eyJ0aXRsZSI6IkRheSIsImhpbnQiOiIifSwidmFyIjoiRGF5In0seyJ0eXBlIjoiUkVQRUFUIiwicGFyYW1zIjp7InRpbWVzIjoiMzAifX0seyJ0eXBlIjoiTEFVTkNIX0FQUCIsInBhcmFtcyI6eyJ2YWx1ZSI6ImNvbS5hbmRyb2lkLnNldHRpbmdzIn19LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiI0NTAifX0seyJ0eXBlIjoiQ0xJQ0tfVEVYVCIsInBhcmFtcyI6eyJ0ZXh0IjoiQWxsZ2VtZWluZSBWZXJ3YWx0dW5nIn19LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiI0NTAifX0seyJ0eXBlIjoiQ0xJQ0tfVEVYVCIsInBhcmFtcyI6eyJ0ZXh0IjoiRGF0dW0gdW5kIFVocnplaXQifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjYzMCJ9fSx7InR5cGUiOiJDTElDS19URVhUIiwicGFyYW1zIjp7InRleHQiOiJEYXR1bSBlaW5zdGVsbGVuIn19LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIzNjAifX0seyJ0eXBlIjoiQ0xJQ0tfVEVYVCIsInBhcmFtcyI6eyJ0ZXh0IjoiTsOkY2hzdGVyIE1vbmF0In19LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiI1NTAifX0seyJ0eXBlIjoiVEFQIiwicGFyYW1zIjp7IngiOiI4MDAiLCJ5IjoiMTYwMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTcwIn19LHsidHlwZSI6IkNMSUNLX1RFWFQiLCJwYXJhbXMiOnsidGV4dCI6IkZlcnRpZyJ9fSx7InR5cGUiOiJMQVVOQ0hfQVBQIiwicGFyYW1zIjp7InZhbHVlIjoiY29tLmF1eGJyYWluLmVnZ2luYyJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTIzMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNjQwIn19LHsidHlwZSI6IlRBUCIsInBhcmFtcyI6eyJ4IjoiMjAwIiwieSI6IjExMTAifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjYwMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTQwIn19LHsidHlwZSI6IlRBUCIsInBhcmFtcyI6eyJ4IjoiMjAwIiwieSI6IjExMTAifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjE0NTAifX0seyJ0eXBlIjoiVEFQIiwicGFyYW1zIjp7IngiOiIxMDMwIiwieSI6IjIyMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTIwIn19LHsidHlwZSI6IkNMSUNLX1RFWFQiLCJwYXJhbXMiOnsidGV4dCI6IkNPTExFQ1QifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjM4MCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNDUwIn19LHsidHlwZSI6IlRBUCIsInBhcmFtcyI6eyJ4IjoiNTAwIiwieSI6IjE0MDAifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjI0MCJ9fSx7InR5cGUiOiJFTkRfUkVQRUFUIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlFVSUNLX1RJTEUifV19</textarea>
     </details>
   </article>
 
@@ -18103,28 +17948,6 @@ Works With 9.0 And + Versions</h2>
     </details>
   </article>
 
-  <article class="card" id="md-4974">
-    <h2>Website to check Email Breach/Hack</h2>
-    <p class="desc">Trigger: manual. 1 step. Adapted from a MacroDroid template by mattymatt (#4974, 13 stars).</p>
-    <p class="meta">
-      <span>1 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">utilities</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["Manual"])
-  s0["LAUNCH_INTENT"]
-  start --&gt; s0
-  done(["Done"])
-  s0 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiV2Vic2l0ZSB0byBjaGVjayBFbWFpbCBCcmVhY2gvSGFjayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IkxBVU5DSF9JTlRFTlQiLCJwYXJhbXMiOnsidXJpIjoiaHR0cHM6Ly9oYXZlaWJlZW5wd25lZC5jb20vIn19XSwidHJpZ2dlcnMiOltdfQ</textarea>
-    </details>
-  </article>
-
   <article class="card" id="md-5014">
     <h2>Unlock Counter</h2>
     <p class="desc">Trigger: unlocked. 2 steps. Adapted from a MacroDroid template by Dylanb (#5014, 2 stars).</p>
@@ -18231,146 +18054,6 @@ Works With 9.0 And + Versions</h2>
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiUGFydCA1IG9mIDUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJTRVRfVkFSIiwicGFyYW1zIjp7InZhbHVlIjoiMSJ9LCJ2YXIiOiJjYW5sb2NrIn0seyJ0eXBlIjoiTk9USUZZIiwicGFyYW1zIjp7InRleHQiOiJHdWFyZCBFbmFibGVkIn19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJRVUlDS19USUxFIn1dfQ</textarea>
-    </details>
-  </article>
-
-  <article class="card" id="md-5024">
-    <h2>ADB Hack - Instruction &amp; Download Links</h2>
-    <p class="desc">Trigger: manual. 62 steps. Adapted from a MacroDroid template by Vinod Acharya (#5024, 563 stars).</p>
-    <p class="meta">
-      <span>70 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">utilities</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["Manual"])
-  s0["KEEP_AWAKE"]
-  start --&gt; s0
-  s1{{"REPEAT: 1000"}}
-  s0 --&gt; s1
-  s2["SET_VAR: 0"]
-  s1 --&gt; s2
-  s3{"$loop == 1"}
-  s2 --&gt; s3
-  s4["SET_VAR: 1"]
-  s3 -- "yes" --&gt; s4
-  s6{"$_w2 == 1"}
-  s4 -- "no" --&gt; s6
-  s3 -- "no" --&gt; s6
-  s9["CONFIRM: Open Download Page or Instructions"]
-  s6 -- "no" --&gt; s9
-  s6 -- "no" --&gt; s9
-  s10{"$ok == 1"}
-  s9 --&gt; s10
-  s11["SET_VAR: 1"]
-  s10 -- "yes" --&gt; s11
-  s12["NOTIFY:  TOPIC:⤵ Set ADB hack on Non-rooted phone to perform…"]
-  s11 --&gt; s12
-  s13["WAIT: 3500"]
-  s12 --&gt; s13
-  s14["SPEAK: In order to perfom an ADB Hack, you will need a Googl…"]
-  s13 --&gt; s14
-  s15["NOTIFICATION: In order to perform an ADB Hack, you will need…"]
-  s14 --&gt; s15
-  s16["SPEAK: Instructions for configuring your device to connect v…"]
-  s15 --&gt; s16
-  s17["NOTIFICATION: Instructions for configuring your device to co…"]
-  s16 --&gt; s17
-  s18["SPEAK: Once you have a working adb connection, you need to r…"]
-  s17 --&gt; s18
-  s19["NOTIFICATION: Once you have a working adb connection, you ne…"]
-  s18 --&gt; s19
-  s20["SPEAK: If you are using the demo mode action you will also n…"]
-  s19 --&gt; s20
-  s21["NOTIFICATION: If you are using the demo mode action you will…"]
-  s20 --&gt; s21
-  s22["SPEAK: &amp; If you are using the volume button long press trigg…"]
-  s21 --&gt; s22
-  s23["NOTIFICATION: If you are using the volume button long press …"]
-  s22 --&gt; s23
-  s24["SPEAK: Lastly, if you are using the Logcat trigger you will …"]
-  s23 --&gt; s24
-  s25["NOTIFICATION: If you are using the Logcat trigger you will n…"]
-  s24 --&gt; s25
-  s26["CONFIRM: Confirm Your Action Below ⚠ Please note that chat l…"]
-  s25 --&gt; s26
-  s27{"$ok == 1"}
-  s26 --&gt; s27
-  s28["CONFIRM:  WhatsApp or Telegram "]
-  s27 -- "yes" --&gt; s28
-  s29{"$ok == 1"}
-  s28 --&gt; s29
-  s30["LAUNCH_INTENT"]
-  s29 -- "yes" --&gt; s30
-  s31["WAIT: 1000"]
-  s30 --&gt; s31
-  s32["WAIT: 1000"]
-  s31 --&gt; s32
-  s34["LAUNCH_INTENT"]
-  s29 -- "no" --&gt; s34
-  s35["WAIT: 1000"]
-  s34 --&gt; s35
-  s36["WAIT: 1000"]
-  s35 --&gt; s36
-  s39["NOTIFY: THANKS FOR CONSIDERING THIS MACRO"]
-  s27 -- "no" --&gt; s39
-  s40["NOTIFY: IT WOULD BE NICE TO CONNECT YOU LATER"]
-  s39 --&gt; s40
-  s42["WAIT: 3000"]
-  s32 --&gt; s42
-  s36 --&gt; s42
-  s40 --&gt; s42
-  s43["CONFIRM: RETURN TO MAIN MENU FOR DOWNLOAD"]
-  s42 --&gt; s43
-  s44{"$ok == 1"}
-  s43 --&gt; s44
-  s45["NOTIFY: RETURNING TO MAIN MENU"]
-  s44 -- "yes" --&gt; s45
-  s47["WAIT: 1000"]
-  s44 -- "no" --&gt; s47
-  s49["WAIT: 3000"]
-  s45 --&gt; s49
-  s47 --&gt; s49
-  s51["SET_VAR: 0"]
-  s10 -- "no" --&gt; s51
-  s52["SET_VAR: 0"]
-  s51 --&gt; s52
-  s53["INPUT_DIALOG"]
-  s52 --&gt; s53
-  s54["SET_VAR: Google Tool for Windows"]
-  s53 --&gt; s54
-  s55["SET_VAR: Google Tool for Linux"]
-  s54 --&gt; s55
-  s56["SET_VAR: Google Tool for MacOS"]
-  s55 --&gt; s56
-  s57["SET_VAR: Visit webpage for instructions, to connect a device"]
-  s56 --&gt; s57
-  s58["CONFIRM: $option_tag ? 🔴Note: Needs Chrome Installed"]
-  s57 --&gt; s58
-  s59{"$ok == 1"}
-  s58 --&gt; s59
-  s60["LAUNCH_INTENT"]
-  s59 -- "yes" --&gt; s60
-  s61["LAUNCH_INTENT"]
-  s60 --&gt; s61
-  s62["LAUNCH_INTENT"]
-  s61 --&gt; s62
-  s63["LAUNCH_INTENT"]
-  s62 --&gt; s63
-  s65["WAIT: 1000"]
-  s59 -- "no" --&gt; s65
-  s49 -- "repeat" --&gt; s1
-  s63 -- "repeat" --&gt; s1
-  s65 -- "repeat" --&gt; s1
-  s69["WAIT: 1000"]
-  s1 --&gt; s69
-  done(["Done"])
-  s69 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQURCIEhhY2sgLSBJbnN0cnVjdGlvbiAmIERvd25sb2FkIExpbmtzIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiS0VFUF9BV0FLRSIsInBhcmFtcyI6eyJzZWNvbmRzIjoiMzAwIn19LHsidHlwZSI6IlJFUEVBVCIsInBhcmFtcyI6eyJ0aW1lcyI6IjEwMDAifX0seyJ0eXBlIjoiU0VUX1ZBUiIsInBhcmFtcyI6eyJ2YWx1ZSI6IjAifSwidmFyIjoiX3cyIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRsb29wIiwib3AiOiI9PSIsInJpZ2h0IjoiMSJ9fSx7InR5cGUiOiJTRVRfVkFSIiwicGFyYW1zIjp7InZhbHVlIjoiMSJ9LCJ2YXIiOiJfdzIifSx7InR5cGUiOiJFTkRfSUYifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJF93MiIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiQlJFQUsifSx7InR5cGUiOiJFTkRfSUYifSx7InR5cGUiOiJDT05GSVJNIiwicGFyYW1zIjp7InRpdGxlIjoiT3B0aW9uIERpYWxvZyIsInRleHQiOiJPcGVuIERvd25sb2FkIFBhZ2Ugb3IgSW5zdHJ1Y3Rpb25zIn0sInZhciI6Im9rIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRvayIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiU0VUX1ZBUiIsInBhcmFtcyI6eyJ2YWx1ZSI6IjEifSwidmFyIjoibG9vcCJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiXG5UT1BJQzripLVcblNldCBBREIgaGFjayBvbiBOb24tcm9vdGVkIHBob25lIHRvIHBlcmZvcm0gYWxsIHJvb3RlZCBwaG9uZSBmZWF0dXJlc1xuIn19LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIzNTAwIn19LHsidHlwZSI6IlNQRUFLIiwicGFyYW1zIjp7InRleHQiOiJJbiBvcmRlciB0byBwZXJmb20gYW4gQURCIEhhY2ssIHlvdSB3aWxsIG5lZWQgYSBHb29nbGUncyBBREIgdG9vbCwgaW5zdGFsbGVkIG9uIGEgV2luZG93cywgb3IgTGludXggYmFzZWQgUEMsIG9yIGEgTWFjIHBsdXNcbiJ9fSx7InR5cGUiOiJOT1RJRklDQVRJT04iLCJwYXJhbXMiOnsidGl0bGUiOiJBREIgRXNzZW50aWFsc-KktSIsInRleHQiOiJJbiBvcmRlciB0byBwZXJmb3JtIGFuIEFEQiBIYWNrLCB5b3Ugd2lsbCBuZWVkIGEgR29vZ2xlJ3MgQURCIHRvb2wgaW5zdGFsbGVkIG9uIGEgV2luZG93cy9MaW51eCBiYXNlZCBQQyBvciBhIE1hYyBwbHVzXG4ifX0seyJ0eXBlIjoiU1BFQUsiLCJwYXJhbXMiOnsidGV4dCI6Ikluc3RydWN0aW9ucyBmb3IgY29uZmlndXJpbmcgeW91ciBkZXZpY2UgdG8gY29ubmVjdCB2aWEgYWRiLCBwbGVhc2UgZm9sbG93IGluZm9ybWF0aW9uIGJ5IHZpc2l0aW5nIHRoZSB1cmwgbWVudGlvbmVkIGJlbG93In19LHsidHlwZSI6Ik5PVElGSUNBVElPTiIsInBhcmFtcyI6eyJ0aXRsZSI6IkRldmljZSBDb25uZWN0IEluZm_ipLUiLCJ0ZXh0IjoiSW5zdHJ1Y3Rpb25zIGZvciBjb25maWd1cmluZyB5b3VyIGRldmljZSB0byBjb25uZWN0IHZpYSBhZGIsIHBsZWFzZSBmb2xsb3cgaW5mb3JtYXRpb24gYnkgdmlzaXRpbmcgdXJsOlxuXG5odHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9zdHVkaW8vY29tbWFuZC1saW5lL2FkYi5odG1sXG4ifX0seyJ0eXBlIjoiU1BFQUsiLCJwYXJhbXMiOnsidGV4dCI6Ik9uY2UgeW91IGhhdmUgYSB3b3JraW5nIGFkYiBjb25uZWN0aW9uLCB5b3UgbmVlZCB0byBydW4gdGhlIGZvbGxvd2luZyAyIGNvbW1hbmQgZnJvbSB0aGUgY29tbWFuZCBsaW5lIG9yIHRlcm1pbmFsIG9uIHlvdXIgY29tcHV0ZXIifX0seyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW1zIjp7InRpdGxlIjoiQ29tbWFuZCBSdW4gLSAx4qS1IiwidGV4dCI6Ik9uY2UgeW91IGhhdmUgYSB3b3JraW5nIGFkYiBjb25uZWN0aW9uLCB5b3UgbmVlZCB0byBydW4gdGhlIGZvbGxvd2luZyBjb21tYW5kIGZyb20gdGhlIGNvbW1hbmQgbGluZS90ZXJtaW5hbCBvbiB5b3VyIGNvbXB1dGVyOlxuXG5hZGIgc2hlbGwgcG0gZ3JhbnQgY29tLmFybG9zb2Z0Lm1hY3JvZHJvaWQgYW5kcm9pZC5wZXJtaXNzaW9uLldSSVRFX1NFQ1VSRV9TRVRUSU5HU1xuXG5mb2xsb3dlZCBieTpcblxuYWRiIHNoZWxsIHBtIGdyYW50IGNvbS5hcmxvc29mdC5tYWNyb2Ryb2lkIGFuZHJvaWQucGVybWlzc2lvbi5DSEFOR0VfQ09ORklHVVJBVElPTlxuIn19LHsidHlwZSI6IlNQRUFLIiwicGFyYW1zIjp7InRleHQiOiJJZiB5b3UgYXJlIHVzaW5nIHRoZSBkZW1vIG1vZGUgYWN0aW9uIHlvdSB3aWxsIGFsc28gbmVlZCB0aGUgZm9sbG93aW5nIHBlcm1pc3Npb24ifX0seyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW1zIjp7InRpdGxlIjoiQ29tbWFuZCBSdW4gLSAy4qS1IiwidGV4dCI6IklmIHlvdSBhcmUgdXNpbmcgdGhlIGRlbW8gbW9kZSBhY3Rpb24geW91IHdpbGwgYWxzbyBuZWVkIHRoZSBmb2xsb3dpbmcgcGVybWlzc2lvbjpcblxuYWRiIHNoZWxsIHBtIGdyYW50IGNvbS5hcmxvc29mdC5tYWNyb2Ryb2lkIGFuZHJvaWQucGVybWlzc2lvbi5EVU1QXG4ifX0seyJ0eXBlIjoiU1BFQUsiLCJwYXJhbXMiOnsidGV4dCI6IiYgSWYgeW91IGFyZSB1c2luZyB0aGUgdm9sdW1lIGJ1dHRvbiBsb25nIHByZXNzIHRyaWdnZXIgeW91IHdpbGwgbmVlZCB0aGUgZm9sbG93aW5nIHBlcm1pc3Npb24ifX0seyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW1zIjp7InRpdGxlIjoiQ29tbWFuZCBSdW4gLSAz4qS1IiwidGV4dCI6IklmIHlvdSBhcmUgdXNpbmcgdGhlIHZvbHVtZSBidXR0b24gbG9uZyBwcmVzcyB0cmlnZ2VyIHlvdSB3aWxsIG5lZWQgdGhlIGZvbGxvd2luZyBwZXJtaXNzaW9uOlxuXG5hZGIgc2hlbGwgcG0gZ3JhbnQgY29tLmFybG9zb2Z0Lm1hY3JvZHJvaWQgYW5kcm9pZC5wZXJtaXNzaW9uLlNFVF9WT0xVTUVfS0VZX0xPTkdfUFJFU1NfTElTVEVORVJcbiJ9fSx7InR5cGUiOiJTUEVBSyIsInBhcmFtcyI6eyJ0ZXh0IjoiTGFzdGx5LCBpZiB5b3UgYXJlIHVzaW5nIHRoZSBMb2djYXQgdHJpZ2dlciB5b3Ugd2lsbCBuZWVkIHRoZSBmb2xsb3dpbmcgcGVybWlzc2lvbiJ9fSx7InR5cGUiOiJOT1RJRklDQVRJT04iLCJwYXJhbXMiOnsidGl0bGUiOiJDb21tYW5kIFJ1biAtIDTipLUiLCJ0ZXh0IjoiSWYgeW91IGFyZSB1c2luZyB0aGUgTG9nY2F0IHRyaWdnZXIgeW91IHdpbGwgbmVlZCB0aGUgZm9sbG93aW5nIHBlcm1pc3Npb246XG5cbmFkYiBzaGVsbCBwbSBncmFudCBjb20uYXJsb3NvZnQubWFjcm9kcm9pZCBhbmRyb2lkLnBlcm1pc3Npb24uUkVBRF9MT0dTXG4ifX0seyJ0eXBlIjoiQ09ORklSTSIsInBhcmFtcyI6eyJ0aXRsZSI6IldBTlQgVE8gQ0hBVCBvciBESVNDVVNTLi4_IiwidGV4dCI6IkNvbmZpcm0gWW91ciBBY3Rpb24gQmVsb3dcblxu4pqgIFBsZWFzZSBub3RlIHRoYXQgY2hhdCBsaW5rcyBhcmUgb25seSBwcm92aWRlZCBmb3IgeW91ciBjb252ZW5pZW5jZSB0byBkaXJlY3QgbWVzc2FnZSBtZSwgZm9yIGFueSBkaXNjdXNzaW9uL3N1Z2dlc3Rpb24vcXVlcnkvaGVscCBvciBhbnl0aGluZyByZWxhdGVkIHRvIG1hY3JvIG9yIGF1dG9tYXRpb24gdG9waWNcblxuVGhhbmtzICYgUmVnYXJkc1xuVmlub2QgQWNoYXJ5YSAoSU5ESUEpIn0sInZhciI6Im9rIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRvayIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiQ09ORklSTSIsInBhcmFtcyI6eyJ0aXRsZSI6IvCfmYsgRElSRUNUIENIQVQgTElOS1MiLCJ0ZXh0IjoiXG5XaGF0c0FwcCBvciBUZWxlZ3JhbVxuIn0sInZhciI6Im9rIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRvayIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiTEFVTkNIX0lOVEVOVCIsInBhcmFtcyI6eyJ1cmkiOiJodHRwczovL2FwaS53aGF0c2FwcC5jb20vc2VuZD9waG9uZT05MTk0MjY3MTg3NTgmdGV4dD1oaSJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTAwMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTAwMCJ9fSx7InR5cGUiOiJFTFNFIn0seyJ0eXBlIjoiTEFVTkNIX0lOVEVOVCIsInBhcmFtcyI6eyJ1cmkiOiJodHRwczovL3QubWUvam9pbmNoYXQvS3JXeU5STTd4WEJRNHF5VTlhUy12QSJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTAwMCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTAwMCJ9fSx7InR5cGUiOiJFTkRfSUYifSx7InR5cGUiOiJFTFNFIn0seyJ0eXBlIjoiTk9USUZZIiwicGFyYW1zIjp7InRleHQiOiJUSEFOS1MgRk9SIENPTlNJREVSSU5HIFRISVMgTUFDUk8ifX0seyJ0eXBlIjoiTk9USUZZIiwicGFyYW1zIjp7InRleHQiOiJJVCBXT1VMRCBCRSBOSUNFIFRPIENPTk5FQ1QgWU9VIExBVEVSIn19LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIzMDAwIn19LHsidHlwZSI6IkNPTkZJUk0iLCJwYXJhbXMiOnsidGl0bGUiOiJDb25maXJtIHRvIFByb2NlZWQiLCJ0ZXh0IjoiUkVUVVJOIFRPIE1BSU4gTUVOVSBGT1IgRE9XTkxPQUQifSwidmFyIjoib2sifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJG9rIiwib3AiOiI9PSIsInJpZ2h0IjoiMSJ9fSx7InR5cGUiOiJOT1RJRlkiLCJwYXJhbXMiOnsidGV4dCI6IlJFVFVSTklORyBUTyBNQUlOIE1FTlUifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIxMDAwIn19LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIzMDAwIn19LHsidHlwZSI6IkVMU0UifSx7InR5cGUiOiJTRVRfVkFSIiwicGFyYW1zIjp7InZhbHVlIjoiMCJ9LCJ2YXIiOiJsb29wIn0seyJ0eXBlIjoiU0VUX1ZBUiIsInBhcmFtcyI6eyJ2YWx1ZSI6IjAifSwidmFyIjoib3B0aW9uIn0seyJ0eXBlIjoiSU5QVVRfRElBTE9HIiwicGFyYW1zIjp7InRpdGxlIjoib3B0aW9uIiwiaGludCI6IiJ9LCJ2YXIiOiJvcHRpb24ifSx7InR5cGUiOiJTRVRfVkFSIiwicGFyYW1zIjp7InZhbHVlIjoiR29vZ2xlIFRvb2wgZm9yIFdpbmRvd3MifSwidmFyIjoib3B0aW9uX3RhZyJ9LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiJHb29nbGUgVG9vbCBmb3IgTGludXgifSwidmFyIjoib3B0aW9uX3RhZyJ9LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiJHb29nbGUgVG9vbCBmb3IgTWFjT1MifSwidmFyIjoib3B0aW9uX3RhZyJ9LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiJWaXNpdCB3ZWJwYWdlIGZvciBpbnN0cnVjdGlvbnMsIHRvIGNvbm5lY3QgYSBkZXZpY2UifSwidmFyIjoib3B0aW9uX3RhZyJ9LHsidHlwZSI6IkNPTkZJUk0iLCJwYXJhbXMiOnsidGl0bGUiOiJDb25maXJtIHRvIiwidGV4dCI6IiRvcHRpb25fdGFnID9cblxu8J-UtE5vdGU6IE5lZWRzIENocm9tZSBJbnN0YWxsZWQifSwidmFyIjoib2sifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJG9rIiwib3AiOiI9PSIsInJpZ2h0IjoiMSJ9fSx7InR5cGUiOiJMQVVOQ0hfSU5URU5UIiwicGFyYW1zIjp7InVyaSI6Imh0dHBzOi8vZGwuZ29vZ2xlLmNvbS9hbmRyb2lkL3JlcG9zaXRvcnkvcGxhdGZvcm0tdG9vbHMtbGF0ZXN0LXdpbmRvd3MuemlwIn19LHsidHlwZSI6IkxBVU5DSF9JTlRFTlQiLCJwYXJhbXMiOnsidXJpIjoiaHR0cHM6Ly9kbC5nb29nbGUuY29tL2FuZHJvaWQvcmVwb3NpdG9yeS9wbGF0Zm9ybS10b29scy1sYXRlc3QtbGludXguemlwIn19LHsidHlwZSI6IkxBVU5DSF9JTlRFTlQiLCJwYXJhbXMiOnsidXJpIjoiaHR0cHM6Ly9kbC5nb29nbGUuY29tL2FuZHJvaWQvcmVwb3NpdG9yeS9wbGF0Zm9ybS10b29scy1sYXRlc3QtZGFyd2luLnppcCJ9fSx7InR5cGUiOiJMQVVOQ0hfSU5URU5UIiwicGFyYW1zIjp7InVyaSI6Imh0dHBzOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL3N0dWRpby9jb21tYW5kLWxpbmUvYWRiLmh0bWwifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIxMDAwIn19LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IkVORF9SRVBFQVQifSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMTAwMCJ9fV0sInRyaWdnZXJzIjpbXX0</textarea>
     </details>
   </article>
 
@@ -25450,40 +25133,6 @@ Works With 9.0 And + Versions</h2>
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTWFjcm9UcmFuc2xhdGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJJTlBVVF9ESUFMT0ciLCJwYXJhbXMiOnsidGl0bGUiOiJmcm9tX2xhbmciLCJoaW50IjoiIn0sInZhciI6ImZyb21fbGFuZyJ9LHsidHlwZSI6IklOUFVUX0RJQUxPRyIsInBhcmFtcyI6eyJ0aXRsZSI6InRvX2xhbmciLCJoaW50IjoiIn0sInZhciI6InRvX2xhbmcifSx7InR5cGUiOiJJTlBVVF9ESUFMT0ciLCJwYXJhbXMiOnsidGl0bGUiOiJ0ZXh0IiwiaGludCI6IiJ9LCJ2YXIiOiJ0ZXh0In0seyJ0eXBlIjoiTEFVTkNIX0lOVEVOVCIsInBhcmFtcyI6eyJ1cmkiOiJodHRwczovL3RyYW5zbGF0ZS5nb29nbGUuY29tL20_aGw9cHQtQlImc2w9JGZyb21fbGFuZyZ0bD0kdG9fbGFuZyZpZT1VVEYtOCZwcmV2PV9tJnE9JHRleHQifX1dLCJ0cmlnZ2VycyI6W119</textarea>
-    </details>
-  </article>
-
-  <article class="card" id="md-706">
-    <h2>Brightness Hack</h2>
-    <p class="desc">Trigger: screen, screen. 6 steps. Adapted from a MacroDroid template by Matt.Writes.Code (#706, 5 stars).</p>
-    <p class="meta">
-      <span>8 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">battery-saving</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["SCREEN: off"])
-  s0["READ_BRIGHTNESS"]
-  start --&gt; s0
-  s1{"$trigger == SCREEN"}
-  s0 --&gt; s1
-  s2["MATH"]
-  s1 -- "yes" --&gt; s2
-  s3["BRIGHTNESS: 0"]
-  s2 --&gt; s3
-  s5{"$trigger == SCREEN"}
-  s3 -- "no" --&gt; s5
-  s1 -- "no" --&gt; s5
-  s6["BRIGHTNESS: 0"]
-  s5 -- "yes" --&gt; s6
-  done(["Done"])
-  s6 --&gt; done
-  s5 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQnJpZ2h0bmVzcyBIYWNrIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiUkVBRF9CUklHSFRORVNTIiwidmFyIjoiYnJpZ2h0bmVzcyJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdHJpZ2dlciIsIm9wIjoiPT0iLCJyaWdodCI6IlNDUkVFTiJ9fSx7InR5cGUiOiJNQVRIIiwicGFyYW1zIjp7ImV4cHIiOiIkYnJpZ2h0bmVzcyJ9LCJ2YXIiOiJicml0ZSJ9LHsidHlwZSI6IkJSSUdIVE5FU1MiLCJwYXJhbXMiOnsibGV2ZWwiOiIwIn19LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdHJpZ2dlciIsIm9wIjoiPT0iLCJyaWdodCI6IlNDUkVFTiJ9fSx7InR5cGUiOiJCUklHSFRORVNTIiwicGFyYW1zIjp7ImxldmVsIjoiMCJ9fSx7InR5cGUiOiJFTkRfSUYifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiU0NSRUVOIiwicGFyYW0iOiJvZmYifSx7InR5cGUiOiJTQ1JFRU4iLCJwYXJhbSI6Im9uIn1dfQ</textarea>
     </details>
   </article>
 
@@ -35597,35 +35246,6 @@ Works With 9.0 And + Versions</h2>
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiaW5pdGlhdGVfZmxhdW5jaGVyIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjQwMDAifX0seyJ0eXBlIjoiTEFVTkNIX0FQUCIsInBhcmFtcyI6eyJ2YWx1ZSI6Im1lLmVmZXNzZXIuZmxhdW5jaGVyIn19LHsidHlwZSI6IlJFUEVBVCIsInBhcmFtcyI6eyJ0aW1lcyI6IjIwIn19LHsidHlwZSI6IlZPTFVNRV9VUCJ9LHsidHlwZSI6IkVORF9SRVBFQVQifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQk9PVCJ9XX0</textarea>
-    </details>
-  </article>
-
-  <article class="card" id="md-9648">
-    <h2>Catch the snoop</h2>
-    <p class="desc">Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by harleyee (#9648, 3 stars).</p>
-    <p class="meta">
-      <span>6 steps</span>
-      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
-      <span class="tag">security</span><span class="tag">macrodroid</span>
-      
-      
-    </p>
-    <pre class="mermaid">flowchart TD
-  start(["SHORTCUT"])
-  s0{"$pega xereta == 0"}
-  start --&gt; s0
-  s1["SET_FLOW_ENABLED"]
-  s0 -- "yes" --&gt; s1
-  s3["SET_FLOW_ENABLED"]
-  s0 -- "no" --&gt; s3
-  s5["SET_VAR: 0"]
-  s1 --&gt; s5
-  s3 --&gt; s5
-  done(["Done"])
-  s5 --&gt; done</pre>
-    <details>
-      <summary>Install text</summary>
-      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQ2F0Y2ggdGhlIHNub29wIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRwZWdhIHhlcmV0YSIsIm9wIjoiPT0iLCJyaWdodCI6IjAifX0seyJ0eXBlIjoiU0VUX0ZMT1dfRU5BQkxFRCIsInBhcmFtcyI6eyJuYW1lIjoiUGVnYSB4ZXJldGEiLCJtb2RlIjoib24ifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IlNFVF9GTE9XX0VOQUJMRUQiLCJwYXJhbXMiOnsibmFtZSI6IlBlZ2EgeGVyZXRhIiwibW9kZSI6Im9uIn19LHsidHlwZSI6IkVORF9JRiJ9LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiIwIn0sInZhciI6InBlZ2EgeGVyZXRhIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlNIT1JUQ1VUIn1dfQ</textarea>
     </details>
   </article>
 
