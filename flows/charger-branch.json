@@ -1,0 +1,70 @@
+{
+  "title": {
+    "en": "Different action on charger, by battery level",
+    "tr": "Şarjda pile göre farklı davran"
+  },
+  "description": {
+    "en": "Shows if/else: when you plug in, beep three times if the battery is low, otherwise just say hello.",
+    "tr": "if/else örneği: şarja takınca pil düşükse üç kez bip, değilse yalnızca selam verir."
+  },
+  "tags": [
+    "power",
+    "battery",
+    "branching"
+  ],
+  "flow": {
+    "name": "Charger check",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_BATTERY",
+        "var": "battery"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$battery",
+          "op": "<",
+          "right": "30"
+        }
+      },
+      {
+        "type": "REPEAT",
+        "params": {
+          "times": "3"
+        }
+      },
+      {
+        "type": "BEEP"
+      },
+      {
+        "type": "WAIT",
+        "params": {
+          "ms": "250"
+        }
+      },
+      {
+        "type": "END_REPEAT"
+      },
+      {
+        "type": "ELSE"
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Charging"
+        }
+      },
+      {
+        "type": "END_IF"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "POWER",
+        "param": "in"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

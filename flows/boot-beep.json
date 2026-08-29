@@ -1,0 +1,30 @@
+{
+  "title": {
+    "en": "Beep when the phone starts",
+    "tr": "Telefon açılınca bip"
+  },
+  "description": {
+    "en": "A one-step flow to check that boot triggers work on your device.",
+    "tr": "Açılış tetikleyicisinin cihazında çalıştığını görmek için tek adımlık akış."
+  },
+  "tags": [
+    "boot",
+    "sound",
+    "beginner"
+  ],
+  "flow": {
+    "name": "Boot beep",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "BEEP"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "BOOT"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

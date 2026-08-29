@@ -1,0 +1,39 @@
+{
+  "title": {
+    "en": "One key, several actions",
+    "tr": "Tek tuş, birden çok iş"
+  },
+  "description": {
+    "en": "A hardware key that lowers the volume, waits, and takes a screenshot. Replace the key when you import.",
+    "tr": "Sesi kısan, bekleyen ve ekran görüntüsü alan bir donanım tuşu. İçe aktarınca tuşu değiştir."
+  },
+  "tags": [
+    "key",
+    "beginner"
+  ],
+  "flow": {
+    "name": "Key combo",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "VOLUME_DOWN"
+      },
+      {
+        "type": "WAIT",
+        "params": {
+          "ms": "300"
+        }
+      },
+      {
+        "type": "SCREENSHOT"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "KEY",
+        "param": "25"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "updated": null,
+  "count": 14,
+  "flows": [
+    {
+      "id": "bluetooth-car",
+      "title": {
+        "en": "Car mode on Bluetooth",
+        "tr": "Bluetooth'ta araç modu"
+      },
+      "description": {
+        "en": "When a Bluetooth device connects, raise the volume and start playback — a car-stereo routine.",
+        "tr": "Bluetooth cihaz bağlanınca sesi yükseltir ve çalmaya başlar — araç kiti alışkanlığı."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "bluetooth",
+        "media"
+      ],
+      "steps": 3,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiQ2FyIG1vZGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJWT0xVTUVfU0VUIiwicGFyYW1zIjp7ImxldmVsIjoiNzAifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjEwMDAifX0seyJ0eXBlIjoiTUVESUFfUExBWV9QQVVTRSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJCTFVFVE9PVEgiLCJwYXJhbSI6ImluIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"BLUETOOTH: in\"])\n  s0[\"VOLUME_SET: 70\"]\n  start --> s0\n  s1[\"WAIT: 1000\"]\n  s0 --> s1\n  s2[\"MEDIA_PLAY_PAUSE\"]\n  s1 --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
+      "id": "boot-beep",
+      "title": {
+        "en": "Beep when the phone starts",
+        "tr": "Telefon açılınca bip"
+      },
+      "description": {
+        "en": "A one-step flow to check that boot triggers work on your device.",
+        "tr": "Açılış tetikleyicisinin cihazında çalıştığını görmek için tek adımlık akış."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "boot",
+        "sound",
+        "beginner"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiQm9vdCBiZWVwIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiQkVFUCJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJCT09UIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"BOOT\"])\n  s0[\"BEEP\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "charger-branch",
+      "title": {
+        "en": "Different action on charger, by battery level",
+        "tr": "Şarjda pile göre farklı davran"
+      },
+      "description": {
+        "en": "Shows if/else: when you plug in, beep three times if the battery is low, otherwise just say hello.",
+        "tr": "if/else örneği: şarja takınca pil düşükse üç kez bip, değilse yalnızca selam verir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "power",
+        "battery",
+        "branching"
+      ],
+      "steps": 9,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiQ2hhcmdlciBjaGVjayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfQkFUVEVSWSIsInZhciI6ImJhdHRlcnkifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJGJhdHRlcnkiLCJvcCI6IjwiLCJyaWdodCI6IjMwIn19LHsidHlwZSI6IlJFUEVBVCIsInBhcmFtcyI6eyJ0aW1lcyI6IjMifX0seyJ0eXBlIjoiQkVFUCJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIyNTAifX0seyJ0eXBlIjoiRU5EX1JFUEVBVCJ9LHsidHlwZSI6IkVMU0UifSx7InR5cGUiOiJOT1RJRlkiLCJwYXJhbXMiOnsidGV4dCI6IkNoYXJnaW5nIn19LHsidHlwZSI6IkVORF9JRiJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJQT1dFUiIsInBhcmFtIjoiaW4ifV19",
+      "mermaid": "flowchart TD\n  start([\"POWER: in\"])\n  s0[\"READ_BATTERY\"]\n  start --> s0\n  s1{\"$battery < 30\"}\n  s0 --> s1\n  s2{{\"REPEAT: 3\"}}\n  s1 -- \"yes\" --> s2\n  s3[\"BEEP\"]\n  s2 --> s3\n  s4[\"WAIT: 250\"]\n  s3 --> s4\n  s4 -- \"repeat\" --> s2\n  s7[\"NOTIFY: Charging\"]\n  s1 -- \"no\" --> s7\n  done([\"Done\"])\n  s2 --> done\n  s7 --> done"
+    },
+    {
+      "id": "error-safe",
+      "title": {
+        "en": "Keep going when a step fails",
+        "tr": "Bir adım patlarsa devam et"
+      },
+      "description": {
+        "en": "Shows try/catch: tries to open an app that may not exist, and beeps instead of stopping if it fails.",
+        "tr": "try/catch örneği: var olmayabilecek bir uygulamayı açmayı dener, olmazsa durmak yerine bip çalar."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "error",
+        "branching"
+      ],
+      "steps": 7,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU2FmZSBsYXVuY2giLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJUUlkifSx7InR5cGUiOiJMQVVOQ0hfQVBQIiwicGFyYW1zIjp7InZhbHVlIjoiY29tLmV4YW1wbGUubWF5YmUubWlzc2luZyJ9fSx7InR5cGUiOiJDQVRDSCJ9LHsidHlwZSI6IkJFRVAifSx7InR5cGUiOiJOT1RJRlkiLCJwYXJhbXMiOnsidGV4dCI6IkNvdWxkIG5vdCBvcGVuOiAkZXJyb3IifX0seyJ0eXBlIjoiRU5EX1RSWSJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG9uZSBlaXRoZXIgd2F5In19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJNQU5VQUwifV19",
+      "mermaid": "flowchart TD\n  start([\"MANUAL\"])\n  s1[\"LAUNCH_APP: com.example.maybe.missing\"]\n  start --> s1\n  s3[\"BEEP\"]\n  start -- \"on error\" --> s3\n  s4[\"NOTIFY: Could not open: $error\"]\n  s3 --> s4\n  s6[\"NOTIFY: Done either way\"]\n  s1 --> s6\n  s4 --> s6\n  done([\"Done\"])\n  s6 --> done"
+    },
+    {
+      "id": "headset-music",
+      "title": {
+        "en": "Play music when headphones connect",
+        "tr": "Kulaklık takılınca müzik çal"
+      },
+      "description": {
+        "en": "Plugging in a headset sets a comfortable volume and starts playback.",
+        "tr": "Kulaklık takılınca sesi rahat bir seviyeye ayarlar ve çalmaya başlar."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "headset",
+        "media"
+      ],
+      "steps": 3,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiSGVhZHNldCBtdXNpYyIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiI0MCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTAwIn19LHsidHlwZSI6Ik1FRElBX1BMQVlfUEFVU0UifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSEVBRFNFVCIsInBhcmFtIjoiaW4ifV19",
+      "mermaid": "flowchart TD\n  start([\"HEADSET: in\"])\n  s0[\"VOLUME_SET: 40\"]\n  start --> s0\n  s1[\"WAIT: 500\"]\n  s0 --> s1\n  s2[\"MEDIA_PLAY_PAUSE\"]\n  s1 --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
+      "id": "key-double-action",
+      "title": {
+        "en": "One key, several actions",
+        "tr": "Tek tuş, birden çok iş"
+      },
+      "description": {
+        "en": "A hardware key that lowers the volume, waits, and takes a screenshot. Replace the key when you import.",
+        "tr": "Sesi kısan, bekleyen ve ekran görüntüsü alan bir donanım tuşu. İçe aktarınca tuşu değiştir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "key",
+        "beginner"
+      ],
+      "steps": 3,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiS2V5IGNvbWJvIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiVk9MVU1FX0RPV04ifSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMzAwIn19LHsidHlwZSI6IlNDUkVFTlNIT1QifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiS0VZIiwicGFyYW0iOiIyNSJ9XX0",
+      "mermaid": "flowchart TD\n  start([\"KEY: 25\"])\n  s0[\"VOLUME_DOWN\"]\n  start --> s0\n  s1[\"WAIT: 300\"]\n  s0 --> s1\n  s2[\"SCREENSHOT\"]\n  s1 --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
+      "id": "low-battery-warning",
+      "title": {
+        "en": "Warn me at low battery",
+        "tr": "Pil azalınca uyar"
+      },
+      "description": {
+        "en": "When the battery drops below 20%, beep and show the exact level.",
+        "tr": "Pil %20'nin altına düşünce bip çalar ve tam seviyeyi gösterir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "battery",
+        "sound"
+      ],
+      "steps": 3,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiTG93IGJhdHRlcnkiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0JBVFRFUlkiLCJ2YXIiOiJiYXR0ZXJ5In0seyJ0eXBlIjoiQkVFUCJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiQmF0dGVyeSAkYmF0dGVyeSUifX1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IkJBVFRFUllfQkVMT1ciLCJwYXJhbSI6IjIwIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"BATTERY_BELOW: 20\"])\n  s0[\"READ_BATTERY\"]\n  start --> s0\n  s1[\"BEEP\"]\n  s0 --> s1\n  s2[\"NOTIFY: Battery $battery%\"]\n  s1 --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
+      "id": "night-mode",
+      "title": {
+        "en": "Night mode at 23:00",
+        "tr": "23:00'te gece modu"
+      },
+      "description": {
+        "en": "Mute the phone at 23:00 every day, and tell you it happened.",
+        "tr": "Her gün 23:00'te telefonu sessize alır ve haber verir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "time",
+        "sound"
+      ],
+      "steps": 2,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiTmlnaHQgbW9kZSIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiIwIn19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiTmlnaHQgbW9kZSJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiVElNRSIsInBhcmFtIjoiMjM6MDAiLCJkYXlzIjoxMjd9XX0",
+      "mermaid": "flowchart TD\n  start([\"TIME: 23:00\"])\n  s0[\"VOLUME_SET: 0\"]\n  start --> s0\n  s1[\"NOTIFY: Night mode\"]\n  s0 --> s1\n  done([\"Done\"])\n  s1 --> done"
+    },
+    {
+      "id": "screen-off-mute",
+      "title": {
+        "en": "Mute when the screen turns off",
+        "tr": "Ekran kapanınca sessize al"
+      },
+      "description": {
+        "en": "Simple and useful: whenever the screen goes off, the phone is muted.",
+        "tr": "Basit ve işe yarar: ekran her kapandığında telefon sessize alınır."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "screen",
+        "sound"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU2NyZWVuIG9mZiBtdXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiTVVURSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU4iLCJwYXJhbSI6Im9mZiJ9XX0",
+      "mermaid": "flowchart TD\n  start([\"SCREEN: off\"])\n  s0[\"MUTE\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "script-clipboard",
+      "title": {
+        "en": "Lua: turn the clipboard into a link",
+        "tr": "Lua: panoyu bağlantıya çevir"
+      },
+      "description": {
+        "en": "Reads the clipboard and opens it as a search if it is not a link. Shows string handling and variables.",
+        "tr": "Panoyu okur, bağlantı değilse arama olarak açar. Metin işleme ve değişkenleri gösterir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "script",
+        "clipboard"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": true,
+      "text": "keyflow1:eyJuYW1lIjoiQ2xpcGJvYXJkIG9wZW5lciIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlNDUklQVCIsInBhcmFtcyI6eyJjb2RlIjoibG9jYWwgYyA9IGtleWZsb3cuY2xpcGJvYXJkKClcbmlmIGMgPT0gJycgdGhlblxuICBrZXlmbG93Lm5vdGlmeSgnQ2xpcGJvYXJkIGlzIGVtcHR5JylcbmVsc2VpZiBzdHJpbmcuc3ViKGMsIDEsIDQpID09ICdodHRwJyB0aGVuXG4gIGtleWZsb3cub3BlblVybChjKVxuZWxzZVxuICBrZXlmbG93Lm9wZW5VcmwoJ2h0dHBzOi8vZHVja2R1Y2tnby5jb20vP3E9JyAuLiBjKVxuZW5kIn19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJNQU5VQUwifV19",
+      "mermaid": "flowchart TD\n  start([\"MANUAL\"])\n  s0[\"SCRIPT: local c = keyflow.clipboard() if c == '' then   keyf…\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "script-countdown",
+      "title": {
+        "en": "Lua: beep countdown",
+        "tr": "Lua: bip geri sayım"
+      },
+      "description": {
+        "en": "Loops in Lua: five beeps, half a second apart. A good first script to confirm scripting works.",
+        "tr": "Lua'da döngü: yarım saniye arayla beş bip. Betiğin çalıştığını görmek için iyi bir ilk örnek."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "script",
+        "beginner",
+        "sound"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": true,
+      "text": "keyflow1:eyJuYW1lIjoiTHVhIGNvdW50ZG93biIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlNDUklQVCIsInBhcmFtcyI6eyJjb2RlIjoiZm9yIGkgPSA1LCAxLCAtMSBkb1xuICBrZXlmbG93LmJlZXAoKVxuICBrZXlmbG93Lm5vdGlmeSgnJyAuLiBpKVxuICBrZXlmbG93LndhaXQoNTAwKVxuZW5kXG5rZXlmbG93Lm5vdGlmeSgnR28nKSJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTUFOVUFMIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"MANUAL\"])\n  s0[\"SCRIPT: for i = 5, 1, -1 do   keyflow.beep()   keyflow.notif…\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "script-night-check",
+      "title": {
+        "en": "Lua: night mode with a real condition",
+        "tr": "Lua: gerçek koşullu gece modu"
+      },
+      "description": {
+        "en": "A Lua script that mutes only if it is late AND the battery is low. Shows reading values and branching in one step.",
+        "tr": "Yalnızca geç saatse VE pil düşükse sessize alan bir Lua betiği. Değer okuma ve dallanmayı tek adımda gösterir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "script",
+        "time",
+        "battery"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": true,
+      "text": "keyflow1:eyJuYW1lIjoiTHVhIG5pZ2h0IGNoZWNrIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiU0NSSVBUIiwicGFyYW1zIjp7ImNvZGUiOiJsb2NhbCBoID0ga2V5Zmxvdy5ob3VyKClcbmxvY2FsIGIgPSBrZXlmbG93LmJhdHRlcnkoKVxuaWYgKGggPj0gMjMgb3IgaCA8IDcpIGFuZCBiIDwgNDAgdGhlblxuICBrZXlmbG93LnNldFZvbHVtZSgwKVxuICBrZXlmbG93LmJlZXAoKVxuICBrZXlmbG93Lm5vdGlmeSgnTmlnaHQgbW9kZSwgYmF0dGVyeSAnIC4uIGIgLi4gJyUnKVxuZW5kIn19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJUSU1FIiwicGFyYW0iOiIyMzozMCIsImRheXMiOjEyN31dfQ",
+      "mermaid": "flowchart TD\n  start([\"TIME: 23:30\"])\n  s0[\"SCRIPT: local h = keyflow.hour() local b = keyflow.battery()…\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "startup-app-escape",
+      "title": {
+        "en": "Escape the app that force-opens at boot",
+        "tr": "Açılışta zorla açılan uygulamadan kurtul"
+      },
+      "description": {
+        "en": "When a preinstalled app comes to the foreground in the first 60 seconds after boot, go straight home. Runs once per boot.",
+        "tr": "Ön yüklü bir uygulama açılıştan sonraki ilk 60 saniyede öne gelirse doğrudan ana ekrana gider. Her açılışta bir kez çalışır."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "boot",
+        "app",
+        "cleanup"
+      ],
+      "steps": 5,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU3RhcnR1cCBlc2NhcGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX1VQVElNRSIsInZhciI6InVwdGltZSJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdXB0aW1lIiwib3AiOiI8PSIsInJpZ2h0IjoiNjAifX0seyJ0eXBlIjoiQ0xBSU1fQk9PVF9PTkNFIiwidmFyIjoiZmlyc3Rib290In0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRmaXJzdGJvb3QiLCJvcCI6Ij09IiwicmlnaHQiOiIxIn19LHsidHlwZSI6IkhPTUUifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQVBQX0ZPUkVHUk9VTkQiLCJwYXJhbSI6ImNvbS5hbmRyb2lkLnZlbmRpbmcifV19",
+      "mermaid": "flowchart TD\n  start([\"APP_FOREGROUND: com.android.vending\"])\n  s0[\"READ_UPTIME\"]\n  start --> s0\n  s1{\"$uptime <= 60\"}\n  s0 --> s1\n  s2[\"CLAIM_BOOT_ONCE\"]\n  s1 -- \"yes\" --> s2\n  s3{\"$firstboot == 1\"}\n  s2 --> s3\n  s4[\"HOME\"]\n  s3 -- \"yes\" --> s4\n  done([\"Done\"])\n  s4 --> done"
+    },
+    {
+      "id": "wifi-home",
+      "title": {
+        "en": "Do something when Wi-Fi comes back",
+        "tr": "Wi-Fi gelince bir şey yap"
+      },
+      "description": {
+        "en": "Reacts to the network changing to Wi-Fi and copies the network type into a variable you can use.",
+        "tr": "Ağ Wi-Fi'ye geçince tepki verir ve ağ türünü kullanabileceğin bir değişkene yazar."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "network",
+        "variables"
+      ],
+      "steps": 2,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiV2ktRmkgYmFjayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfTkVUV09SSyIsInZhciI6Im5ldCJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiTmV0d29yazogJG5ldCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTkVUV09SSyIsInBhcmFtIjoid2lmaSJ9XX0",
+      "mermaid": "flowchart TD\n  start([\"NETWORK: wifi\"])\n  s0[\"READ_NETWORK\"]\n  start --> s0\n  s1[\"NOTIFY: Network: $net\"]\n  s0 --> s1\n  done([\"Done\"])\n  s1 --> done"
+    }
+  ]
+}

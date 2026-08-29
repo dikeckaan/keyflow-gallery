@@ -1,0 +1,37 @@
+{
+  "title": {
+    "en": "Do something when Wi-Fi comes back",
+    "tr": "Wi-Fi gelince bir şey yap"
+  },
+  "description": {
+    "en": "Reacts to the network changing to Wi-Fi and copies the network type into a variable you can use.",
+    "tr": "Ağ Wi-Fi'ye geçince tepki verir ve ağ türünü kullanabileceğin bir değişkene yazar."
+  },
+  "tags": [
+    "network",
+    "variables"
+  ],
+  "flow": {
+    "name": "Wi-Fi back",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_NETWORK",
+        "var": "net"
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Network: $net"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "NETWORK",
+        "param": "wifi"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

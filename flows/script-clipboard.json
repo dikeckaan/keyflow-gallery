@@ -1,0 +1,33 @@
+{
+  "title": {
+    "en": "Lua: turn the clipboard into a link",
+    "tr": "Lua: panoyu bağlantıya çevir"
+  },
+  "description": {
+    "en": "Reads the clipboard and opens it as a search if it is not a link. Shows string handling and variables.",
+    "tr": "Panoyu okur, bağlantı değilse arama olarak açar. Metin işleme ve değişkenleri gösterir."
+  },
+  "tags": [
+    "script",
+    "clipboard"
+  ],
+  "warnScript": true,
+  "flow": {
+    "name": "Clipboard opener",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "SCRIPT",
+        "params": {
+          "code": "local c = keyflow.clipboard()\nif c == '' then\n  keyflow.notify('Clipboard is empty')\nelseif string.sub(c, 1, 4) == 'http' then\n  keyflow.openUrl(c)\nelse\n  keyflow.openUrl('https://duckduckgo.com/?q=' .. c)\nend"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "MANUAL"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

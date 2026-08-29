@@ -1,0 +1,42 @@
+{
+  "title": {
+    "en": "Play music when headphones connect",
+    "tr": "Kulaklık takılınca müzik çal"
+  },
+  "description": {
+    "en": "Plugging in a headset sets a comfortable volume and starts playback.",
+    "tr": "Kulaklık takılınca sesi rahat bir seviyeye ayarlar ve çalmaya başlar."
+  },
+  "tags": [
+    "headset",
+    "media"
+  ],
+  "flow": {
+    "name": "Headset music",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "VOLUME_SET",
+        "params": {
+          "level": "40"
+        }
+      },
+      {
+        "type": "WAIT",
+        "params": {
+          "ms": "500"
+        }
+      },
+      {
+        "type": "MEDIA_PLAY_PAUSE"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "HEADSET",
+        "param": "in"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

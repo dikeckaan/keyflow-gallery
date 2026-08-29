@@ -1,0 +1,56 @@
+{
+  "title": {
+    "en": "Keep going when a step fails",
+    "tr": "Bir adım patlarsa devam et"
+  },
+  "description": {
+    "en": "Shows try/catch: tries to open an app that may not exist, and beeps instead of stopping if it fails.",
+    "tr": "try/catch örneği: var olmayabilecek bir uygulamayı açmayı dener, olmazsa durmak yerine bip çalar."
+  },
+  "tags": [
+    "error",
+    "branching"
+  ],
+  "flow": {
+    "name": "Safe launch",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "TRY"
+      },
+      {
+        "type": "LAUNCH_APP",
+        "params": {
+          "value": "com.example.maybe.missing"
+        }
+      },
+      {
+        "type": "CATCH"
+      },
+      {
+        "type": "BEEP"
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Could not open: $error"
+        }
+      },
+      {
+        "type": "END_TRY"
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Done either way"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "MANUAL"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

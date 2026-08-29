@@ -1,0 +1,40 @@
+{
+  "title": {
+    "en": "Warn me at low battery",
+    "tr": "Pil azalınca uyar"
+  },
+  "description": {
+    "en": "When the battery drops below 20%, beep and show the exact level.",
+    "tr": "Pil %20'nin altına düşünce bip çalar ve tam seviyeyi gösterir."
+  },
+  "tags": [
+    "battery",
+    "sound"
+  ],
+  "flow": {
+    "name": "Low battery",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_BATTERY",
+        "var": "battery"
+      },
+      {
+        "type": "BEEP"
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Battery $battery%"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "BATTERY_BELOW",
+        "param": "20"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

@@ -1,0 +1,42 @@
+{
+  "title": {
+    "en": "Car mode on Bluetooth",
+    "tr": "Bluetooth'ta araç modu"
+  },
+  "description": {
+    "en": "When a Bluetooth device connects, raise the volume and start playback — a car-stereo routine.",
+    "tr": "Bluetooth cihaz bağlanınca sesi yükseltir ve çalmaya başlar — araç kiti alışkanlığı."
+  },
+  "tags": [
+    "bluetooth",
+    "media"
+  ],
+  "flow": {
+    "name": "Car mode",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "VOLUME_SET",
+        "params": {
+          "level": "70"
+        }
+      },
+      {
+        "type": "WAIT",
+        "params": {
+          "ms": "1000"
+        }
+      },
+      {
+        "type": "MEDIA_PLAY_PAUSE"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "BLUETOOTH",
+        "param": "in"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

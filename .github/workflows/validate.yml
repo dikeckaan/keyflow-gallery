@@ -1,0 +1,30 @@
+name: Doğrula
+
+# Her PR ve her push. Galeri, insanların başkasının otomasyonunu kendi
+# telefonuna kurduğu yer; bozuk ya da işaretlenmemiş bir akışın main'e
+# girmemesi gerekiyor.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Akışları doğrula
+        run: node tools/validate.js
+
+      - name: Üretilmiş dosyalar güncel mi
+        run: |
+          node tools/build.js
+          if ! git diff --quiet -- docs/; then
+            echo "::error::docs/ güncel değil. 'node tools/build.js' çalıştırıp sonucu commit'leyin."
+            git diff --stat -- docs/
+            exit 1
+          fi

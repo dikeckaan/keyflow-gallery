@@ -1,0 +1,30 @@
+{
+  "title": {
+    "en": "Mute when the screen turns off",
+    "tr": "Ekran kapanınca sessize al"
+  },
+  "description": {
+    "en": "Simple and useful: whenever the screen goes off, the phone is muted.",
+    "tr": "Basit ve işe yarar: ekran her kapandığında telefon sessize alınır."
+  },
+  "tags": [
+    "screen",
+    "sound"
+  ],
+  "flow": {
+    "name": "Screen off mute",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "MUTE"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "SCREEN",
+        "param": "off"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

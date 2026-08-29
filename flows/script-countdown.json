@@ -1,0 +1,34 @@
+{
+  "title": {
+    "en": "Lua: beep countdown",
+    "tr": "Lua: bip geri sayım"
+  },
+  "description": {
+    "en": "Loops in Lua: five beeps, half a second apart. A good first script to confirm scripting works.",
+    "tr": "Lua'da döngü: yarım saniye arayla beş bip. Betiğin çalıştığını görmek için iyi bir ilk örnek."
+  },
+  "tags": [
+    "script",
+    "beginner",
+    "sound"
+  ],
+  "warnScript": true,
+  "flow": {
+    "name": "Lua countdown",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "SCRIPT",
+        "params": {
+          "code": "for i = 5, 1, -1 do\n  keyflow.beep()\n  keyflow.notify('' .. i)\n  keyflow.wait(500)\nend\nkeyflow.notify('Go')"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "MANUAL"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

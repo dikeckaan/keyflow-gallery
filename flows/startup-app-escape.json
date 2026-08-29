@@ -1,0 +1,55 @@
+{
+  "title": {
+    "en": "Escape the app that force-opens at boot",
+    "tr": "Açılışta zorla açılan uygulamadan kurtul"
+  },
+  "description": {
+    "en": "When a preinstalled app comes to the foreground in the first 60 seconds after boot, go straight home. Runs once per boot.",
+    "tr": "Ön yüklü bir uygulama açılıştan sonraki ilk 60 saniyede öne gelirse doğrudan ana ekrana gider. Her açılışta bir kez çalışır."
+  },
+  "tags": [
+    "boot",
+    "app",
+    "cleanup"
+  ],
+  "flow": {
+    "name": "Startup escape",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_UPTIME",
+        "var": "uptime"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$uptime",
+          "op": "<=",
+          "right": "60"
+        }
+      },
+      {
+        "type": "CLAIM_BOOT_ONCE",
+        "var": "firstboot"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$firstboot",
+          "op": "==",
+          "right": "1"
+        }
+      },
+      {
+        "type": "HOME"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "APP_FOREGROUND",
+        "param": "com.android.vending"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

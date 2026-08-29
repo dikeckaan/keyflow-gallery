@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KeyFlow Gallery</title>
+<style>
+:root{--bg:#fff;--card:#f6f8fa;--text:#1f2328;--dim:#59636e;--border:#d1d9e0;--warn:#9a6700}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--dim:#9198a1;--border:#30363d;--warn:#d29922}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:2rem 1rem 4rem}
+.wrap{max-width:820px;margin:0 auto}
+h1{font-size:1.8rem;margin:0 0 .3rem}
+.lede{color:var(--dim);margin:0 0 2rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+.card h2{font-size:1.15rem;margin:0 0 .3rem}
+.desc{margin:.2rem 0 .6rem}
+.meta{color:var(--dim);font-size:.85rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:0 0 .8rem}
+.tag{border:1px solid var(--border);border-radius:999px;padding:.05rem .5rem}
+.warn{border:1px solid var(--warn);color:var(--warn);border-radius:999px;padding:.05rem .5rem;font-weight:600}
+textarea{width:100%;font-family:ui-monospace,monospace;font-size:.75rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.5rem}
+pre.mermaid{background:transparent;overflow-x:auto}
+a{color:inherit}
+footer{color:var(--dim);font-size:.85rem;margin-top:3rem}
+</style>
+<div class="wrap">
+<h1>KeyFlow Gallery</h1>
+<p class="lede">Ready-made flows for <a href="https://play.google.com/store/apps/details?id=com.kaandikec.keyflow">KeyFlow</a>.
+Copy an install text, then use <strong>Import flow</strong> in the app.
+Imported flows arrive switched off — read the steps before you turn one on.</p>
+
+  <article class="card" id="bluetooth-car">
+    <h2>Car mode on Bluetooth</h2>
+    <p class="desc">When a Bluetooth device connects, raise the volume and start playback — a car-stereo routine.</p>
+    <p class="meta">
+      <span>3 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">bluetooth</span><span class="tag">media</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["BLUETOOTH: in"])
+  s0["VOLUME_SET: 70"]
+  start --&gt; s0
+  s1["WAIT: 1000"]
+  s0 --&gt; s1
+  s2["MEDIA_PLAY_PAUSE"]
+  s1 --&gt; s2
+  done(["Done"])
+  s2 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQ2FyIG1vZGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJWT0xVTUVfU0VUIiwicGFyYW1zIjp7ImxldmVsIjoiNzAifX0seyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjEwMDAifX0seyJ0eXBlIjoiTUVESUFfUExBWV9QQVVTRSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJCTFVFVE9PVEgiLCJwYXJhbSI6ImluIn1dfQ</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="boot-beep">
+    <h2>Beep when the phone starts</h2>
+    <p class="desc">A one-step flow to check that boot triggers work on your device.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">boot</span><span class="tag">sound</span><span class="tag">beginner</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["BOOT"])
+  s0["BEEP"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQm9vdCBiZWVwIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiQkVFUCJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJCT09UIn1dfQ</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="charger-branch">
+    <h2>Different action on charger, by battery level</h2>
+    <p class="desc">Shows if/else: when you plug in, beep three times if the battery is low, otherwise just say hello.</p>
+    <p class="meta">
+      <span>9 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">power</span><span class="tag">battery</span><span class="tag">branching</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["POWER: in"])
+  s0["READ_BATTERY"]
+  start --&gt; s0
+  s1{"$battery &lt; 30"}
+  s0 --&gt; s1
+  s2{{"REPEAT: 3"}}
+  s1 -- "yes" --&gt; s2
+  s3["BEEP"]
+  s2 --&gt; s3
+  s4["WAIT: 250"]
+  s3 --&gt; s4
+  s4 -- "repeat" --&gt; s2
+  s7["NOTIFY: Charging"]
+  s1 -- "no" --&gt; s7
+  done(["Done"])
+  s2 --&gt; done
+  s7 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQ2hhcmdlciBjaGVjayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfQkFUVEVSWSIsInZhciI6ImJhdHRlcnkifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJGJhdHRlcnkiLCJvcCI6IjwiLCJyaWdodCI6IjMwIn19LHsidHlwZSI6IlJFUEVBVCIsInBhcmFtcyI6eyJ0aW1lcyI6IjMifX0seyJ0eXBlIjoiQkVFUCJ9LHsidHlwZSI6IldBSVQiLCJwYXJhbXMiOnsibXMiOiIyNTAifX0seyJ0eXBlIjoiRU5EX1JFUEVBVCJ9LHsidHlwZSI6IkVMU0UifSx7InR5cGUiOiJOT1RJRlkiLCJwYXJhbXMiOnsidGV4dCI6IkNoYXJnaW5nIn19LHsidHlwZSI6IkVORF9JRiJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJQT1dFUiIsInBhcmFtIjoiaW4ifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="error-safe">
+    <h2>Keep going when a step fails</h2>
+    <p class="desc">Shows try/catch: tries to open an app that may not exist, and beeps instead of stopping if it fails.</p>
+    <p class="meta">
+      <span>7 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">error</span><span class="tag">branching</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["MANUAL"])
+  s1["LAUNCH_APP: com.example.maybe.missing"]
+  start --&gt; s1
+  s3["BEEP"]
+  start -- "on error" --&gt; s3
+  s4["NOTIFY: Could not open: $error"]
+  s3 --&gt; s4
+  s6["NOTIFY: Done either way"]
+  s1 --&gt; s6
+  s4 --&gt; s6
+  done(["Done"])
+  s6 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU2FmZSBsYXVuY2giLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJUUlkifSx7InR5cGUiOiJMQVVOQ0hfQVBQIiwicGFyYW1zIjp7InZhbHVlIjoiY29tLmV4YW1wbGUubWF5YmUubWlzc2luZyJ9fSx7InR5cGUiOiJDQVRDSCJ9LHsidHlwZSI6IkJFRVAifSx7InR5cGUiOiJOT1RJRlkiLCJwYXJhbXMiOnsidGV4dCI6IkNvdWxkIG5vdCBvcGVuOiAkZXJyb3IifX0seyJ0eXBlIjoiRU5EX1RSWSJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG9uZSBlaXRoZXIgd2F5In19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJNQU5VQUwifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="headset-music">
+    <h2>Play music when headphones connect</h2>
+    <p class="desc">Plugging in a headset sets a comfortable volume and starts playback.</p>
+    <p class="meta">
+      <span>3 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">headset</span><span class="tag">media</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["HEADSET: in"])
+  s0["VOLUME_SET: 40"]
+  start --&gt; s0
+  s1["WAIT: 500"]
+  s0 --&gt; s1
+  s2["MEDIA_PLAY_PAUSE"]
+  s1 --&gt; s2
+  done(["Done"])
+  s2 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiSGVhZHNldCBtdXNpYyIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiI0MCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTAwIn19LHsidHlwZSI6Ik1FRElBX1BMQVlfUEFVU0UifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSEVBRFNFVCIsInBhcmFtIjoiaW4ifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="key-double-action">
+    <h2>One key, several actions</h2>
+    <p class="desc">A hardware key that lowers the volume, waits, and takes a screenshot. Replace the key when you import.</p>
+    <p class="meta">
+      <span>3 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">key</span><span class="tag">beginner</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["KEY: 25"])
+  s0["VOLUME_DOWN"]
+  start --&gt; s0
+  s1["WAIT: 300"]
+  s0 --&gt; s1
+  s2["SCREENSHOT"]
+  s1 --&gt; s2
+  done(["Done"])
+  s2 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiS2V5IGNvbWJvIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiVk9MVU1FX0RPV04ifSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiMzAwIn19LHsidHlwZSI6IlNDUkVFTlNIT1QifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiS0VZIiwicGFyYW0iOiIyNSJ9XX0</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="low-battery-warning">
+    <h2>Warn me at low battery</h2>
+    <p class="desc">When the battery drops below 20%, beep and show the exact level.</p>
+    <p class="meta">
+      <span>3 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">battery</span><span class="tag">sound</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["BATTERY_BELOW: 20"])
+  s0["READ_BATTERY"]
+  start --&gt; s0
+  s1["BEEP"]
+  s0 --&gt; s1
+  s2["NOTIFY: Battery $battery%"]
+  s1 --&gt; s2
+  done(["Done"])
+  s2 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTG93IGJhdHRlcnkiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0JBVFRFUlkiLCJ2YXIiOiJiYXR0ZXJ5In0seyJ0eXBlIjoiQkVFUCJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiQmF0dGVyeSAkYmF0dGVyeSUifX1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IkJBVFRFUllfQkVMT1ciLCJwYXJhbSI6IjIwIn1dfQ</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="night-mode">
+    <h2>Night mode at 23:00</h2>
+    <p class="desc">Mute the phone at 23:00 every day, and tell you it happened.</p>
+    <p class="meta">
+      <span>2 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">time</span><span class="tag">sound</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["TIME: 23:00"])
+  s0["VOLUME_SET: 0"]
+  start --&gt; s0
+  s1["NOTIFY: Night mode"]
+  s0 --&gt; s1
+  done(["Done"])
+  s1 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTmlnaHQgbW9kZSIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiIwIn19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiTmlnaHQgbW9kZSJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiVElNRSIsInBhcmFtIjoiMjM6MDAiLCJkYXlzIjoxMjd9XX0</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="screen-off-mute">
+    <h2>Mute when the screen turns off</h2>
+    <p class="desc">Simple and useful: whenever the screen goes off, the phone is muted.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">screen</span><span class="tag">sound</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["SCREEN: off"])
+  s0["MUTE"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU2NyZWVuIG9mZiBtdXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiTVVURSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU4iLCJwYXJhbSI6Im9mZiJ9XX0</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="script-clipboard">
+    <h2>Lua: turn the clipboard into a link</h2>
+    <p class="desc">Reads the clipboard and opens it as a search if it is not a link. Shows string handling and variables.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">script</span><span class="tag">clipboard</span>
+      
+      <span class="warn">script</span>
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["MANUAL"])
+  s0["SCRIPT: local c = keyflow.clipboard() if c == '' then   keyf…"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQ2xpcGJvYXJkIG9wZW5lciIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlNDUklQVCIsInBhcmFtcyI6eyJjb2RlIjoibG9jYWwgYyA9IGtleWZsb3cuY2xpcGJvYXJkKClcbmlmIGMgPT0gJycgdGhlblxuICBrZXlmbG93Lm5vdGlmeSgnQ2xpcGJvYXJkIGlzIGVtcHR5JylcbmVsc2VpZiBzdHJpbmcuc3ViKGMsIDEsIDQpID09ICdodHRwJyB0aGVuXG4gIGtleWZsb3cub3BlblVybChjKVxuZWxzZVxuICBrZXlmbG93Lm9wZW5VcmwoJ2h0dHBzOi8vZHVja2R1Y2tnby5jb20vP3E9JyAuLiBjKVxuZW5kIn19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJNQU5VQUwifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="script-countdown">
+    <h2>Lua: beep countdown</h2>
+    <p class="desc">Loops in Lua: five beeps, half a second apart. A good first script to confirm scripting works.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">script</span><span class="tag">beginner</span><span class="tag">sound</span>
+      
+      <span class="warn">script</span>
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["MANUAL"])
+  s0["SCRIPT: for i = 5, 1, -1 do   keyflow.beep()   keyflow.notif…"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTHVhIGNvdW50ZG93biIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlNDUklQVCIsInBhcmFtcyI6eyJjb2RlIjoiZm9yIGkgPSA1LCAxLCAtMSBkb1xuICBrZXlmbG93LmJlZXAoKVxuICBrZXlmbG93Lm5vdGlmeSgnJyAuLiBpKVxuICBrZXlmbG93LndhaXQoNTAwKVxuZW5kXG5rZXlmbG93Lm5vdGlmeSgnR28nKSJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTUFOVUFMIn1dfQ</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="script-night-check">
+    <h2>Lua: night mode with a real condition</h2>
+    <p class="desc">A Lua script that mutes only if it is late AND the battery is low. Shows reading values and branching in one step.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">script</span><span class="tag">time</span><span class="tag">battery</span>
+      
+      <span class="warn">script</span>
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["TIME: 23:30"])
+  s0["SCRIPT: local h = keyflow.hour() local b = keyflow.battery()…"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTHVhIG5pZ2h0IGNoZWNrIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiU0NSSVBUIiwicGFyYW1zIjp7ImNvZGUiOiJsb2NhbCBoID0ga2V5Zmxvdy5ob3VyKClcbmxvY2FsIGIgPSBrZXlmbG93LmJhdHRlcnkoKVxuaWYgKGggPj0gMjMgb3IgaCA8IDcpIGFuZCBiIDwgNDAgdGhlblxuICBrZXlmbG93LnNldFZvbHVtZSgwKVxuICBrZXlmbG93LmJlZXAoKVxuICBrZXlmbG93Lm5vdGlmeSgnTmlnaHQgbW9kZSwgYmF0dGVyeSAnIC4uIGIgLi4gJyUnKVxuZW5kIn19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJUSU1FIiwicGFyYW0iOiIyMzozMCIsImRheXMiOjEyN31dfQ</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="startup-app-escape">
+    <h2>Escape the app that force-opens at boot</h2>
+    <p class="desc">When a preinstalled app comes to the foreground in the first 60 seconds after boot, go straight home. Runs once per boot.</p>
+    <p class="meta">
+      <span>5 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">boot</span><span class="tag">app</span><span class="tag">cleanup</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["APP_FOREGROUND: com.android.vending"])
+  s0["READ_UPTIME"]
+  start --&gt; s0
+  s1{"$uptime &lt;= 60"}
+  s0 --&gt; s1
+  s2["CLAIM_BOOT_ONCE"]
+  s1 -- "yes" --&gt; s2
+  s3{"$firstboot == 1"}
+  s2 --&gt; s3
+  s4["HOME"]
+  s3 -- "yes" --&gt; s4
+  done(["Done"])
+  s4 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU3RhcnR1cCBlc2NhcGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX1VQVElNRSIsInZhciI6InVwdGltZSJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdXB0aW1lIiwib3AiOiI8PSIsInJpZ2h0IjoiNjAifX0seyJ0eXBlIjoiQ0xBSU1fQk9PVF9PTkNFIiwidmFyIjoiZmlyc3Rib290In0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRmaXJzdGJvb3QiLCJvcCI6Ij09IiwicmlnaHQiOiIxIn19LHsidHlwZSI6IkhPTUUifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQVBQX0ZPUkVHUk9VTkQiLCJwYXJhbSI6ImNvbS5hbmRyb2lkLnZlbmRpbmcifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="wifi-home">
+    <h2>Do something when Wi-Fi comes back</h2>
+    <p class="desc">Reacts to the network changing to Wi-Fi and copies the network type into a variable you can use.</p>
+    <p class="meta">
+      <span>2 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">network</span><span class="tag">variables</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["NETWORK: wifi"])
+  s0["READ_NETWORK"]
+  start --&gt; s0
+  s1["NOTIFY: Network: $net"]
+  s0 --&gt; s1
+  done(["Done"])
+  s1 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiV2ktRmkgYmFjayIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfTkVUV09SSyIsInZhciI6Im5ldCJ9LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiTmV0d29yazogJG5ldCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTkVUV09SSyIsInBhcmFtIjoid2lmaSJ9XX0</textarea>
+    </details>
+  </article>
+<footer>
+Want to add yours? Open a pull request — see
+<a href="https://github.com/dikeckaan/keyflow-gallery/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.
+</footer>
+</div>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+mermaid.initialize({startOnLoad:true,theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'default'});
+</script>

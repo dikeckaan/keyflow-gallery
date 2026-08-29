@@ -1,0 +1,36 @@
+{
+  "title": {
+    "en": "Lua: night mode with a real condition",
+    "tr": "Lua: gerçek koşullu gece modu"
+  },
+  "description": {
+    "en": "A Lua script that mutes only if it is late AND the battery is low. Shows reading values and branching in one step.",
+    "tr": "Yalnızca geç saatse VE pil düşükse sessize alan bir Lua betiği. Değer okuma ve dallanmayı tek adımda gösterir."
+  },
+  "tags": [
+    "script",
+    "time",
+    "battery"
+  ],
+  "warnScript": true,
+  "flow": {
+    "name": "Lua night check",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "SCRIPT",
+        "params": {
+          "code": "local h = keyflow.hour()\nlocal b = keyflow.battery()\nif (h >= 23 or h < 7) and b < 40 then\n  keyflow.setVolume(0)\n  keyflow.beep()\n  keyflow.notify('Night mode, battery ' .. b .. '%')\nend"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "TIME",
+        "param": "23:30",
+        "days": 127
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}
