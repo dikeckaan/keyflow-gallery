@@ -3,7 +3,7 @@
   "en": "stop launching application"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by gur (#2032, 4 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by gur (#2032, 4 stars)."
  },
  "tags": [
   "security",

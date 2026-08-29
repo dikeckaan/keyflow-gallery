@@ -3,7 +3,7 @@
   "en": "auto pandagamepad activate"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by ezychiller (#6418, 5 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by ezychiller (#6418, 5 stars)."
  },
  "tags": [
   "utilities",

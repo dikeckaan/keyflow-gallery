@@ -3,7 +3,7 @@
   "en": "Недостаточно энергии!"
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Brothers Mobile (#4937, 2 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Brothers Mobile (#4937, 2 stars)."
  },
  "tags": [
   "battery-saving",

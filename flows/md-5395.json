@@ -3,7 +3,7 @@
   "en": "Alerta Bat"
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by hforonda (#5395, 0 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by hforonda (#5395, 0 stars)."
  },
  "tags": [
   "battery-saving",

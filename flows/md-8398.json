@@ -3,7 +3,7 @@
   "en": "UYARI(WARNING)"
  },
  "description": {
-  "en": "Trigger: battery below, power. 1 steps. Adapted from a MacroDroid template by SAVAŞ03 (#8398, 5 stars)."
+  "en": "Trigger: battery below, power. 1 step. Adapted from a MacroDroid template by SAVAŞ03 (#8398, 5 stars)."
  },
  "tags": [
   "notifications",

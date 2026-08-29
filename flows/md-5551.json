@@ -3,7 +3,7 @@
   "en": "Offline in night, eco mode, save battery"
  },
  "description": {
-  "en": "Trigger: time, airplane, time, airplane. 1 steps. Adapted from a MacroDroid template by Lukas_eco (#5551, 1 stars)."
+  "en": "Trigger: time, airplane, time, airplane. 1 step. Adapted from a MacroDroid template by Lukas_eco (#5551, 1 stars)."
  },
  "tags": [
   "battery-saving",

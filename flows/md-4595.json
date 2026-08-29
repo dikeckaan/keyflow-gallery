@@ -3,7 +3,7 @@
   "en": "TripLog On"
  },
  "description": {
-  "en": "Trigger: app foreground, bluetooth. 1 steps. Adapted from a MacroDroid template by hoyafan (#4595, 1 stars)."
+  "en": "Trigger: app foreground, bluetooth. 1 step. Adapted from a MacroDroid template by hoyafan (#4595, 1 stars)."
  },
  "tags": [
   "auto-vehicles",

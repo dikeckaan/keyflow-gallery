@@ -3,7 +3,7 @@
   "en": "При понижении батареи до 30% произносится текст."
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by AtomMacro (#6298, 39 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by AtomMacro (#6298, 39 stars)."
  },
  "tags": [
   "entertainment",

@@ -3,7 +3,7 @@
   "en": "Turn on Wifi"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by Kay_cee (#4899, 0 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by Kay_cee (#4899, 0 stars)."
  },
  "tags": [
   "utilities",

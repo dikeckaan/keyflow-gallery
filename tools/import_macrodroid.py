@@ -467,10 +467,11 @@ def main():
         except Exception as e:
             bad["ERR:"+type(e).__name__] += 1; continue
         cat = CATS.get(t.get("categoryId"), "Miscellaneous")
+        nsteps = len([s for s in flow['steps'] if not s['type'].startswith('END_')])
         trg_desc = ", ".join(x["type"].replace("_"," ").lower() for x in flow["triggers"]) or "manual"
         doc = {
             "title": {"en": flow["name"]},
-            "description": {"en": f"Trigger: {trg_desc}. {len([s for s in flow['steps'] if not s['type'].startswith('END_')])} steps. "
+            "description": {"en": f"Trigger: {trg_desc}. {nsteps} step{'s' if nsteps != 1 else ''}. "
                                   f"Adapted from a MacroDroid template by {t.get('username','?')} (#{tid}, {t.get('starCount',0)} stars)."},
             "tags": [cat.lower().replace(" & ","-").replace(" ","-"), "macrodroid"],
             "source": {"macrodroid_id": int(tid), "author": t.get("username",""), "stars": t.get("starCount",0),

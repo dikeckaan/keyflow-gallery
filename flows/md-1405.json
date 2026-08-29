@@ -3,7 +3,7 @@
   "en": "security (Battery not power)"
  },
  "description": {
-  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Artiom  (#1405, 3 stars)."
+  "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Artiom  (#1405, 3 stars)."
  },
  "tags": [
   "security",

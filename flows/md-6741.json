@@ -3,7 +3,7 @@
   "en": "Launch CX File Explorer when My Files is launched"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by SensMe.dat (#6741, 5 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by SensMe.dat (#6741, 5 stars)."
  },
  "tags": [
   "miscellaneous",

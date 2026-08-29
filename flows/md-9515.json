@@ -3,7 +3,7 @@
   "en": "Cron"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9515, 7 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by SuperTv (#9515, 7 stars)."
  },
  "tags": [
   "productivity",

@@ -3,7 +3,7 @@
   "en": "Подключение зарядного устройства"
  },
  "description": {
-  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Killеr (#6874, 2 stars)."
+  "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Killеr (#6874, 2 stars)."
  },
  "tags": [
   "notifications",

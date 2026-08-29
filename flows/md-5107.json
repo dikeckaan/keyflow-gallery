@@ -3,7 +3,7 @@
   "en": "ekranı döndür galeride"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by viski (#5107, 0 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by viski (#5107, 0 stars)."
  },
  "tags": [
   "utilities",

@@ -3,7 +3,7 @@
   "en": "Notification charge necessaire"
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Rem74 (#8588, 1 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Rem74 (#8588, 1 stars)."
  },
  "tags": [
   "notifications",

@@ -3,7 +3,7 @@
   "en": "Abrir apps brilho maximo"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by adairfolmer (#8475, 2 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by adairfolmer (#8475, 2 stars)."
  },
  "tags": [
   "battery-saving",

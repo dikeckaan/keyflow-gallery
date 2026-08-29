@@ -3,7 +3,7 @@
   "en": "battery save cpu [ROOT]"
  },
  "description": {
-  "en": "Trigger: interval. 1 steps. Adapted from a MacroDroid template by Paradexed (#9912, 1 stars)."
+  "en": "Trigger: interval. 1 step. Adapted from a MacroDroid template by Paradexed (#9912, 1 stars)."
  },
  "tags": [
   "battery-saving",

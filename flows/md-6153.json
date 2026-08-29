@@ -3,7 +3,7 @@
   "en": "change wifi state with different application"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by zeeshanmehdi (#6153, 3 stars)."
+  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by zeeshanmehdi (#6153, 3 stars)."
  },
  "tags": [
   "house-home",

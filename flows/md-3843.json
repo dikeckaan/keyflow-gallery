@@ -3,7 +3,7 @@
   "en": "Low battery"
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by youtubegamer929 (#3843, 4 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by youtubegamer929 (#3843, 4 stars)."
  },
  "tags": [
   "battery-saving",

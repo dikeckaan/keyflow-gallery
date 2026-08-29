@@ -3,7 +3,7 @@
   "en": "Say Text Battery Charger Connected"
  },
  "description": {
-  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Krishanu Nandy (#8651, 0 stars)."
+  "en": "Trigger: power. 1 step. Adapted from a MacroDroid template by Krishanu Nandy (#8651, 0 stars)."
  },
  "tags": [
   "battery-saving",

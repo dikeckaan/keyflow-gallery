@@ -3,7 +3,7 @@
   "en": "Past 8PM screen brightness goes down"
  },
  "description": {
-  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by TurtReynolds (#5419, 8 stars)."
+  "en": "Trigger: time. 1 step. Adapted from a MacroDroid template by TurtReynolds (#5419, 8 stars)."
  },
  "tags": [
   "battery-saving",

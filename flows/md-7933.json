@@ -3,7 +3,7 @@
   "en": "BATTERY %10"
  },
  "description": {
-  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by SAVAŞ03 (#7933, 4 stars)."
+  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by SAVAŞ03 (#7933, 4 stars)."
  },
  "tags": [
   "notifications",
