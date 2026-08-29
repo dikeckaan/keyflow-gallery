@@ -1,0 +1,39 @@
+{
+  "title": {
+    "en": "Auto-dismiss a nagging dialog",
+    "tr": "Sürekli çıkan pencereyi otomatik kapat"
+  },
+  "description": {
+    "en": "When a dialog with the text \"Rate this app\" appears, tap \"Not now\". Needs the screen interaction service.",
+    "tr": "\"Rate this app\" yazılı bir pencere belirince \"Not now\"a dokunur. Ekran etkileşimi servisi ister."
+  },
+  "tags": [
+    "ui",
+    "screen"
+  ],
+  "flow": {
+    "name": "Dismiss rating dialog",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "WAIT",
+        "params": {
+          "ms": "400"
+        }
+      },
+      {
+        "type": "CLICK_TEXT",
+        "params": {
+          "text": "Not now"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "SCREEN_TEXT",
+        "param": "Rate this app"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

@@ -110,6 +110,39 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
+  <article class="card" id="counter-global">
+    <h2>Count charger connections</h2>
+    <p class="desc">Keeps a persistent counter of how many times the charger was connected and shows it each time.</p>
+    <p class="meta">
+      <span>7 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">variables</span><span class="tag">charger</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["POWER: in"])
+  s0["READ_GLOBAL"]
+  start --&gt; s0
+  s1{"$n empty"}
+  s0 --&gt; s1
+  s2["SET_VAR: 0"]
+  s1 -- "yes" --&gt; s2
+  s4["MATH"]
+  s2 -- "no" --&gt; s4
+  s1 -- "no" --&gt; s4
+  s5["SET_GLOBAL: $n2"]
+  s4 --&gt; s5
+  s6["NOTIFY: Charged $n2 times"]
+  s5 --&gt; s6
+  done(["Done"])
+  s6 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiQ2hhcmdlIGNvdW50ZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0dMT0JBTCIsInBhcmFtcyI6eyJuYW1lIjoiY2hhcmdlcyJ9LCJ2YXIiOiJuIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRuIiwib3AiOiJlbXB0eSIsInJpZ2h0IjoiIn19LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiIwIn0sInZhciI6Im4ifSx7InR5cGUiOiJFTkRfSUYifSx7InR5cGUiOiJNQVRIIiwicGFyYW1zIjp7ImV4cHIiOiIkbiArIDEifSwidmFyIjoibjIifSx7InR5cGUiOiJTRVRfR0xPQkFMIiwicGFyYW1zIjp7Im5hbWUiOiJjaGFyZ2VzIiwidmFsdWUiOiIkbjIifX0seyJ0eXBlIjoiTk9USUZZIiwicGFyYW1zIjp7InRleHQiOiJDaGFyZ2VkICRuMiB0aW1lcyJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiUE9XRVIiLCJwYXJhbSI6ImluIn1dfQ</textarea>
+    </details>
+  </article>
+
   <article class="card" id="error-safe">
     <h2>Keep going when a step fails</h2>
     <p class="desc">Shows try/catch: tries to open an app that may not exist, and beeps instead of stopping if it fails.</p>
@@ -139,6 +172,33 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
+  <article class="card" id="face-down-silent">
+    <h2>Face down = silent</h2>
+    <p class="desc">Flip the phone face down to switch to vibrate; flip it back to restore normal ringing. Needs Do Not Disturb access.</p>
+    <p class="meta">
+      <span>5 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">sensor</span><span class="tag">ringer</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["FLIP: down"])
+  s0{"$event == down"}
+  start --&gt; s0
+  s1["RINGER_MODE"]
+  s0 -- "yes" --&gt; s1
+  s3["RINGER_MODE"]
+  s0 -- "no" --&gt; s3
+  done(["Done"])
+  s1 --&gt; done
+  s3 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiRmFjZSBkb3duID0gc2lsZW50IiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRldmVudCIsIm9wIjoiPT0iLCJyaWdodCI6ImRvd24ifX0seyJ0eXBlIjoiUklOR0VSX01PREUiLCJwYXJhbXMiOnsibW9kZSI6InZpYnJhdGUifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IlJJTkdFUl9NT0RFIiwicGFyYW1zIjp7Im1vZGUiOiJub3JtYWwifX0seyJ0eXBlIjoiRU5EX0lGIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IkZMSVAiLCJwYXJhbSI6ImRvd24ifSx7InR5cGUiOiJGTElQIiwicGFyYW0iOiJ1cCJ9XX0</textarea>
+    </details>
+  </article>
+
   <article class="card" id="headset-music">
     <h2>Play music when headphones connect</h2>
     <p class="desc">Plugging in a headset sets a comfortable volume and starts playback.</p>
@@ -162,6 +222,64 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiSGVhZHNldCBtdXNpYyIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiI0MCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTAwIn19LHsidHlwZSI6Ik1FRElBX1BMQVlfUEFVU0UifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSEVBRFNFVCIsInBhcmFtIjoiaW4ifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="http-weather-speak">
+    <h2>Speak the weather</h2>
+    <p class="desc">Fetch a tiny JSON weather feed, pull the temperature out with a JSON path and speak it. Replace the coordinates.</p>
+    <p class="meta">
+      <span>4 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">http</span><span class="tag">json</span><span class="tag">tts</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["SHORTCUT"])
+  s0["HTTP_GET: https://api.open-meteo.com/v1/forecast?latitude=41…"]
+  start --&gt; s0
+  s1["JSON_GET"]
+  s0 --&gt; s1
+  s2{"$t notEmpty"}
+  s1 --&gt; s2
+  s3["SPEAK: It is $t degrees outside."]
+  s2 -- "yes" --&gt; s3
+  done(["Done"])
+  s3 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU3BlYWsgdGhlIHdlYXRoZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJIVFRQX0dFVCIsInBhcmFtcyI6eyJ1cmwiOiJodHRwczovL2FwaS5vcGVuLW1ldGVvLmNvbS92MS9mb3JlY2FzdD9sYXRpdHVkZT00MS4wMSZsb25naXR1ZGU9MjguOTgmY3VycmVudF93ZWF0aGVyPXRydWUifSwidmFyIjoidyJ9LHsidHlwZSI6IkpTT05fR0VUIiwicGFyYW1zIjp7Impzb24iOiIkdyIsInBhdGgiOiJjdXJyZW50X3dlYXRoZXIudGVtcGVyYXR1cmUifSwidmFyIjoidCJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdCIsIm9wIjoibm90RW1wdHkiLCJyaWdodCI6IiJ9fSx7InR5cGUiOiJTUEVBSyIsInBhcmFtcyI6eyJ0ZXh0IjoiSXQgaXMgJHQgZGVncmVlcyBvdXRzaWRlLiJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiU0hPUlRDVVQifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="interval-battery-warning">
+    <h2>Low battery reminder every 15 min</h2>
+    <p class="desc">Every 15 minutes, if the battery is under 20% and not charging, post a notification with the level.</p>
+    <p class="meta">
+      <span>5 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">interval</span><span class="tag">battery</span><span class="tag">notification</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["INTERVAL: 15"])
+  s0["READ_BATTERY"]
+  start --&gt; s0
+  s1["READ_CHARGING"]
+  s0 --&gt; s1
+  s2{"$b &lt; 20"}
+  s1 --&gt; s2
+  s3{"$c == 0"}
+  s2 -- "yes" --&gt; s3
+  s4["NOTIFICATION: Plug in soon."]
+  s3 -- "yes" --&gt; s4
+  done(["Done"])
+  s4 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiTG93IGJhdHRlcnkgcmVtaW5kZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0JBVFRFUlkiLCJ2YXIiOiJiIn0seyJ0eXBlIjoiUkVBRF9DSEFSR0lORyIsInZhciI6ImMifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJGIiLCJvcCI6IjwiLCJyaWdodCI6IjIwIn19LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkYyIsIm9wIjoiPT0iLCJyaWdodCI6IjAifX0seyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW1zIjp7InRpdGxlIjoiQmF0dGVyeSAkYiUiLCJ0ZXh0IjoiUGx1ZyBpbiBzb29uLiJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSU5URVJWQUwiLCJwYXJhbSI6IjE1In1dfQ</textarea>
     </details>
   </article>
 
@@ -241,6 +359,32 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
+  <article class="card" id="notification-speak">
+    <h2>Read WhatsApp aloud</h2>
+    <p class="desc">When a WhatsApp notification arrives and a headset is connected, speak the sender and message.</p>
+    <p class="meta">
+      <span>3 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">notification</span><span class="tag">tts</span><span class="tag">headset</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["NOTIFICATION: com.whatsapp"])
+  s0["READ_HEADSET"]
+  start --&gt; s0
+  s1{"$hs == 1"}
+  s0 --&gt; s1
+  s2["SPEAK: $not_title: $not_text"]
+  s1 -- "yes" --&gt; s2
+  done(["Done"])
+  s2 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiUmVhZCBXaGF0c0FwcCBhbG91ZCIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfSEVBRFNFVCIsInZhciI6ImhzIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRocyIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiU1BFQUsiLCJwYXJhbXMiOnsidGV4dCI6IiRub3RfdGl0bGU6ICRub3RfdGV4dCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW0iOiJjb20ud2hhdHNhcHAifV19</textarea>
+    </details>
+  </article>
+
   <article class="card" id="screen-off-mute">
     <h2>Mute when the screen turns off</h2>
     <p class="desc">Simple and useful: whenever the screen goes off, the phone is muted.</p>
@@ -260,6 +404,30 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU2NyZWVuIG9mZiBtdXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiTVVURSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU4iLCJwYXJhbSI6Im9mZiJ9XX0</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="screen-text-dismiss">
+    <h2>Auto-dismiss a nagging dialog</h2>
+    <p class="desc">When a dialog with the text "Rate this app" appears, tap "Not now". Needs the screen interaction service.</p>
+    <p class="meta">
+      <span>2 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">ui</span><span class="tag">screen</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["SCREEN_TEXT: Rate this app"])
+  s0["WAIT: 400"]
+  start --&gt; s0
+  s1["CLICK_TEXT: Not now"]
+  s0 --&gt; s1
+  done(["Done"])
+  s1 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiRGlzbWlzcyByYXRpbmcgZGlhbG9nIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjQwMCJ9fSx7InR5cGUiOiJDTElDS19URVhUIiwicGFyYW1zIjp7InRleHQiOiJOb3Qgbm93In19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU5fVEVYVCIsInBhcmFtIjoiUmF0ZSB0aGlzIGFwcCJ9XX0</textarea>
     </details>
   </article>
 
@@ -329,6 +497,52 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     </details>
   </article>
 
+  <article class="card" id="shake-torch">
+    <h2>Shake for flashlight</h2>
+    <p class="desc">Shake the phone to toggle the flashlight. A short vibration confirms it.</p>
+    <p class="meta">
+      <span>2 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">sensor</span><span class="tag">torch</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["SHAKE"])
+  s0["TORCH"]
+  start --&gt; s0
+  s1["VIBRATE: 80"]
+  s0 --&gt; s1
+  done(["Done"])
+  s1 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU2hha2UgZm9yIGZsYXNobGlnaHQiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJUT1JDSCIsInBhcmFtcyI6eyJtb2RlIjoidG9nZ2xlIn19LHsidHlwZSI6IlZJQlJBVEUiLCJwYXJhbXMiOnsibXMiOiI4MCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiU0hBS0UifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="shared-text-translate">
+    <h2>Share text to Google Translate</h2>
+    <p class="desc">Share any selected text to KeyFlow and it opens Google Translate with that text.</p>
+    <p class="meta">
+      <span>1 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">share</span><span class="tag">intent</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["SHARED_TEXT"])
+  s0["OPEN_URL: https://translate.google.com/?text=$shared_text"]
+  start --&gt; s0
+  done(["Done"])
+  s0 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU2hhcmUgdG8gVHJhbnNsYXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiT1BFTl9VUkwiLCJwYXJhbXMiOnsidXJsIjoiaHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLmNvbS8_dGV4dD0kc2hhcmVkX3RleHQifX1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlNIQVJFRF9URVhUIn1dfQ</textarea>
+    </details>
+  </article>
+
   <article class="card" id="startup-app-escape">
     <h2>Escape the app that force-opens at boot</h2>
     <p class="desc">When a preinstalled app comes to the foreground in the first 60 seconds after boot, go straight home. Runs once per boot.</p>
@@ -356,6 +570,39 @@ Imported flows arrive switched off — read the steps before you turn one on.</p
     <details>
       <summary>Install text</summary>
       <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiU3RhcnR1cCBlc2NhcGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX1VQVElNRSIsInZhciI6InVwdGltZSJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdXB0aW1lIiwib3AiOiI8PSIsInJpZ2h0IjoiNjAifX0seyJ0eXBlIjoiQ0xBSU1fQk9PVF9PTkNFIiwidmFyIjoiZmlyc3Rib290In0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRmaXJzdGJvb3QiLCJvcCI6Ij09IiwicmlnaHQiOiIxIn19LHsidHlwZSI6IkhPTUUifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQVBQX0ZPUkVHUk9VTkQiLCJwYXJhbSI6ImNvbS5hbmRyb2lkLnZlbmRpbmcifV19</textarea>
+    </details>
+  </article>
+
+  <article class="card" id="tile-dnd-toggle">
+    <h2>Quick tile: toggle Do Not Disturb</h2>
+    <p class="desc">Tap the KeyFlow quick-settings tile to toggle Do Not Disturb and say what happened.</p>
+    <p class="meta">
+      <span>8 steps</span>
+      <span>by <a href="https://github.com/dikeckaan">@dikeckaan</a></span>
+      <span class="tag">tile</span><span class="tag">dnd</span>
+      
+      
+    </p>
+    <pre class="mermaid">flowchart TD
+  start(["QUICK_TILE"])
+  s0["READ_DND"]
+  start --&gt; s0
+  s1{"$d == off"}
+  s0 --&gt; s1
+  s2["DND"]
+  s1 -- "yes" --&gt; s2
+  s3["NOTIFY: Do Not Disturb on"]
+  s2 --&gt; s3
+  s5["DND"]
+  s1 -- "no" --&gt; s5
+  s6["NOTIFY: Do Not Disturb off"]
+  s5 --&gt; s6
+  done(["Done"])
+  s3 --&gt; done
+  s6 --&gt; done</pre>
+    <details>
+      <summary>Install text</summary>
+      <textarea readonly rows="3">keyflow1:eyJuYW1lIjoiVGlsZTogRE5EIHRvZ2dsZSIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfRE5EIiwidmFyIjoiZCJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkZCIsIm9wIjoiPT0iLCJyaWdodCI6Im9mZiJ9fSx7InR5cGUiOiJETkQiLCJwYXJhbXMiOnsibW9kZSI6InByaW9yaXR5In19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG8gTm90IERpc3R1cmIgb24ifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IkRORCIsInBhcmFtcyI6eyJtb2RlIjoib2ZmIn19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG8gTm90IERpc3R1cmIgb2ZmIn19LHsidHlwZSI6IkVORF9JRiJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJRVUlDS19USUxFIn1dfQ</textarea>
     </details>
   </article>
 

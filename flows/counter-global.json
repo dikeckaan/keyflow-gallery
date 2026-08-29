@@ -1,0 +1,72 @@
+{
+  "title": {
+    "en": "Count charger connections",
+    "tr": "Şarj takma sayacı"
+  },
+  "description": {
+    "en": "Keeps a persistent counter of how many times the charger was connected and shows it each time.",
+    "tr": "Şarj kaç kez takıldı, kalıcı bir sayaçta tutar ve her seferinde gösterir."
+  },
+  "tags": [
+    "variables",
+    "charger"
+  ],
+  "flow": {
+    "name": "Charge counter",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_GLOBAL",
+        "params": {
+          "name": "charges"
+        },
+        "var": "n"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$n",
+          "op": "empty",
+          "right": ""
+        }
+      },
+      {
+        "type": "SET_VAR",
+        "params": {
+          "value": "0"
+        },
+        "var": "n"
+      },
+      {
+        "type": "END_IF"
+      },
+      {
+        "type": "MATH",
+        "params": {
+          "expr": "$n + 1"
+        },
+        "var": "n2"
+      },
+      {
+        "type": "SET_GLOBAL",
+        "params": {
+          "name": "charges",
+          "value": "$n2"
+        }
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Charged $n2 times"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "POWER",
+        "param": "in"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

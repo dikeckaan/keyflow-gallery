@@ -1,0 +1,46 @@
+{
+  "title": {
+    "en": "Read WhatsApp aloud",
+    "tr": "WhatsApp'ı sesli oku"
+  },
+  "description": {
+    "en": "When a WhatsApp notification arrives and a headset is connected, speak the sender and message.",
+    "tr": "WhatsApp bildirimi gelince ve kulaklık takılıysa göndereni ve mesajı seslendirir."
+  },
+  "tags": [
+    "notification",
+    "tts",
+    "headset"
+  ],
+  "flow": {
+    "name": "Read WhatsApp aloud",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_HEADSET",
+        "var": "hs"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$hs",
+          "op": "==",
+          "right": "1"
+        }
+      },
+      {
+        "type": "SPEAK",
+        "params": {
+          "text": "$not_title: $not_text"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "NOTIFICATION",
+        "param": "com.whatsapp"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

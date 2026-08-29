@@ -1,0 +1,38 @@
+{
+  "title": {
+    "en": "Shake for flashlight",
+    "tr": "Salla, fener yansın"
+  },
+  "description": {
+    "en": "Shake the phone to toggle the flashlight. A short vibration confirms it.",
+    "tr": "Telefonu sallayınca el feneri açılıp kapanır. Kısa bir titreşim onaylar."
+  },
+  "tags": [
+    "sensor",
+    "torch"
+  ],
+  "flow": {
+    "name": "Shake for flashlight",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "TORCH",
+        "params": {
+          "mode": "toggle"
+        }
+      },
+      {
+        "type": "VIBRATE",
+        "params": {
+          "ms": "80"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "SHAKE"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": null,
-  "count": 14,
+  "count": 23,
   "flows": [
     {
       "id": "bluetooth-car",
@@ -69,6 +69,27 @@
       "mermaid": "flowchart TD\n  start([\"POWER: in\"])\n  s0[\"READ_BATTERY\"]\n  start --> s0\n  s1{\"$battery < 30\"}\n  s0 --> s1\n  s2{{\"REPEAT: 3\"}}\n  s1 -- \"yes\" --> s2\n  s3[\"BEEP\"]\n  s2 --> s3\n  s4[\"WAIT: 250\"]\n  s3 --> s4\n  s4 -- \"repeat\" --> s2\n  s7[\"NOTIFY: Charging\"]\n  s1 -- \"no\" --> s7\n  done([\"Done\"])\n  s2 --> done\n  s7 --> done"
     },
     {
+      "id": "counter-global",
+      "title": {
+        "en": "Count charger connections",
+        "tr": "Şarj takma sayacı"
+      },
+      "description": {
+        "en": "Keeps a persistent counter of how many times the charger was connected and shows it each time.",
+        "tr": "Şarj kaç kez takıldı, kalıcı bir sayaçta tutar ve her seferinde gösterir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "variables",
+        "charger"
+      ],
+      "steps": 7,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiQ2hhcmdlIGNvdW50ZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0dMT0JBTCIsInBhcmFtcyI6eyJuYW1lIjoiY2hhcmdlcyJ9LCJ2YXIiOiJuIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRuIiwib3AiOiJlbXB0eSIsInJpZ2h0IjoiIn19LHsidHlwZSI6IlNFVF9WQVIiLCJwYXJhbXMiOnsidmFsdWUiOiIwIn0sInZhciI6Im4ifSx7InR5cGUiOiJFTkRfSUYifSx7InR5cGUiOiJNQVRIIiwicGFyYW1zIjp7ImV4cHIiOiIkbiArIDEifSwidmFyIjoibjIifSx7InR5cGUiOiJTRVRfR0xPQkFMIiwicGFyYW1zIjp7Im5hbWUiOiJjaGFyZ2VzIiwidmFsdWUiOiIkbjIifX0seyJ0eXBlIjoiTk9USUZZIiwicGFyYW1zIjp7InRleHQiOiJDaGFyZ2VkICRuMiB0aW1lcyJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiUE9XRVIiLCJwYXJhbSI6ImluIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"POWER: in\"])\n  s0[\"READ_GLOBAL\"]\n  start --> s0\n  s1{\"$n empty\"}\n  s0 --> s1\n  s2[\"SET_VAR: 0\"]\n  s1 -- \"yes\" --> s2\n  s4[\"MATH\"]\n  s2 -- \"no\" --> s4\n  s1 -- \"no\" --> s4\n  s5[\"SET_GLOBAL: $n2\"]\n  s4 --> s5\n  s6[\"NOTIFY: Charged $n2 times\"]\n  s5 --> s6\n  done([\"Done\"])\n  s6 --> done"
+    },
+    {
       "id": "error-safe",
       "title": {
         "en": "Keep going when a step fails",
@@ -90,6 +111,27 @@
       "mermaid": "flowchart TD\n  start([\"MANUAL\"])\n  s1[\"LAUNCH_APP: com.example.maybe.missing\"]\n  start --> s1\n  s3[\"BEEP\"]\n  start -- \"on error\" --> s3\n  s4[\"NOTIFY: Could not open: $error\"]\n  s3 --> s4\n  s6[\"NOTIFY: Done either way\"]\n  s1 --> s6\n  s4 --> s6\n  done([\"Done\"])\n  s6 --> done"
     },
     {
+      "id": "face-down-silent",
+      "title": {
+        "en": "Face down = silent",
+        "tr": "Yüzüstü = sessiz"
+      },
+      "description": {
+        "en": "Flip the phone face down to switch to vibrate; flip it back to restore normal ringing. Needs Do Not Disturb access.",
+        "tr": "Telefonu yüzüstü çevirince titreşime, düzeltince normale döner. Rahatsız Etmeyin erişimi ister."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "sensor",
+        "ringer"
+      ],
+      "steps": 5,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiRmFjZSBkb3duID0gc2lsZW50IiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRldmVudCIsIm9wIjoiPT0iLCJyaWdodCI6ImRvd24ifX0seyJ0eXBlIjoiUklOR0VSX01PREUiLCJwYXJhbXMiOnsibW9kZSI6InZpYnJhdGUifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IlJJTkdFUl9NT0RFIiwicGFyYW1zIjp7Im1vZGUiOiJub3JtYWwifX0seyJ0eXBlIjoiRU5EX0lGIn1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IkZMSVAiLCJwYXJhbSI6ImRvd24ifSx7InR5cGUiOiJGTElQIiwicGFyYW0iOiJ1cCJ9XX0",
+      "mermaid": "flowchart TD\n  start([\"FLIP: down\"])\n  s0{\"$event == down\"}\n  start --> s0\n  s1[\"RINGER_MODE\"]\n  s0 -- \"yes\" --> s1\n  s3[\"RINGER_MODE\"]\n  s0 -- \"no\" --> s3\n  done([\"Done\"])\n  s1 --> done\n  s3 --> done"
+    },
+    {
       "id": "headset-music",
       "title": {
         "en": "Play music when headphones connect",
@@ -109,6 +151,50 @@
       "hasScript": false,
       "text": "keyflow1:eyJuYW1lIjoiSGVhZHNldCBtdXNpYyIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlZPTFVNRV9TRVQiLCJwYXJhbXMiOnsibGV2ZWwiOiI0MCJ9fSx7InR5cGUiOiJXQUlUIiwicGFyYW1zIjp7Im1zIjoiNTAwIn19LHsidHlwZSI6Ik1FRElBX1BMQVlfUEFVU0UifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSEVBRFNFVCIsInBhcmFtIjoiaW4ifV19",
       "mermaid": "flowchart TD\n  start([\"HEADSET: in\"])\n  s0[\"VOLUME_SET: 40\"]\n  start --> s0\n  s1[\"WAIT: 500\"]\n  s0 --> s1\n  s2[\"MEDIA_PLAY_PAUSE\"]\n  s1 --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
+      "id": "http-weather-speak",
+      "title": {
+        "en": "Speak the weather",
+        "tr": "Havayı seslendir"
+      },
+      "description": {
+        "en": "Fetch a tiny JSON weather feed, pull the temperature out with a JSON path and speak it. Replace the coordinates.",
+        "tr": "Küçük bir JSON hava servisinden sıcaklığı JSON yoluyla alıp seslendirir. Koordinatları değiştirin."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "http",
+        "json",
+        "tts"
+      ],
+      "steps": 4,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU3BlYWsgdGhlIHdlYXRoZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJIVFRQX0dFVCIsInBhcmFtcyI6eyJ1cmwiOiJodHRwczovL2FwaS5vcGVuLW1ldGVvLmNvbS92MS9mb3JlY2FzdD9sYXRpdHVkZT00MS4wMSZsb25naXR1ZGU9MjguOTgmY3VycmVudF93ZWF0aGVyPXRydWUifSwidmFyIjoidyJ9LHsidHlwZSI6IkpTT05fR0VUIiwicGFyYW1zIjp7Impzb24iOiIkdyIsInBhdGgiOiJjdXJyZW50X3dlYXRoZXIudGVtcGVyYXR1cmUifSwidmFyIjoidCJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdCIsIm9wIjoibm90RW1wdHkiLCJyaWdodCI6IiJ9fSx7InR5cGUiOiJTUEVBSyIsInBhcmFtcyI6eyJ0ZXh0IjoiSXQgaXMgJHQgZGVncmVlcyBvdXRzaWRlLiJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiU0hPUlRDVVQifV19",
+      "mermaid": "flowchart TD\n  start([\"SHORTCUT\"])\n  s0[\"HTTP_GET: https://api.open-meteo.com/v1/forecast?latitude=41…\"]\n  start --> s0\n  s1[\"JSON_GET\"]\n  s0 --> s1\n  s2{\"$t notEmpty\"}\n  s1 --> s2\n  s3[\"SPEAK: It is $t degrees outside.\"]\n  s2 -- \"yes\" --> s3\n  done([\"Done\"])\n  s3 --> done"
+    },
+    {
+      "id": "interval-battery-warning",
+      "title": {
+        "en": "Low battery reminder every 15 min",
+        "tr": "15 dakikada bir düşük pil uyarısı"
+      },
+      "description": {
+        "en": "Every 15 minutes, if the battery is under 20% and not charging, post a notification with the level.",
+        "tr": "Her 15 dakikada, pil %20'nin altında ve şarjda değilse seviyeyi bildirim olarak gösterir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "interval",
+        "battery",
+        "notification"
+      ],
+      "steps": 5,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiTG93IGJhdHRlcnkgcmVtaW5kZXIiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX0JBVFRFUlkiLCJ2YXIiOiJiIn0seyJ0eXBlIjoiUkVBRF9DSEFSR0lORyIsInZhciI6ImMifSx7InR5cGUiOiJJRiIsInBhcmFtcyI6eyJsZWZ0IjoiJGIiLCJvcCI6IjwiLCJyaWdodCI6IjIwIn19LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkYyIsIm9wIjoiPT0iLCJyaWdodCI6IjAifX0seyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW1zIjp7InRpdGxlIjoiQmF0dGVyeSAkYiUiLCJ0ZXh0IjoiUGx1ZyBpbiBzb29uLiJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiSU5URVJWQUwiLCJwYXJhbSI6IjE1In1dfQ",
+      "mermaid": "flowchart TD\n  start([\"INTERVAL: 15\"])\n  s0[\"READ_BATTERY\"]\n  start --> s0\n  s1[\"READ_CHARGING\"]\n  s0 --> s1\n  s2{\"$b < 20\"}\n  s1 --> s2\n  s3{\"$c == 0\"}\n  s2 -- \"yes\" --> s3\n  s4[\"NOTIFICATION: Plug in soon.\"]\n  s3 -- \"yes\" --> s4\n  done([\"Done\"])\n  s4 --> done"
     },
     {
       "id": "key-double-action",
@@ -174,6 +260,28 @@
       "mermaid": "flowchart TD\n  start([\"TIME: 23:00\"])\n  s0[\"VOLUME_SET: 0\"]\n  start --> s0\n  s1[\"NOTIFY: Night mode\"]\n  s0 --> s1\n  done([\"Done\"])\n  s1 --> done"
     },
     {
+      "id": "notification-speak",
+      "title": {
+        "en": "Read WhatsApp aloud",
+        "tr": "WhatsApp'ı sesli oku"
+      },
+      "description": {
+        "en": "When a WhatsApp notification arrives and a headset is connected, speak the sender and message.",
+        "tr": "WhatsApp bildirimi gelince ve kulaklık takılıysa göndereni ve mesajı seslendirir."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "notification",
+        "tts",
+        "headset"
+      ],
+      "steps": 3,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiUmVhZCBXaGF0c0FwcCBhbG91ZCIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfSEVBRFNFVCIsInZhciI6ImhzIn0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRocyIsIm9wIjoiPT0iLCJyaWdodCI6IjEifX0seyJ0eXBlIjoiU1BFQUsiLCJwYXJhbXMiOnsidGV4dCI6IiRub3RfdGl0bGU6ICRub3RfdGV4dCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiTk9USUZJQ0FUSU9OIiwicGFyYW0iOiJjb20ud2hhdHNhcHAifV19",
+      "mermaid": "flowchart TD\n  start([\"NOTIFICATION: com.whatsapp\"])\n  s0[\"READ_HEADSET\"]\n  start --> s0\n  s1{\"$hs == 1\"}\n  s0 --> s1\n  s2[\"SPEAK: $not_title: $not_text\"]\n  s1 -- \"yes\" --> s2\n  done([\"Done\"])\n  s2 --> done"
+    },
+    {
       "id": "screen-off-mute",
       "title": {
         "en": "Mute when the screen turns off",
@@ -193,6 +301,27 @@
       "hasScript": false,
       "text": "keyflow1:eyJuYW1lIjoiU2NyZWVuIG9mZiBtdXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiTVVURSJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU4iLCJwYXJhbSI6Im9mZiJ9XX0",
       "mermaid": "flowchart TD\n  start([\"SCREEN: off\"])\n  s0[\"MUTE\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
+      "id": "screen-text-dismiss",
+      "title": {
+        "en": "Auto-dismiss a nagging dialog",
+        "tr": "Sürekli çıkan pencereyi otomatik kapat"
+      },
+      "description": {
+        "en": "When a dialog with the text \"Rate this app\" appears, tap \"Not now\". Needs the screen interaction service.",
+        "tr": "\"Rate this app\" yazılı bir pencere belirince \"Not now\"a dokunur. Ekran etkileşimi servisi ister."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "ui",
+        "screen"
+      ],
+      "steps": 2,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiRGlzbWlzcyByYXRpbmcgZGlhbG9nIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiV0FJVCIsInBhcmFtcyI6eyJtcyI6IjQwMCJ9fSx7InR5cGUiOiJDTElDS19URVhUIiwicGFyYW1zIjp7InRleHQiOiJOb3Qgbm93In19XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJTQ1JFRU5fVEVYVCIsInBhcmFtIjoiUmF0ZSB0aGlzIGFwcCJ9XX0",
+      "mermaid": "flowchart TD\n  start([\"SCREEN_TEXT: Rate this app\"])\n  s0[\"WAIT: 400\"]\n  start --> s0\n  s1[\"CLICK_TEXT: Not now\"]\n  s0 --> s1\n  done([\"Done\"])\n  s1 --> done"
     },
     {
       "id": "script-clipboard",
@@ -260,6 +389,48 @@
       "mermaid": "flowchart TD\n  start([\"TIME: 23:30\"])\n  s0[\"SCRIPT: local h = keyflow.hour() local b = keyflow.battery()…\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
     },
     {
+      "id": "shake-torch",
+      "title": {
+        "en": "Shake for flashlight",
+        "tr": "Salla, fener yansın"
+      },
+      "description": {
+        "en": "Shake the phone to toggle the flashlight. A short vibration confirms it.",
+        "tr": "Telefonu sallayınca el feneri açılıp kapanır. Kısa bir titreşim onaylar."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "sensor",
+        "torch"
+      ],
+      "steps": 2,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU2hha2UgZm9yIGZsYXNobGlnaHQiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJUT1JDSCIsInBhcmFtcyI6eyJtb2RlIjoidG9nZ2xlIn19LHsidHlwZSI6IlZJQlJBVEUiLCJwYXJhbXMiOnsibXMiOiI4MCJ9fV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiU0hBS0UifV19",
+      "mermaid": "flowchart TD\n  start([\"SHAKE\"])\n  s0[\"TORCH\"]\n  start --> s0\n  s1[\"VIBRATE: 80\"]\n  s0 --> s1\n  done([\"Done\"])\n  s1 --> done"
+    },
+    {
+      "id": "shared-text-translate",
+      "title": {
+        "en": "Share text to Google Translate",
+        "tr": "Metni Google Çeviri'ye paylaş"
+      },
+      "description": {
+        "en": "Share any selected text to KeyFlow and it opens Google Translate with that text.",
+        "tr": "Seçili metni KeyFlow'a paylaşın; Google Çeviri o metinle açılır."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "share",
+        "intent"
+      ],
+      "steps": 1,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiU2hhcmUgdG8gVHJhbnNsYXRlIiwiZW5hYmxlZCI6ZmFsc2UsInN0ZXBzIjpbeyJ0eXBlIjoiT1BFTl9VUkwiLCJwYXJhbXMiOnsidXJsIjoiaHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLmNvbS8_dGV4dD0kc2hhcmVkX3RleHQifX1dLCJ0cmlnZ2VycyI6W3sidHlwZSI6IlNIQVJFRF9URVhUIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"SHARED_TEXT\"])\n  s0[\"OPEN_URL: https://translate.google.com/?text=$shared_text\"]\n  start --> s0\n  done([\"Done\"])\n  s0 --> done"
+    },
+    {
       "id": "startup-app-escape",
       "title": {
         "en": "Escape the app that force-opens at boot",
@@ -280,6 +451,27 @@
       "hasScript": false,
       "text": "keyflow1:eyJuYW1lIjoiU3RhcnR1cCBlc2NhcGUiLCJlbmFibGVkIjpmYWxzZSwic3RlcHMiOlt7InR5cGUiOiJSRUFEX1VQVElNRSIsInZhciI6InVwdGltZSJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkdXB0aW1lIiwib3AiOiI8PSIsInJpZ2h0IjoiNjAifX0seyJ0eXBlIjoiQ0xBSU1fQk9PVF9PTkNFIiwidmFyIjoiZmlyc3Rib290In0seyJ0eXBlIjoiSUYiLCJwYXJhbXMiOnsibGVmdCI6IiRmaXJzdGJvb3QiLCJvcCI6Ij09IiwicmlnaHQiOiIxIn19LHsidHlwZSI6IkhPTUUifV0sInRyaWdnZXJzIjpbeyJ0eXBlIjoiQVBQX0ZPUkVHUk9VTkQiLCJwYXJhbSI6ImNvbS5hbmRyb2lkLnZlbmRpbmcifV19",
       "mermaid": "flowchart TD\n  start([\"APP_FOREGROUND: com.android.vending\"])\n  s0[\"READ_UPTIME\"]\n  start --> s0\n  s1{\"$uptime <= 60\"}\n  s0 --> s1\n  s2[\"CLAIM_BOOT_ONCE\"]\n  s1 -- \"yes\" --> s2\n  s3{\"$firstboot == 1\"}\n  s2 --> s3\n  s4[\"HOME\"]\n  s3 -- \"yes\" --> s4\n  done([\"Done\"])\n  s4 --> done"
+    },
+    {
+      "id": "tile-dnd-toggle",
+      "title": {
+        "en": "Quick tile: toggle Do Not Disturb",
+        "tr": "Kutucuk: Rahatsız Etmeyin aç/kapa"
+      },
+      "description": {
+        "en": "Tap the KeyFlow quick-settings tile to toggle Do Not Disturb and say what happened.",
+        "tr": "KeyFlow hızlı ayar kutucuğuna dokununca Rahatsız Etmeyin'i değiştirir ve söyler."
+      },
+      "author": "dikeckaan",
+      "tags": [
+        "tile",
+        "dnd"
+      ],
+      "steps": 8,
+      "hasRoot": false,
+      "hasScript": false,
+      "text": "keyflow1:eyJuYW1lIjoiVGlsZTogRE5EIHRvZ2dsZSIsImVuYWJsZWQiOmZhbHNlLCJzdGVwcyI6W3sidHlwZSI6IlJFQURfRE5EIiwidmFyIjoiZCJ9LHsidHlwZSI6IklGIiwicGFyYW1zIjp7ImxlZnQiOiIkZCIsIm9wIjoiPT0iLCJyaWdodCI6Im9mZiJ9fSx7InR5cGUiOiJETkQiLCJwYXJhbXMiOnsibW9kZSI6InByaW9yaXR5In19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG8gTm90IERpc3R1cmIgb24ifX0seyJ0eXBlIjoiRUxTRSJ9LHsidHlwZSI6IkRORCIsInBhcmFtcyI6eyJtb2RlIjoib2ZmIn19LHsidHlwZSI6Ik5PVElGWSIsInBhcmFtcyI6eyJ0ZXh0IjoiRG8gTm90IERpc3R1cmIgb2ZmIn19LHsidHlwZSI6IkVORF9JRiJ9XSwidHJpZ2dlcnMiOlt7InR5cGUiOiJRVUlDS19USUxFIn1dfQ",
+      "mermaid": "flowchart TD\n  start([\"QUICK_TILE\"])\n  s0[\"READ_DND\"]\n  start --> s0\n  s1{\"$d == off\"}\n  s0 --> s1\n  s2[\"DND\"]\n  s1 -- \"yes\" --> s2\n  s3[\"NOTIFY: Do Not Disturb on\"]\n  s2 --> s3\n  s5[\"DND\"]\n  s1 -- \"no\" --> s5\n  s6[\"NOTIFY: Do Not Disturb off\"]\n  s5 --> s6\n  done([\"Done\"])\n  s3 --> done\n  s6 --> done"
     },
     {
       "id": "wifi-home",

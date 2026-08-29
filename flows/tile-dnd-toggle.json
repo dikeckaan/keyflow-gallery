@@ -1,0 +1,68 @@
+{
+  "title": {
+    "en": "Quick tile: toggle Do Not Disturb",
+    "tr": "Kutucuk: Rahatsız Etmeyin aç/kapa"
+  },
+  "description": {
+    "en": "Tap the KeyFlow quick-settings tile to toggle Do Not Disturb and say what happened.",
+    "tr": "KeyFlow hızlı ayar kutucuğuna dokununca Rahatsız Etmeyin'i değiştirir ve söyler."
+  },
+  "tags": [
+    "tile",
+    "dnd"
+  ],
+  "flow": {
+    "name": "Tile: DND toggle",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_DND",
+        "var": "d"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$d",
+          "op": "==",
+          "right": "off"
+        }
+      },
+      {
+        "type": "DND",
+        "params": {
+          "mode": "priority"
+        }
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Do Not Disturb on"
+        }
+      },
+      {
+        "type": "ELSE"
+      },
+      {
+        "type": "DND",
+        "params": {
+          "mode": "off"
+        }
+      },
+      {
+        "type": "NOTIFY",
+        "params": {
+          "text": "Do Not Disturb off"
+        }
+      },
+      {
+        "type": "END_IF"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "QUICK_TILE"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

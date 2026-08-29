@@ -1,0 +1,57 @@
+{
+  "title": {
+    "en": "Face down = silent",
+    "tr": "Yüzüstü = sessiz"
+  },
+  "description": {
+    "en": "Flip the phone face down to switch to vibrate; flip it back to restore normal ringing. Needs Do Not Disturb access.",
+    "tr": "Telefonu yüzüstü çevirince titreşime, düzeltince normale döner. Rahatsız Etmeyin erişimi ister."
+  },
+  "tags": [
+    "sensor",
+    "ringer"
+  ],
+  "flow": {
+    "name": "Face down = silent",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "IF",
+        "params": {
+          "left": "$event",
+          "op": "==",
+          "right": "down"
+        }
+      },
+      {
+        "type": "RINGER_MODE",
+        "params": {
+          "mode": "vibrate"
+        }
+      },
+      {
+        "type": "ELSE"
+      },
+      {
+        "type": "RINGER_MODE",
+        "params": {
+          "mode": "normal"
+        }
+      },
+      {
+        "type": "END_IF"
+      }
+    ],
+    "triggers": [
+      {
+        "type": "FLIP",
+        "param": "down"
+      },
+      {
+        "type": "FLIP",
+        "param": "up"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

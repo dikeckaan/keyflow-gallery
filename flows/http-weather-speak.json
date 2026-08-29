@@ -1,0 +1,56 @@
+{
+  "title": {
+    "en": "Speak the weather",
+    "tr": "Havayı seslendir"
+  },
+  "description": {
+    "en": "Fetch a tiny JSON weather feed, pull the temperature out with a JSON path and speak it. Replace the coordinates.",
+    "tr": "Küçük bir JSON hava servisinden sıcaklığı JSON yoluyla alıp seslendirir. Koordinatları değiştirin."
+  },
+  "tags": [
+    "http",
+    "json",
+    "tts"
+  ],
+  "flow": {
+    "name": "Speak the weather",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "HTTP_GET",
+        "params": {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=41.01&longitude=28.98&current_weather=true"
+        },
+        "var": "w"
+      },
+      {
+        "type": "JSON_GET",
+        "params": {
+          "json": "$w",
+          "path": "current_weather.temperature"
+        },
+        "var": "t"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$t",
+          "op": "notEmpty",
+          "right": ""
+        }
+      },
+      {
+        "type": "SPEAK",
+        "params": {
+          "text": "It is $t degrees outside."
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "SHORTCUT"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

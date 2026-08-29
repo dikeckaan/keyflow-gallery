@@ -1,0 +1,32 @@
+{
+  "title": {
+    "en": "Share text to Google Translate",
+    "tr": "Metni Google Çeviri'ye paylaş"
+  },
+  "description": {
+    "en": "Share any selected text to KeyFlow and it opens Google Translate with that text.",
+    "tr": "Seçili metni KeyFlow'a paylaşın; Google Çeviri o metinle açılır."
+  },
+  "tags": [
+    "share",
+    "intent"
+  ],
+  "flow": {
+    "name": "Share to Translate",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "OPEN_URL",
+        "params": {
+          "url": "https://translate.google.com/?text=$shared_text"
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "SHARED_TEXT"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}

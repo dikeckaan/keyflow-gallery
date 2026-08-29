@@ -1,0 +1,59 @@
+{
+  "title": {
+    "en": "Low battery reminder every 15 min",
+    "tr": "15 dakikada bir düşük pil uyarısı"
+  },
+  "description": {
+    "en": "Every 15 minutes, if the battery is under 20% and not charging, post a notification with the level.",
+    "tr": "Her 15 dakikada, pil %20'nin altında ve şarjda değilse seviyeyi bildirim olarak gösterir."
+  },
+  "tags": [
+    "interval",
+    "battery",
+    "notification"
+  ],
+  "flow": {
+    "name": "Low battery reminder",
+    "enabled": false,
+    "steps": [
+      {
+        "type": "READ_BATTERY",
+        "var": "b"
+      },
+      {
+        "type": "READ_CHARGING",
+        "var": "c"
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$b",
+          "op": "<",
+          "right": "20"
+        }
+      },
+      {
+        "type": "IF",
+        "params": {
+          "left": "$c",
+          "op": "==",
+          "right": "0"
+        }
+      },
+      {
+        "type": "NOTIFICATION",
+        "params": {
+          "title": "Battery $b%",
+          "text": "Plug in soon."
+        }
+      }
+    ],
+    "triggers": [
+      {
+        "type": "INTERVAL",
+        "param": "15"
+      }
+    ]
+  },
+  "author": "dikeckaan"
+}
