@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Anti TurnOFF v1"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by Felipe Jurado (#6512, 5 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6512,
+  "author": "Felipe Jurado",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6512"
+ },
+ "flow": {
+  "name": "Anti TurnOFF v1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "20"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "android.intent.action.CLOSE_SYSTEM_DIALOGS",
+     "data": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

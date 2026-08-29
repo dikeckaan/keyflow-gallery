@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Shake & Volume down 🔉"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by W!lloO (#2752, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2752,
+  "author": "W!lloO",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2752"
+ },
+ "flow": {
+  "name": "Shake & Volume down 🔉",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "==",
+     "right": "75"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "40"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Current Volume Variable Pt 3"
+ },
+ "description": {
+  "en": "Trigger: key, key. 2 steps. Adapted from a MacroDroid template by Mista J (#1298, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1298,
+  "author": "Mista J",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1298"
+ },
+ "flow": {
+  "name": "Current Volume Variable Pt 3",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "Volume (Current)"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

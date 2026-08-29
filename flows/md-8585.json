@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "20% batery"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by TerryCDuarte (#8585, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8585,
+  "author": "TerryCDuarte",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8585"
+ },
+ "flow": {
+  "name": "20% batery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "20% bateria, vai carregar"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

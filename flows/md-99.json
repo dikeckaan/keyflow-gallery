@@ -1,0 +1,87 @@
+{
+ "title": {
+  "en": "Alert when Power is Connected (1)"
+ },
+ "description": {
+  "en": "Trigger: power. 9 steps. Adapted from a MacroDroid template by Salman Parkar (#99, 18 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 99,
+  "author": "Salman Parkar",
+  "stars": 18,
+  "url": "https://templates.macrodroid.com/view/99"
+ },
+ "flow": {
+  "name": "Alert when Power is Connected (1)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "4"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Power Connected"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery: $battery %"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

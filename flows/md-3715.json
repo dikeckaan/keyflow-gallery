@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Enable tinder button"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by DiMithras (#3715, 11 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3715,
+  "author": "DiMithras",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/3715"
+ },
+ "flow": {
+  "name": "Enable tinder button",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.tinder"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Tinder auto like",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tinder"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

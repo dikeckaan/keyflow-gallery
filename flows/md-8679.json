@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Auto Tap Install Button (Part 1) V2"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#8679, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8679,
+  "author": "HADIZGAMER06",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8679"
+ },
+ "flow": {
+  "name": "Auto Tap Install Button (Part 1) V2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Install"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.packageinstaller"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

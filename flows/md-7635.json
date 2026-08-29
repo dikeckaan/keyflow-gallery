@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Mute for meetings V1"
+ },
+ "description": {
+  "en": "Trigger: calendar, calendar. 2 steps. Adapted from a MacroDroid template by Max Power316 (#7635, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7635,
+  "author": "Max Power316",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7635"
+ },
+ "flow": {
+  "name": "Mute for meetings V1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "CALENDAR",
+    "param": "start"
+   },
+   {
+    "type": "CALENDAR",
+    "param": "end"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "headphone jack is connected"
+ },
+ "description": {
+  "en": "Trigger: headset. 5 steps. Adapted from a MacroDroid template by Lonely@Planet.com (#3201, 9 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3201,
+  "author": "Lonely@Planet.com",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/3201"
+ },
+ "flow": {
+  "name": "headphone jack is connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": " Headphone jack is connected"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

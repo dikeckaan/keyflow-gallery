@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "YouTube download to any format"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Lawsonator (#4067, 72 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4067,
+  "author": "Lawsonator",
+  "stars": 72,
+  "url": "https://templates.macrodroid.com/view/4067"
+ },
+ "flow": {
+  "name": "YouTube download to any format",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "videoURL",
+     "hint": ""
+    },
+    "var": "videoURL"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://youtubetomp3music.com/download?url=$videoURL"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "Apps im Hintergrund schließen (ohne root)"
+ },
+ "description": {
+  "en": "Trigger: flip. 7 steps. Adapted from a MacroDroid template by makes (#12084, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12084,
+  "author": "makes",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/12084"
+ },
+ "flow": {
+  "name": "Apps im Hintergrund schließen (ohne root)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "250",
+     "y": "2350"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "580",
+     "y": "2030"
+    }
+   },
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

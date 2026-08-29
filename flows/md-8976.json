@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Зареди батарею"
+ },
+ "description": {
+  "en": "Trigger: battery below. 3 steps. Adapted from a MacroDroid template by Delt82 (#8976, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8976,
+  "author": "Delt82",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8976"
+ },
+ "flow": {
+  "name": "Зареди батарею",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "30"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "зареди меня"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

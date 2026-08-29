@@ -1,0 +1,151 @@
+{
+ "title": {
+  "en": "Telegram блокиратор | RU"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 18 steps. Adapted from a MacroDroid template by Godзя (#9916, 9 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9916,
+  "author": "Godзя",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/9916"
+ },
+ "flow": {
+  "name": "Telegram блокиратор | RU",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$check",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Приложение защищено\nТребуется PIN-код"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "app_password",
+     "hint": ""
+    },
+    "var": "app_password"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app_password",
+     "op": "==",
+     "right": "$hour$minute"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "check"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "org.telegram.messenger"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "PIN-код подтверждён\nБлокировка приложения снята"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app_password"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "check"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app_password",
+     "op": "!=",
+     "right": ""
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "check"
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Пароль введён не верно."
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app_password"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "org.telegram.messenger"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

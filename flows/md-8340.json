@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Power disconnected"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by jai raj (#8340, 7 stars)."
+ },
+ "tags": [
+  "location-based",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8340,
+  "author": "jai raj",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/8340"
+ },
+ "flow": {
+  "name": "Power disconnected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "काले मुँह के, फोन तो चार्ज होने दे।"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

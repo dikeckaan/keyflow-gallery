@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "+12часов / +запуск АСR"
+ },
+ "description": {
+  "en": "Trigger: time, time. 3 steps. Adapted from a MacroDroid template by Аброр (#7578, 0 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7578,
+  "author": "Аброр",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7578"
+ },
+ "flow": {
+  "name": "+12часов / +запуск АСR",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "cc.forestapp"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.nll.acr"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "01:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "13:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

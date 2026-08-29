@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "voice notifications"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by Mauro. (#4055, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4055,
+  "author": "Mauro.",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4055"
+ },
+ "flow": {
+  "name": "voice notifications",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Messaggio $not_app$not_title$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Pesquisa Rápida"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Gustavo_56 (#6079, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6079,
+  "author": "Gustavo_56",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6079"
+ },
+ "flow": {
+  "name": "Pesquisa Rápida",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Pesquisa",
+     "hint": ""
+    },
+    "var": "Pesquisa"
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://www.google.com/search?q=$Pesquisa"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Pesquisa"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

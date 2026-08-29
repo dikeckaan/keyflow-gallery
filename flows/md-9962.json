@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "📱Phone blocker📱 v.0.1"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 6 steps. Adapted from a MacroDroid template by NikWonder (#9962, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9962,
+  "author": "NikWonder",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9962"
+ },
+ "flow": {
+  "name": "📱Phone blocker📱 v.0.1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "password",
+     "hint": ""
+    },
+    "var": "password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$password",
+     "op": "==",
+     "right": "вашпароль"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Телефон разблокирован"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

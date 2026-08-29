@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "Günlük Alarm"
+ },
+ "description": {
+  "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by radyougur (#2730, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2730,
+  "author": "radyougur",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/2730"
+ },
+ "flow": {
+  "name": "Günlük Alarm",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Eylemleri Onayla",
+     "text": "Alarmı Durdur"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1440"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,157 @@
+{
+ "title": {
+  "en": "Random Greetings"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 15 steps. Adapted from a MacroDroid template by Arruinamiento (#8686, 21 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8686,
+  "author": "Arruinamiento",
+  "stars": 21,
+  "url": "https://templates.macrodroid.com/view/8686"
+ },
+ "flow": {
+  "name": "Random Greetings",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "1",
+     "max": "7"
+    },
+    "var": "Greetings"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Hi!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Welcome back, Sir."
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "3"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Greetings!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "4"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Alright, let's go!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "5"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Back so soon?"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "6"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "What should we do today?!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Greetings",
+     "op": "==",
+     "right": "7"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Isn't it a wonderful day?!"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

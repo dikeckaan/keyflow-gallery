@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "GreenToogleTorch"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by mbbipulp (#6279, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6279,
+  "author": "mbbipulp",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6279"
+ },
+ "flow": {
+  "name": "GreenToogleTorch",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

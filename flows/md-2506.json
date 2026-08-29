@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Phone turning off"
+ },
+ "description": {
+  "en": "Trigger: flip. 2 steps. Adapted from a MacroDroid template by MakrosIsMyLife (#2506, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2506,
+  "author": "MakrosIsMyLife",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2506"
+ },
+ "flow": {
+  "name": "Phone turning off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

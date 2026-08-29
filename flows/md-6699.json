@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Alarma Spotify 2⏲️🎶"
+ },
+ "description": {
+  "en": "Trigger: time. 8 steps. Adapted from a MacroDroid template by estebanofff (#6699, 5 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6699,
+  "author": "estebanofff",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6699"
+ },
+ "flow": {
+  "name": "Alarma Spotify 2⏲️🎶",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Tu Biblioteca"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Canciones que te gustan"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Afterthought"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:07",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

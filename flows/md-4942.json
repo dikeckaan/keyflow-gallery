@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Download Minecraft"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by Brothers Mobile (#4942, 3 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4942,
+  "author": "Brothers Mobile",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4942"
+ },
+ "flow": {
+  "name": "Download Minecraft",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://mcpehub.org/"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Shake & Skip ⏭️"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by W!lloO (#1125, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1125,
+  "author": "W!lloO",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1125"
+ },
+ "flow": {
+  "name": "Shake & Skip ⏭️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,95 @@
+{
+ "title": {
+  "en": "Turn down/up ring volume when screen on/off"
+ },
+ "description": {
+  "en": "Trigger: screen, screen. 9 steps. Adapted from a MacroDroid template by Sedhadi (#870, 18 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 870,
+  "author": "Sedhadi",
+  "stars": 18,
+  "url": "https://templates.macrodroid.com/view/870"
+ },
+ "flow": {
+  "name": "Turn down/up ring volume when screen on/off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "7000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "65"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "65"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "65"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

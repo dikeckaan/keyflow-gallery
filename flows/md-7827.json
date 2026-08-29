@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Message de bienvenue"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 2 steps. Adapted from a MacroDroid template by Joliebobo (#7827, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7827,
+  "author": "Joliebobo",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7827"
+ },
+ "flow": {
+  "name": "Message de bienvenue",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Bienvenue maître, ravi de vous voir"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

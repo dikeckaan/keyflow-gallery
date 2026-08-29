@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Registro de pantalla encendida"
+ },
+ "description": {
+  "en": "Trigger: screen. 8 steps. Adapted from a MacroDroid template by Xd Lol (#6142, 4 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6142,
+  "author": "Xd Lol",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6142"
+ },
+ "flow": {
+  "name": "Registro de pantalla encendida",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "READ_DAY_OF_MONTH",
+    "var": "day_of_month"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "READ_MONTH",
+    "var": "month"
+   },
+   {
+    "type": "READ_YEAR",
+    "var": "year"
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "Registro",
+     "text": "$hour:$minute  $day_of_month/$month/$year \nBatery:$battery%   $battery_temp°C\n\n",
+     "mode": "append"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

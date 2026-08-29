@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "Handsfree Message notification, when Bluetooth is on"
+ },
+ "description": {
+  "en": "Trigger: notification. 6 steps. Adapted from a MacroDroid template by Raneshma (#2992, 12 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2992,
+  "author": "Raneshma",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/2992"
+ },
+ "flow": {
+  "name": "Handsfree Message notification, when Bluetooth is on",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BLUETOOTH_ON",
+    "var": "bluetooth_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$bluetooth_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "$not_app Message",
+     "text": "$not_text"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1250"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_app message from $not_title is, $not_text"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "OK"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

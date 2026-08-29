@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Заряд 10 процентов"
+ },
+ "description": {
+  "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by royelon MICRODROID (#7852, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7852,
+  "author": "royelon MICRODROID",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7852"
+ },
+ "flow": {
+  "name": "Заряд 10 процентов",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

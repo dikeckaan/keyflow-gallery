@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "MacroTranslate"
+ },
+ "description": {
+  "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by GlitchYou (#7050, 5 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7050,
+  "author": "GlitchYou",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/7050"
+ },
+ "flow": {
+  "name": "MacroTranslate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "from_lang",
+     "hint": ""
+    },
+    "var": "from_lang"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "to_lang",
+     "hint": ""
+    },
+    "var": "to_lang"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "text",
+     "hint": ""
+    },
+    "var": "text"
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://translate.google.com/m?hl=pt-BR&sl=$from_lang&tl=$to_lang&ie=UTF-8&prev=_m&q=$text"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Whatsapp Message Received"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by Sandha_Saab (#10290, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10290,
+  "author": "Sandha_Saab",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/10290"
+ },
+ "flow": {
+  "name": "Whatsapp Message Received",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "you got a message from $not_title"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

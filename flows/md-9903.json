@@ -1,0 +1,83 @@
+{
+ "title": {
+  "en": "Watch Connected"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 7 steps. Adapted from a MacroDroid template by mega6453 (#9903, 16 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9903,
+  "author": "mega6453",
+  "stars": 16,
+  "url": "https://templates.macrodroid.com/view/9903"
+ },
+ "flow": {
+  "name": "Watch Connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "8"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "75"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "75"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "watch connected"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Mi Watch DFF8"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

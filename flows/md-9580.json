@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Start StormGain"
+ },
+ "description": {
+  "en": "Trigger: boot. 3 steps. Adapted from a MacroDroid template by Dan1 (#9580, 6 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9580,
+  "author": "Dan1",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/9580"
+ },
+ "flow": {
+  "name": "Start StormGain",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "StormGain",
+     "action": "reset"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "StormGain",
+     "action": "start"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.stormgain.mobile"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

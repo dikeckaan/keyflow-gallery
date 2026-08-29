@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Contador desbloqueo pantalla."
+ },
+ "description": {
+  "en": "Trigger: screen. 2 steps. Adapted from a MacroDroid template by castigra (#5834, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5834,
+  "author": "castigra",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/5834"
+ },
+ "flow": {
+  "name": "Contador desbloqueo pantalla.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$i + 1"
+    },
+    "var": "i"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Desbloqueado",
+     "text": "$i veces"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "Heads or Tails"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by Mr.Raden (#7921, 2 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7921,
+  "author": "Mr.Raden",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7921"
+ },
+ "flow": {
+  "name": "Heads or Tails",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "1",
+     "max": "2"
+    },
+    "var": "userInput"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$userInput",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "HEADS"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$userInput",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "TAILS"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

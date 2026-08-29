@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Android auto dave"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 1 steps. Adapted from a MacroDroid template by davebensing1 (#6008, 11 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6008,
+  "author": "davebensing1",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/6008"
+ },
+ "flow": {
+  "name": "Android auto dave",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.projection.gearhead"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:AVH-W4500NEX:7E:0B:E9"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

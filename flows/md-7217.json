@@ -1,0 +1,91 @@
+{
+ "title": {
+  "en": "poweronoff"
+ },
+ "description": {
+  "en": "Trigger: power, power. 9 steps. Adapted from a MacroDroid template by rootee (#7217, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7217,
+  "author": "rootee",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7217"
+ },
+ "flow": {
+  "name": "poweronoff",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "6"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "podłączyłeś ładowarkę"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "odłączyłeś ładowarkę "
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

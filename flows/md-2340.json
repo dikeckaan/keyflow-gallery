@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Notification Pop-Up"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2340, 73 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2340,
+  "author": "Ihtsham-ulhuq",
+  "stars": 73,
+  "url": "https://templates.macrodroid.com/view/2340"
+ },
+ "flow": {
+  "name": "Notification Pop-Up",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_app=$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

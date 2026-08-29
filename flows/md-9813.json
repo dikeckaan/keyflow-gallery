@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "start new heure"
+ },
+ "description": {
+  "en": "Trigger: time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time. 1 steps. Adapted from a MacroDroid template by DDLNSS (#9813, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9813,
+  "author": "DDLNSS",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/9813"
+ },
+ "flow": {
+  "name": "start new heure",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "08:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "09:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "10:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "11:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "12:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "13:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "14:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "15:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "16:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "17:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "18:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "19:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "20:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "21:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "22:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "23:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "06:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "05:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "04:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "03:59",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "23:03",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

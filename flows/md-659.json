@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "NFC shortcut"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 7 steps. Adapted from a MacroDroid template by Ogirdor36 (#659, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 659,
+  "author": "Ogirdor36",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/659"
+ },
+ "flow": {
+  "name": "NFC shortcut",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.settings"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "connected devices"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "NFC"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

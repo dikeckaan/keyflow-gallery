@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Screen unlock"
+ },
+ "description": {
+  "en": "Trigger: screen. 3 steps. Adapted from a MacroDroid template by Auctus Data (#6581, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6581,
+  "author": "Auctus Data",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6581"
+ },
+ "flow": {
+  "name": "Screen unlock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

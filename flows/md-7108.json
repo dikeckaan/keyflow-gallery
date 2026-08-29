@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "charger connector : Reloj led verde"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Ge͈͓r͛alD (#7108, 3 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7108,
+  "author": "Ge͈͓r͛alD",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7108"
+ },
+ "flow": {
+  "name": "charger connector : Reloj led verde",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "de.andreas1724.bigdigitalclock"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

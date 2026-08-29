@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Alerta Bat"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by hforonda (#5395, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5395,
+  "author": "hforonda",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5395"
+ },
+ "flow": {
+  "name": "Alerta Bat",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Batería menor a 40 porciento"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

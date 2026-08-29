@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Reboot for best performance"
+ },
+ "description": {
+  "en": "Trigger: interval. 2 steps. Adapted from a MacroDroid template by Golden Melky (#6269, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6269,
+  "author": "Golden Melky",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6269"
+ },
+ "flow": {
+  "name": "Reboot for best performance",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Macrodroid",
+     "text": "Restart your phone for best performance"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Restart your phone for best performance"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1440"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

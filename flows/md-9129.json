@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Évitez que les enfants m'être trop fort"
+ },
+ "description": {
+  "en": "Trigger: key. 1 steps. Adapted from a MacroDroid template by 卩尺ㄖ乂丨爪卂 (#9129, 5 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9129,
+  "author": "卩尺ㄖ乂丨爪卂",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9129"
+ },
+ "flow": {
+  "name": "Évitez que les enfants m'être trop fort",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

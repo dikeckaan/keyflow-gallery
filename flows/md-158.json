@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Avisar que aplicativo foi estalado."
+ },
+ "description": {
+  "en": "Trigger: app installed. 1 steps. Adapted from a MacroDroid template by Alcion (#158, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 158,
+  "author": "Alcion",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/158"
+ },
+ "flow": {
+  "name": "Avisar que aplicativo foi estalado.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "novo aplicativo estalado,por Favor Revisar "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,83 @@
+{
+ "title": {
+  "en": "Watch Disconnected"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 7 steps. Adapted from a MacroDroid template by mega6453 (#9904, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9904,
+  "author": "mega6453",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/9904"
+ },
+ "flow": {
+  "name": "Watch Disconnected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "8"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "75"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "75"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "watch disconnected"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Mi Watch DFF8"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

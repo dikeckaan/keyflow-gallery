@@ -1,0 +1,85 @@
+{
+ "title": {
+  "en": "Yanlış Doğruyu Götürür"
+ },
+ "description": {
+  "en": "Trigger: manual. 8 steps. Adapted from a MacroDroid template by izmir (#6182, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6182,
+  "author": "izmir",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6182"
+ },
+ "flow": {
+  "name": "Yanlış Doğruyu Götürür",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "soruSayisi",
+     "hint": ""
+    },
+    "var": "soruSayisi"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "yanlis",
+     "hint": ""
+    },
+    "var": "yanlis"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "bos",
+     "hint": ""
+    },
+    "var": "bos"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "gotur",
+     "hint": ""
+    },
+    "var": "gotur"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "100/$soruSayisi"
+    },
+    "var": "soruDeger"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$yanlis*($soruDeger+($soruDeger/$gotur))"
+    },
+    "var": "yanlisDeger"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "100-$yanlisDeger-($soruDeger*$bos)"
+    },
+    "var": "puan"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$puan"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

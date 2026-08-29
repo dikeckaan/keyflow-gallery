@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Foto SPY"
+ },
+ "description": {
+  "en": "Trigger: screen. 1 steps. Adapted from a MacroDroid template by Jarekcom (#4398, 10 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4398,
+  "author": "Jarekcom",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/4398"
+ },
+ "flow": {
+  "name": "Foto SPY",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "front"
+    },
+    "var": "photo"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

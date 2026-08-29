@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Flashlight on new notifications !!"
+ },
+ "description": {
+  "en": "Trigger: notification. 7 steps. Adapted from a MacroDroid template by BB¹²RISINGշx (#6096, 13 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6096,
+  "author": "BB¹²RISINGշx",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/6096"
+ },
+ "flow": {
+  "name": "Flashlight on new notifications !!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

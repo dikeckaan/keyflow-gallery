@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Get website source code"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Lawsonator (#2456, 17 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2456,
+  "author": "Lawsonator",
+  "stars": 17,
+  "url": "https://templates.macrodroid.com/view/2456"
+ },
+ "flow": {
+  "name": "Get website source code",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "WebsiteForSource",
+     "hint": ""
+    },
+    "var": "WebsiteForSource"
+   },
+   {
+    "type": "HTTP_GET",
+    "params": {
+     "url": "$WebsiteForSource"
+    },
+    "var": "SourceCode"
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "[v=WebsiteForSource].txt",
+     "text": "$SourceCode",
+     "mode": "append"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

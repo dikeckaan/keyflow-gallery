@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Reminders"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 7 steps. Adapted from a MacroDroid template by Xerig (#4423, 4 stars)."
+ },
+ "tags": [
+  "quick-setting-tiles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4423,
+  "author": "Xerig",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4423"
+ },
+ "flow": {
+  "name": "Reminders",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Reminder:",
+     "op": "==",
+     "right": "NULL"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Reminder:",
+     "hint": ""
+    },
+    "var": "Reminder:"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Confirm New Reminder",
+     "text": "Do you want to replace your current remimder?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "NULL"
+    },
+    "var": "Reminder:"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Reminder:",
+     "hint": ""
+    },
+    "var": "Reminder:"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Dont Forget the phone in the car."
+ },
+ "description": {
+  "en": "Trigger: power, bluetooth. 9 steps. Adapted from a MacroDroid template by yeni (#11634, 7 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11634,
+  "author": "yeni",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/11634"
+ },
+ "flow": {
+  "name": "Dont Forget the phone in the car.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Don't Forget the phone!"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Don't Forget the phone!"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Pil % $battery. "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "saat $hour $minute"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "out:FOCUS"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

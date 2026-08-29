@@ -1,0 +1,82 @@
+{
+ "title": {
+  "en": "Auto USB Tethering on connect"
+ },
+ "description": {
+  "en": "Trigger: power. 9 steps. Adapted from a MacroDroid template by Dovie (#10955, 17 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10955,
+  "author": "Dovie",
+  "stars": 17,
+  "url": "https://templates.macrodroid.com/view/10955"
+ },
+ "flow": {
+  "name": "Auto USB Tethering on connect",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.settings"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Network & internet"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Hotspot & tethering"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "USB tethering"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

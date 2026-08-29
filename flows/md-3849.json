@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Show battery percentage on shake"
+ },
+ "description": {
+  "en": "Trigger: shake. 2 steps. Adapted from a MacroDroid template by youtubegamer929 (#3849, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3849,
+  "author": "youtubegamer929",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3849"
+ },
+ "flow": {
+  "name": "Show battery percentage on shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "Check internet speed"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by Vatsal (#4763, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4763,
+  "author": "Vatsal",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/4763"
+ },
+ "flow": {
+  "name": "Check internet speed",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://fast.com"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

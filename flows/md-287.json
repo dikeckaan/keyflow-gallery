@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Şarj Cihazı Bağlantı Durumu"
+ },
+ "description": {
+  "en": "Trigger: power, power. 4 steps. Adapted from a MacroDroid template by limitsiz (#287, 15 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 287,
+  "author": "limitsiz",
+  "stars": 15,
+  "url": "https://templates.macrodroid.com/view/287"
+ },
+ "flow": {
+  "name": "Şarj Cihazı Bağlantı Durumu",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Hızlı şarj cihazı bağlandı"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Yavaş şarj cihazı bağlandı"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Kablosuz şarj cihazı bağlandı"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Şarj cihazı çıkarıldı"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

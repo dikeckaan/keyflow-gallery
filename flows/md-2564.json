@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Notification wakes up screen for 4 secs."
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by AkhileshTekade (#2564, 7 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2564,
+  "author": "AkhileshTekade",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/2564"
+ },
+ "flow": {
+  "name": "Notification wakes up screen for 4 secs.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

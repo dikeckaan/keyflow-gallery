@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Озвучка зарядки"
+ },
+ "description": {
+  "en": "Trigger: power, power. 4 steps. Adapted from a MacroDroid template by AlexLuzik (#6026, 8 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6026,
+  "author": "AlexLuzik",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/6026"
+ },
+ "flow": {
+  "name": "Озвучка зарядки",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Зарядка пошла. Заряд составляет $battery процентов."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Ану быстро подключи обратно"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Ну все, снимай с зарядки, а то взорвусь"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

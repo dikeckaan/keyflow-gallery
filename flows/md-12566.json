@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Read deleted WhatsApp message_V1"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by Lucas Benicio (#12566, 82 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12566,
+  "author": "Lucas Benicio",
+  "stars": 82,
+  "url": "https://templates.macrodroid.com/view/12566"
+ },
+ "flow": {
+  "name": "Read deleted WhatsApp message_V1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://chat.whatsapp.com/Fsaj6nYwhMVHUNGTFFaGcU"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_title \n\n$not_text\n\n"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

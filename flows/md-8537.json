@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "App deleted info"
+ },
+ "description": {
+  "en": "Trigger: app installed. 1 steps. Adapted from a MacroDroid template by Java developer (#8537, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8537,
+  "author": "Java developer",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8537"
+ },
+ "flow": {
+  "name": "App deleted info",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "SOME PROGRAM HAS BEEN DELETED!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

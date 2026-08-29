@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Bildirim Seslendirme"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by BDenizG (#4029, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4029,
+  "author": "BDenizG",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4029"
+ },
+ "flow": {
+  "name": "Bildirim Seslendirme",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Yeni Mesaj, $not_app"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Ecosia"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by Joiebringer (#1384, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1384,
+  "author": "Joiebringer",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1384"
+ },
+ "flow": {
+  "name": "Ecosia",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "www.ecosia.org"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sec.android.app.sbrowser.beta"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

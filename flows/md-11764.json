@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "イヤホンを抜くと消音する"
+ },
+ "description": {
+  "en": "Trigger: headset. 5 steps. Adapted from a MacroDroid template by とも！ (#11764, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11764,
+  "author": "とも！",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/11764"
+ },
+ "flow": {
+  "name": "イヤホンを抜くと消音する",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Torch Buttons"
+ },
+ "description": {
+  "en": "Trigger: key, key. 2 steps. Adapted from a MacroDroid template by MisterCake (#2500, 20 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2500,
+  "author": "MisterCake",
+  "stars": 20,
+  "url": "https://templates.macrodroid.com/view/2500"
+ },
+ "flow": {
+  "name": "Torch Buttons",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

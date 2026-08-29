@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "🌞Notifications with WhatsApp simple auto-reply function"
+ },
+ "description": {
+  "en": "Trigger: notification. 6 steps. Adapted from a MacroDroid template by Tomons (#8188, 11 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8188,
+  "author": "Tomons",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/8188"
+ },
+ "flow": {
+  "name": "🌞Notifications with WhatsApp simple auto-reply function",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_title"
+    },
+    "var": "From"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "$not_app  $From",
+     "text": "$not_text"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$From"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

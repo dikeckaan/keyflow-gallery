@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Шаринган"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Uzumaki Naruto (#6886, 1 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6886,
+  "author": "Uzumaki Naruto",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6886"
+ },
+ "flow": {
+  "name": "Шаринган",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

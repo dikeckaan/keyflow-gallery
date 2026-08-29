@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Toggle Silent Mode"
+ },
+ "description": {
+  "en": "Trigger: shake, shortcut. 6 steps. Adapted from a MacroDroid template by Vinod Acharya (#2353, 64 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2353,
+  "author": "Vinod Acharya",
+  "stars": 64,
+  "url": "https://templates.macrodroid.com/view/2353"
+ },
+ "flow": {
+  "name": "Toggle Silent Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Toggle"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Toggle + 1"
+    },
+    "var": "Toggle"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Toggle",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Toggle",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

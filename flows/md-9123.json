@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Всплывающие уведомления"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by VoronenokImposterYT (#9123, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9123,
+  "author": "VoronenokImposterYT",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9123"
+ },
+ "flow": {
+  "name": "Всплывающие уведомления",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_text"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

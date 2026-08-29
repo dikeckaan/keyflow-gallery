@@ -1,0 +1,87 @@
+{
+ "title": {
+  "en": "Alert when Power is Disconnected (2)"
+ },
+ "description": {
+  "en": "Trigger: power. 9 steps. Adapted from a MacroDroid template by Salman Parkar (#100, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 100,
+  "author": "Salman Parkar",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/100"
+ },
+ "flow": {
+  "name": "Alert when Power is Disconnected (2)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "4"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "22"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Power Disconnected "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery: $battery %"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

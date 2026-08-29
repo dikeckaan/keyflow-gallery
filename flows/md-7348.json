@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Calculator"
+ },
+ "description": {
+  "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by Gustavo_56 (#7348, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7348,
+  "author": "Gustavo_56",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/7348"
+ },
+ "flow": {
+  "name": "Calculator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "conta",
+     "hint": ""
+    },
+    "var": "conta"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$conta"
+    },
+    "var": "resultado"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$conta = $resultado"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "conta"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

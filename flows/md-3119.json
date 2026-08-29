@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "Secure Phone with Proximity Sensor"
+ },
+ "description": {
+  "en": "Trigger: proximity. 6 steps. Adapted from a MacroDroid template by CRW (#3119, 14 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3119,
+  "author": "CRW",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/3119"
+ },
+ "flow": {
+  "name": "Secure Phone with Proximity Sensor",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "TimeToComplete"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "3"
+    },
+    "var": "ProxSwipeNeeded"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$ProxSwipeCount + 1"
+    },
+    "var": "ProxSwipeCount"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "ProxSwipeCount"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

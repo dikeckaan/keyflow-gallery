@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Lock screen"
+ },
+ "description": {
+  "en": "Trigger: proximity. 4 steps. Adapted from a MacroDroid template by BB¹²RISINGշx (#5530, 28 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5530,
+  "author": "BB¹²RISINGշx",
+  "stars": 28,
+  "url": "https://templates.macrodroid.com/view/5530"
+ },
+ "flow": {
+  "name": "Lock screen",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Wifi status popup"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid, network. 6 steps. Adapted from a MacroDroid template by Calle (#164, 41 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 164,
+  "author": "Calle",
+  "stars": 41,
+  "url": "https://templates.macrodroid.com/view/164"
+ },
+ "flow": {
+  "name": "Wifi status popup",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Connected to $wifi_ssid"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$wifi_ssid"
+    },
+    "var": "wifiName"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Disconnected from $wifiName"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Vilket nätverk som helst"
+   },
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

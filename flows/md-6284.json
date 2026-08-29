@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Блокировка экрана📲"
+ },
+ "description": {
+  "en": "Trigger: flip. 2 steps. Adapted from a MacroDroid template by AtomMacro (#6284, 21 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6284,
+  "author": "AtomMacro",
+  "stars": 21,
+  "url": "https://templates.macrodroid.com/view/6284"
+ },
+ "flow": {
+  "name": "Блокировка экрана📲",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

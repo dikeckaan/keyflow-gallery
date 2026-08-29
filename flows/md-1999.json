@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "notification\\уведомление"
+ },
+ "description": {
+  "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by redne (#1999, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1999,
+  "author": "redne",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/1999"
+ },
+ "flow": {
+  "name": "notification\\уведомление",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "3"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

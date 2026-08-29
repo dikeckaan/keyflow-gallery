@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Vibration_Noti"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by DSJ (#6499, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6499,
+  "author": "DSJ",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6499"
+ },
+ "flow": {
+  "name": "Vibration_Noti",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "알림사항이 있습니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

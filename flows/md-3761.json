@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "-*PreviousSong*-"
+ },
+ "description": {
+  "en": "Trigger: key. 6 steps. Adapted from a MacroDroid template by Niners2408 (#3761, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3761,
+  "author": "Niners2408",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/3761"
+ },
+ "flow": {
+  "name": "-*PreviousSong*-",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "MEDIA_PREV"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

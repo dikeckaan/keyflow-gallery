@@ -1,0 +1,111 @@
+{
+ "title": {
+  "en": "Brightness Auto Adjust"
+ },
+ "description": {
+  "en": "Trigger: screen. 13 steps. Adapted from a MacroDroid template by deepak027 (#1496, 10 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1496,
+  "author": "deepak027",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/1496"
+ },
+ "flow": {
+  "name": "Brightness Auto Adjust",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "6"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "23"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "2"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "3"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "5"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "10"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "15"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "75"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "80"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

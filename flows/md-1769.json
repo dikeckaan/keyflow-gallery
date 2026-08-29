@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Quick TD"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by vilepropa. (#1769, 0 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1769,
+  "author": "vilepropa.",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1769"
+ },
+ "flow": {
+  "name": "Quick TD",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2020"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Accounts"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tdbank"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Ватсап"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Kavutar (#12320, 12 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12320,
+  "author": "Kavutar",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/12320"
+ },
+ "flow": {
+  "name": "Ватсап",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

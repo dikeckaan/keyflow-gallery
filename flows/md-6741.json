@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Launch CX File Explorer when My Files is launched"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by SensMe.dat (#6741, 5 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6741,
+  "author": "SensMe.dat",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6741"
+ },
+ "flow": {
+  "name": "Launch CX File Explorer when My Files is launched",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.cxinventor.file.explorer"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sec.android.app.myfiles"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

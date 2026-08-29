@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "APAGAR la pantalla al voltear el celular BOCA ABAJO"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by PieroZV777 (#1989, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1989,
+  "author": "PieroZV777",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1989"
+ },
+ "flow": {
+  "name": "APAGAR la pantalla al voltear el celular BOCA ABAJO",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

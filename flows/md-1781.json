@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Mailwasher Automation"
+ },
+ "description": {
+  "en": "Trigger: interval. 5 steps. Adapted from a MacroDroid template by jer (#1781, 2 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1781,
+  "author": "jer",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1781"
+ },
+ "flow": {
+  "name": "Mailwasher Automation",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.firetrust.mwm"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "980",
+     "y": "218"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "7"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

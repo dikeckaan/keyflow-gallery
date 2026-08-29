@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "WhatsApp eliminado MSG"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by DIEGO30LUIS@ (#12210, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12210,
+  "author": "DIEGO30LUIS@",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/12210"
+ },
+ "flow": {
+  "name": "WhatsApp eliminado MSG",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "Whatsapp––$not_title––$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

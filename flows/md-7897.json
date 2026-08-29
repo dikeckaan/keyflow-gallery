@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "画面ON時-明るさ調整"
+ },
+ "description": {
+  "en": "Trigger: screen. 5 steps. Adapted from a MacroDroid template by yagi (#7897, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7897,
+  "author": "yagi",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7897"
+ },
+ "flow": {
+  "name": "画面ON時-明るさ調整",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "light"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Ativar Wi-Fi/Bluetooth 07h"
+ },
+ "description": {
+  "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by adairfolmer (#8454, 3 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8454,
+  "author": "adairfolmer",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8454"
+ },
+ "flow": {
+  "name": "Ativar Wi-Fi/Bluetooth 07h",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,93 @@
+{
+ "title": {
+  "en": "Son en journée"
+ },
+ "description": {
+  "en": "Trigger: key. 9 steps. Adapted from a MacroDroid template by Lavallee Sebastien (#7312, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7312,
+  "author": "Lavallee Sebastien",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7312"
+ },
+ "flow": {
+  "name": "Son en journée",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "8"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "21"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "9"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "17"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "85"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "83"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "7"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "86"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

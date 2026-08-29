@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "🇧🇷 Ler mensagem apagada do WhatsApp"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by Tiago M. Barreto (#8601, 98 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8601,
+  "author": "Tiago M. Barreto",
+  "stars": 98,
+  "url": "https://templates.macrodroid.com/view/8601"
+ },
+ "flow": {
+  "name": "🇧🇷 Ler mensagem apagada do WhatsApp",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

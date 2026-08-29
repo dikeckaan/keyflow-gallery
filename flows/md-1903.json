@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Start auto Spotify music Playing"
+ },
+ "description": {
+  "en": "Trigger: headset. 2 steps. Adapted from a MacroDroid template by sampra (#1903, 23 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1903,
+  "author": "sampra",
+  "stars": 23,
+  "url": "https://templates.macrodroid.com/view/1903"
+ },
+ "flow": {
+  "name": "Start auto Spotify music Playing",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

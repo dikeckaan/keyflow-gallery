@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "Lock screen V2"
+ },
+ "description": {
+  "en": "Trigger: proximity, flip. 4 steps. Adapted from a MacroDroid template by BB¹²RISINGշx (#5533, 15 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5533,
+  "author": "BB¹²RISINGշx",
+  "stars": 15,
+  "url": "https://templates.macrodroid.com/view/5533"
+ },
+ "flow": {
+  "name": "Lock screen V2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   },
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

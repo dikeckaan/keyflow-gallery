@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Açlık"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Natsutesan (#6516, 9 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6516,
+  "author": "Natsutesan",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/6516"
+ },
+ "flow": {
+  "name": "Açlık",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Reis benim karnım acıktı vallaha şuradan bir tane acılı şarj söylesene"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

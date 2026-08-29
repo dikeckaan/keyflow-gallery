@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Encender-Apagar linterna"
+ },
+ "description": {
+  "en": "Trigger: key. 1 steps. Adapted from a MacroDroid template by LuisPark (#9250, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9250,
+  "author": "LuisPark",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9250"
+ },
+ "flow": {
+  "name": "Encender-Apagar linterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Screen Off"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by Roy I. (#5050, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5050,
+  "author": "Roy I.",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5050"
+ },
+ "flow": {
+  "name": "Screen Off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

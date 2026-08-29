@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Oneplus turn on call recording"
+ },
+ "description": {
+  "en": "Trigger: boot. 2 steps. Adapted from a MacroDroid template by Alakdae (#1974, 5 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1974,
+  "author": "Alakdae",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1974"
+ },
+ "flow": {
+  "name": "Oneplus turn on call recording",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put global op_voice_recording_supported_by_mcc 1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Włączam nagrywanie rozmów"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

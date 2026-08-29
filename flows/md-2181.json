@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Smart Notification Haptics I"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by Hakdog (#2181, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2181,
+  "author": "Hakdog",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/2181"
+ },
+ "flow": {
+  "name": "Smart Notification Haptics I",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,108 @@
+{
+ "title": {
+  "en": "On /off carregamento rápido"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 13 steps. Adapted from a MacroDroid template by MLeitao (#8986, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8986,
+  "author": "MLeitao",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8986"
+ },
+ "flow": {
+  "name": "On /off carregamento rápido",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.samsung.android.lool"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Bateria"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Mais configurações de bateria"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Carregamento rápido"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$carregamento rapido",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "carregamento rapido"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

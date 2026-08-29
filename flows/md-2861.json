@@ -1,0 +1,77 @@
+{
+ "title": {
+  "en": "Spotify"
+ },
+ "description": {
+  "en": "Trigger: quick tile, headset. 7 steps. Adapted from a MacroDroid template by Niners2408 (#2861, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2861,
+  "author": "Niners2408",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2861"
+ },
+ "flow": {
+  "name": "Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Your Library"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "ShaneList2408"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   },
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Alarm Spotify ⏲️"
+ },
+ "description": {
+  "en": "Trigger: time. 5 steps. Adapted from a MacroDroid template by giovaniq03 (#6399, 11 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6399,
+  "author": "giovaniq03",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/6399"
+ },
+ "flow": {
+  "name": "Alarm Spotify ⏲️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

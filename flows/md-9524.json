@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "DL"
+ },
+ "description": {
+  "en": "Trigger: boot, app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9524, 10 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9524,
+  "author": "SuperTv",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/9524"
+ },
+ "flow": {
+  "name": "DL",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0  address D0:76:58:0A:31:3E\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.mm.droid.livetv.express"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

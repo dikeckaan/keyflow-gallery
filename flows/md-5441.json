@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "WhatsappNonContact"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 3 steps. Adapted from a MacroDroid template by divpreetkalra (#5441, 1 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5441,
+  "author": "divpreetkalra",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5441"
+ },
+ "flow": {
+  "name": "WhatsappNonContact",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "91"
+    },
+    "var": "pnum"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "pnum",
+     "hint": ""
+    },
+    "var": "pnum"
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://wa.me/$pnum"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

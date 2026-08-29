@@ -1,0 +1,220 @@
+{
+ "title": {
+  "en": "Egg inc. Time cheat"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 30 steps. Adapted from a MacroDroid template by JudgerLe (#4532, 8 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4532,
+  "author": "JudgerLe",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/4532"
+ },
+ "flow": {
+  "name": "Egg inc. Time cheat",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Day",
+     "hint": ""
+    },
+    "var": "Day"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "30"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.settings"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "450"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Allgemeine Verwaltung"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "450"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Datum und Uhrzeit"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "630"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Datum einstellen"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "360"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Nächster Monat"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "550"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "800",
+     "y": "1600"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "170"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Fertig"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.auxbrain.egginc"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1230"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "640"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "1110"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "600"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "540"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "1110"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1450"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1030",
+     "y": "220"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "520"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "COLLECT"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "380"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "450"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "500",
+     "y": "1400"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "240"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

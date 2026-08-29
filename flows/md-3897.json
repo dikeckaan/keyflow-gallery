@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "check powesource"
+ },
+ "description": {
+  "en": "Trigger: power. 8 steps. Adapted from a MacroDroid template by ROM (#3897, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3897,
+  "author": "ROM",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3897"
+ },
+ "flow": {
+  "name": "check powesource",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "dumpsys battery | grep -i \"ac\""
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Power Source",
+     "text": "$datas"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Power Source",
+     "text": "$datas"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$datas"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$datas",
+     "op": "contains",
+     "right": "AC powered: false"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "USB"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$datas",
+     "op": "contains",
+     "right": "AC powered: true"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "AC"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

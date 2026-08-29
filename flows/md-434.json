@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Reboot Recovery"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 3 steps. Adapted from a MacroDroid template by andrevip87 (#434, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 434,
+  "author": "andrevip87",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/434"
+ },
+ "flow": {
+  "name": "Reboot Recovery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "ʀᴇɪɴɪᴄɪᴀʟɪᴢᴀçãᴏ ᴅᴏ ᴅɪsᴘᴏsɪᴛɪᴠᴏ",
+     "text": "  ᴇɴᴛʀᴀʀ ᴇᴍ ᴍᴏᴅᴏ ʀᴇᴄᴏᴠᴇʀʏ ⁉⚠"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "svc power reboot recovery"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

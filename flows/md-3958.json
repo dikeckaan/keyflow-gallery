@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "COVID-19 : Healthcare workers 👏"
+ },
+ "description": {
+  "en": "Trigger: time. 2 steps. Adapted from a MacroDroid template by W!lloO (#3958, 1 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3958,
+  "author": "W!lloO",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3958"
+ },
+ "flow": {
+  "name": "COVID-19 : Healthcare workers 👏",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "COVID-19",
+     "text": "Claps for healthcare workers in 5min"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "19:55",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

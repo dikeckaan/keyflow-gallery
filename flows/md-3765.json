@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Endomondo start"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by Max96 (#3765, 0 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3765,
+  "author": "Max96",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3765"
+ },
+ "flow": {
+  "name": "Endomondo start",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.endomondo.android"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Начать тренировку"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

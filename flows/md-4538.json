@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Notificacion de carga"
+ },
+ "description": {
+  "en": "Trigger: power, power. 3 steps. Adapted from a MacroDroid template by Malgenio (#4538, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4538,
+  "author": "Malgenio",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4538"
+ },
+ "flow": {
+  "name": "Notificacion de carga",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery% Cargando"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery% Cargador Desconectado "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

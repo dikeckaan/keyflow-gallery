@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Mode Nuit"
+ },
+ "description": {
+  "en": "Trigger: time. 10 steps. Adapted from a MacroDroid template by XAndrew (#3405, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3405,
+  "author": "XAndrew",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3405"
+ },
+ "flow": {
+  "name": "Mode Nuit",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "alarms"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "20:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

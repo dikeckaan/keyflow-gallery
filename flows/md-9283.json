@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "10 Second Torch"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by WESTWAY (#9283, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9283,
+  "author": "WESTWAY",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9283"
+ },
+ "flow": {
+  "name": "10 Second Torch",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

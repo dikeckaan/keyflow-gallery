@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "multi myfpan stride"
+ },
+ "description": {
+  "en": "Trigger: boot, app foreground. 1 steps. Adapted from a MacroDroid template by multibox (#9418, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9418,
+  "author": "multibox",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9418"
+ },
+ "flow": {
+  "name": "multi myfpan stride",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0  address EC:2C:BA:C2:1E:25\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.vod.droid.hot,com.valor.mfc.droid.tvapp.generic,com.gemini.panda"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

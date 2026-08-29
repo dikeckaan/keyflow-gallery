@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Update apps from the new play store UI"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by Lawsonator (#7971, 27 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7971,
+  "author": "Lawsonator",
+  "stars": 27,
+  "url": "https://templates.macrodroid.com/view/7971"
+ },
+ "flow": {
+  "name": "Update apps from the new play store UI",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.vending"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "620",
+     "y": "110"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "My apps & games"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

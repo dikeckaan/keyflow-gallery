@@ -1,0 +1,91 @@
+{
+ "title": {
+  "en": "Skeptron"
+ },
+ "description": {
+  "en": "Trigger: notification. 10 steps. Adapted from a MacroDroid template by JC Skeptron (#9624, 3 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9624,
+  "author": "JC Skeptron",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9624"
+ },
+ "flow": {
+  "name": "Skeptron",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.facebook.orca"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Get the next one!"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "tkstudio.autoresponderforfb"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.arlosoft.macrodroid"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.facebook.mlite"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.facebook.orca|✅ Awesome. Keep it up! \n\nYou have 4.853 tasks points."
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "stop launching application"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by gur (#2032, 4 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2032,
+  "author": "gur",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2032"
+ },
+ "flow": {
+  "name": "stop launching application",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.instagram.android,com.facebook.katana,com.twitter.android,com.facebook.orca,com.whatsapp,com.opera.mini.native"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

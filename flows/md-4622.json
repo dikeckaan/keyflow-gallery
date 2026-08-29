@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "하늘이시여 앱"
+ },
+ "description": {
+  "en": "Trigger: interval. 6 steps. Adapted from a MacroDroid template by seng (#4622, 2 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4622,
+  "author": "seng",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4622"
+ },
+ "flow": {
+  "name": "하늘이시여 앱",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.soribada.android"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "540",
+     "y": "530"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "147",
+     "y": "2010"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

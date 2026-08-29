@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "YouTube açtığında Telefonu sessize al"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by viski (#5105, 2 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5105,
+  "author": "viski",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5105"
+ },
+ "flow": {
+  "name": "YouTube açtığında Telefonu sessize al",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Set duration days"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by RamonSK (#9796, 2 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9796,
+  "author": "RamonSK",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9796"
+ },
+ "flow": {
+  "name": "Set duration days",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "duration_days_anti",
+     "hint": ""
+    },
+    "var": "duration_days_anti"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "24*$duration_days_anti"
+    },
+    "var": "duration_hours_anti"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "new_duration"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

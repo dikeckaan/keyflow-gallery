@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "weather - 2"
+ },
+ "description": {
+  "en": "Trigger: time, time. 4 steps. Adapted from a MacroDroid template by deepak027 (#850, 4 stars)."
+ },
+ "tags": [
+  "weather",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 850,
+  "author": "deepak027",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/850"
+ },
+ "flow": {
+  "name": "weather - 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "30"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "7000"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Weather - 1",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "20:17",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "07:17",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

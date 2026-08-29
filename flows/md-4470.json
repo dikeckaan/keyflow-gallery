@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "YouTube  mobile data only (wifioff) 1"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by Gevin (#4470, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4470,
+  "author": "Gevin",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4470"
+ },
+ "flow": {
+  "name": "YouTube  mobile data only (wifioff) 1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.Premium.android.youtube,com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

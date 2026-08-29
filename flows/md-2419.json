@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Удобная блокировка/Convenient lock"
+ },
+ "description": {
+  "en": "Trigger: flip. 7 steps. Adapted from a MacroDroid template by Morli_k2 (#2419, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2419,
+  "author": "Morli_k2",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2419"
+ },
+ "flow": {
+  "name": "Удобная блокировка/Convenient lock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Display an bei aufklappen"
+ },
+ "description": {
+  "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by Goku (#489, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 489,
+  "author": "Goku",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/489"
+ },
+ "flow": {
+  "name": "Display an bei aufklappen",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

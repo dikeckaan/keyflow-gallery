@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "Torch 🔦 (Flip case)"
+ },
+ "description": {
+  "en": "Trigger: shake. 8 steps. Adapted from a MacroDroid template by W!lloO (#830, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 830,
+  "author": "W!lloO",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/830"
+ },
+ "flow": {
+  "name": "Torch 🔦 (Flip case)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

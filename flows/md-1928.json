@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Snoopers!"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#1928, 484 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1928,
+  "author": "Ihtsham-ulhuq",
+  "stars": 484,
+  "url": "https://templates.macrodroid.com/view/1928"
+ },
+ "flow": {
+  "name": "Snoopers!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.sec.android.app.myfiles,com.facebook.lite,com.sec.android.app.sbrowser,com.fooview.android.fooview,com.sukronmoh.bwi.getapkfile,com.instagram.android,com.ufoneselfcare,com.sec.android.gallery3d,com.sec.android.app.camera,com.google.android.youtube,com.android.settings,com.mxtech.videoplayer.ad,com.daraz.android,com.king.candycrushsaga,com.mictronicx.dawn,com.google.android.gm,com.sec.android.app.clockpackage,com.facebook.mlite,com.android.vending,com.jazz.jazzworld,com.careem.acma,com.android.mms,com.whatsapp,com.zhiliaoapp.musically"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

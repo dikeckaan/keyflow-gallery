@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "Go At Home Screen With Shaking"
+ },
+ "description": {
+  "en": "Trigger: shake. 7 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#1622, 68 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1622,
+  "author": "Ihtsham-ulhuq",
+  "stars": 68,
+  "url": "https://templates.macrodroid.com/view/1622"
+ },
+ "flow": {
+  "name": "Go At Home Screen With Shaking",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

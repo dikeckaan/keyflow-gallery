@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "ビズゴー定期再起動"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by Keeyls (#9125, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9125,
+  "author": "Keeyls",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9125"
+ },
+ "flow": {
+  "name": "ビズゴー定期再起動",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "in.bizmo.mdm.browser"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "03:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Auto play Spotify"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by sampra (#1853, 36 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1853,
+  "author": "sampra",
+  "stars": 36,
+  "url": "https://templates.macrodroid.com/view/1853"
+ },
+ "flow": {
+  "name": "Auto play Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.spotify.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

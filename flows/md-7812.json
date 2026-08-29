@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "WhatsApp"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by FebVeg (#7812, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7812,
+  "author": "FebVeg",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7812"
+ },
+ "flow": {
+  "name": "WhatsApp",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "whatsapp.txt",
+     "text": "$not_title > $not_text\n\n",
+     "mode": "append"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

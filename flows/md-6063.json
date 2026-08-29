@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Iniciar musica al conectar auriculares"
+ },
+ "description": {
+  "en": "Trigger: headset. 3 steps. Adapted from a MacroDroid template by Altito Mora (#6063, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6063,
+  "author": "Altito Mora",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6063"
+ },
+ "flow": {
+  "name": "Iniciar musica al conectar auriculares",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Iniciando reproducción"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Play music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

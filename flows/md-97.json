@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Чтобы запустить Google Music при подключении гарнитуры Bluet"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 3 steps. Adapted from a MacroDroid template by Billard (#97, 8 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 97,
+  "author": "Billard",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/97"
+ },
+ "flow": {
+  "name": "Чтобы запустить Google Music при подключении гарнитуры Bluet",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "80"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:T6"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

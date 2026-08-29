@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Блокировка экрана"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by Dzhonik (#10729, 1 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10729,
+  "author": "Dzhonik",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/10729"
+ },
+ "flow": {
+  "name": "Блокировка экрана",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

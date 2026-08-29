@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Show whatapp on pop-up"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by Qutaiba Khader (#5944, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5944,
+  "author": "Qutaiba Khader",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5944"
+ },
+ "flow": {
+  "name": "Show whatapp on pop-up",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "!=",
+     "right": "priority"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "$not_app",
+     "text": "$not_text"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_app=$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Torch - Simple"
+ },
+ "description": {
+  "en": "Trigger: key, key. 9 steps. Adapted from a MacroDroid template by bendix9009 (#6075, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6075,
+  "author": "bendix9009",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6075"
+ },
+ "flow": {
+  "name": "Torch - Simple",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "toggle "
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$toggle ",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

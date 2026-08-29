@@ -1,0 +1,33 @@
+{
+ "title": {
+  "en": "使用谷歌复制翻译"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by Honest Life (#4641, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4641,
+  "author": "Honest Life",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4641"
+ },
+ "flow": {
+  "name": "使用谷歌复制翻译",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "am start -n com.google.android.apps.translate/com.google.android.apps.translate.copydrop.CopyDropActivity"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

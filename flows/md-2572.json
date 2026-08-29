@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "FM radio with speaker"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by VencDee (#2572, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2572,
+  "author": "VencDee",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2572"
+ },
+ "flow": {
+  "name": "FM radio with speaker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Headphone switch"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.miui.fm"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

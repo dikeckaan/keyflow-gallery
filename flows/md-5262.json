@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Volume up by a shake"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by Alimrocker (#5262, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5262,
+  "author": "Alimrocker",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5262"
+ },
+ "flow": {
+  "name": "Volume up by a shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "57"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

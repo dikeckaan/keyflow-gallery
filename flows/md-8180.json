@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "家に着きました"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 1 steps. Adapted from a MacroDroid template by スライム (#8180, 11 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8180,
+  "author": "スライム",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/8180"
+ },
+ "flow": {
+  "name": "家に着きました",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Wi-Fi",
+     "text": "家に着きました"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "elecom5g-548768"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

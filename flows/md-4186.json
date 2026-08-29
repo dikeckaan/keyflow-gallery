@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Battery 3%"
+ },
+ "description": {
+  "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by Dharu (#4186, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4186,
+  "author": "Dharu",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4186"
+ },
+ "flow": {
+  "name": "Battery 3%",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "                               Battery Low $battery% 🔋",
+     "text": "ĎHÄŘŰ Phone will be Switched 📴 in a while, please close all the applications.📵"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "3"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

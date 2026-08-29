@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Сохранение Истории Сообщений"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by EXID (#10674, 12 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10674,
+  "author": "EXID",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/10674"
+ },
+ "flow": {
+  "name": "Сохранение Истории Сообщений",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_title: $not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "ir.ilmili.telegraph"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

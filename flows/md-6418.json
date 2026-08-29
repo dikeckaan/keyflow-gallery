@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "auto pandagamepad activate"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by ezychiller (#6418, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6418,
+  "author": "ezychiller",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6418"
+ },
+ "flow": {
+  "name": "auto pandagamepad activate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "sh /sdcard/.chaozhuo.gameassistant2/inject.sh"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.panda.gamepad"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "*MaxAudio*"
+ },
+ "description": {
+  "en": "Trigger: headset, quick tile. 1 steps. Adapted from a MacroDroid template by Niners2408 (#2552, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2552,
+  "author": "Niners2408",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2552"
+ },
+ "flow": {
+  "name": "*MaxAudio*",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

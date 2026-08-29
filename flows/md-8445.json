@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "App Installed info"
+ },
+ "description": {
+  "en": "Trigger: app installed. 1 steps. Adapted from a MacroDroid template by Java developer (#8445, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8445,
+  "author": "Java developer",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8445"
+ },
+ "flow": {
+  "name": "App Installed info",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "SOME PROGRAM IS INSTALLED!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

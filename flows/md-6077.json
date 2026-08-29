@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Bluetooth Headphones enable"
+ },
+ "description": {
+  "en": "Trigger: headset, bluetooth. 1 steps. Adapted from a MacroDroid template by jd011089 (#6077, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6077,
+  "author": "jd011089",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6077"
+ },
+ "flow": {
+  "name": "Bluetooth Headphones enable",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Kris’s BeatsX"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Spotify"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, app foreground. 2 steps. Adapted from a MacroDroid template by №7± (#6405, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6405,
+  "author": "№7±",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6405"
+ },
+ "flow": {
+  "name": "Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:WH-CH510"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.spotify.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

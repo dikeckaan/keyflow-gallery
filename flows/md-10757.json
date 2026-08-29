@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "Save 'now playing' pixel"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by solotoo (#10757, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10757,
+  "author": "solotoo",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/10757"
+ },
+ "flow": {
+  "name": "Save 'now playing' pixel",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$songHeard",
+     "op": "!=",
+     "right": "$not_title"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "[year][month_digit][dayofmonth]_heard.txt",
+     "text": "$hour:$minute -  $not_title\n",
+     "mode": "append"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_title"
+    },
+    "var": "songHeard"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.google.android.as"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

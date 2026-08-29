@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Song👈👉control(17/08/20)"
+ },
+ "description": {
+  "en": "Trigger: key, key. 4 steps. Adapted from a MacroDroid template by GionniweB (#5220, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5220,
+  "author": "GionniweB",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5220"
+ },
+ "flow": {
+  "name": "Song👈👉control(17/08/20)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

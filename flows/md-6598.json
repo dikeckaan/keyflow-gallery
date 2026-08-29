@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Notification Reader"
+ },
+ "description": {
+  "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by Dewayne -_- (#6598, 3 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6598,
+  "author": "Dewayne -_-",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6598"
+ },
+ "flow": {
+  "name": "Notification Reader",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_title$not_text"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_title$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

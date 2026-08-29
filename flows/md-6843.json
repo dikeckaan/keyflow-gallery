@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Speaks on disconnecting charger"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by RizwanAnsari (#6843, 13 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6843,
+  "author": "RizwanAnsari",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/6843"
+ },
+ "flow": {
+  "name": "Speaks on disconnecting charger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "CHARGER DISCONNECTED"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

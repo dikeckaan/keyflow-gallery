@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "sleep"
+ },
+ "description": {
+  "en": "Trigger: time. 5 steps. Adapted from a MacroDroid template by euclides (#3676, 0 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3676,
+  "author": "euclides",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3676"
+ },
+ "flow": {
+  "name": "sleep",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "1800"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "01:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

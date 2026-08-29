@@ -1,0 +1,186 @@
+{
+ "title": {
+  "en": "Warnet Counter Daily Reset"
+ },
+ "description": {
+  "en": "Trigger: time. 21 steps. Adapted from a MacroDroid template by Fumi (#9688, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9688,
+  "author": "Fumi",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9688"
+ },
+ "flow": {
+  "name": "Warnet Counter Daily Reset",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "1 w senin"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "3"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "2 w selasa"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "4"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "3 w rabu"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "5"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "4 w kamis"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "6"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "5 w jumat"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "7"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "6 w sabtu"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "7 w minggu"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

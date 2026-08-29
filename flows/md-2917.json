@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Headset"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 1 steps. Adapted from a MacroDroid template by Louis herke (#2917, 8 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2917,
+  "author": "Louis herke",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/2917"
+ },
+ "flow": {
+  "name": "Headset",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Sie sind mit Louis Headset verbunden"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:PowerLocus P2"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "Open Spotify"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth, bluetooth. 4 steps. Adapted from a MacroDroid template by M_M (#7289, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7289,
+  "author": "M_M",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7289"
+ },
+ "flow": {
+  "name": "Open Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "57"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "62"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "51"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Redmi AirDots_R"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Redmi AirDots_L"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Renault R-Link"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

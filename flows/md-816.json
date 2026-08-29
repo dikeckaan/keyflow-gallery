@@ -1,0 +1,93 @@
+{
+ "title": {
+  "en": "Power connected voice & disconnect voice"
+ },
+ "description": {
+  "en": "Trigger: power, power. 9 steps. Adapted from a MacroDroid template by Thepremsolanki (#816, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 816,
+  "author": "Thepremsolanki",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/816"
+ },
+ "flow": {
+  "name": "Power connected voice & disconnect voice",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Power Connected $battery %"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Power Disconnected $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

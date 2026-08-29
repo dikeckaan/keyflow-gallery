@@ -1,0 +1,109 @@
+{
+ "title": {
+  "en": "Brightness Auto Adjust"
+ },
+ "description": {
+  "en": "Trigger: screen. 13 steps. Adapted from a MacroDroid template by CCHIPSS (#2631, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2631,
+  "author": "CCHIPSS",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2631"
+ },
+ "flow": {
+  "name": "Brightness Auto Adjust",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "20"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "30"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "40"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "60"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "80"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

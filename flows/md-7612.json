@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "자동 자가진단"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by hacker J (#7612, 3 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7612,
+  "author": "hacker J",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7612"
+ },
+ "flow": {
+  "name": "자동 자가진단",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.nlog.jaga_jindan"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

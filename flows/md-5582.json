@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Volume Up button for Flashlight"
+ },
+ "description": {
+  "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by grahaminatorca (#5582, 12 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5582,
+  "author": "grahaminatorca",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/5582"
+ },
+ "flow": {
+  "name": "Volume Up button for Flashlight",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "App Usage Reminder"
+ },
+ "description": {
+  "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by Vinod Acharya (#1540, 138 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1540,
+  "author": "Vinod Acharya",
+  "stars": 138,
+  "url": "https://templates.macrodroid.com/view/1540"
+ },
+ "flow": {
+  "name": "App Usage Reminder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.vanced.android.youtube"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "                     R E M I N D E R : \n\nAPPLICATION USED FOR 30 MINUTES"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

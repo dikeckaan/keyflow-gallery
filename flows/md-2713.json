@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "サイレント モードの切り替え"
+ },
+ "description": {
+  "en": "Trigger: shake, shortcut. 6 steps. Adapted from a MacroDroid template by maeda (#2713, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2713,
+  "author": "maeda",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2713"
+ },
+ "flow": {
+  "name": "サイレント モードの切り替え",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Toggle"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Toggle + 1"
+    },
+    "var": "Toggle"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Toggle",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Toggle",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

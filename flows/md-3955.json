@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Testar Gatilho da Lanterna"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by GuiSousa135 (#3955, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3955,
+  "author": "GuiSousa135",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3955"
+ },
+ "flow": {
+  "name": "Testar Gatilho da Lanterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "C1",
+     "action": "start"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

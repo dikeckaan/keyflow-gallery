@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Unlock Counter"
+ },
+ "description": {
+  "en": "Trigger: unlocked, time. 2 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#1733, 63 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1733,
+  "author": "Ihtsham-ulhuq",
+  "stars": 63,
+  "url": "https://templates.macrodroid.com/view/1733"
+ },
+ "flow": {
+  "name": "Unlock Counter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Unlock Everyday + 1"
+    },
+    "var": "Unlock Everyday"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Unlock Everyday"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "TIME",
+    "param": "23:31",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

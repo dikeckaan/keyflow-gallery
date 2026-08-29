@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "DOCBAT. (Complemento)"
+ },
+ "description": {
+  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by Grovi (#1356, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1356,
+  "author": "Grovi",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1356"
+ },
+ "flow": {
+  "name": "DOCBAT. (Complemento)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "100"
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Bluetooth Headphones Battery Level Notifier"
+ },
+ "description": {
+  "en": "Trigger: broadcast. 5 steps. Adapted from a MacroDroid template by Vatsal (#5298, 74 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5298,
+  "author": "Vatsal",
+  "stars": 74,
+  "url": "https://templates.macrodroid.com/view/5298"
+ },
+ "flow": {
+  "name": "Bluetooth Headphones Battery Level Notifier",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "!=",
+     "right": "-1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Headphone battery is at $BTBattery"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Current Battery of your headphones is at $BTBattery"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Bluetooth Headset Battery",
+     "text": "Battery Remaining is $BTBattery %"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "android.bluetooth.device.action.BATTERY_LEVEL_CHANGED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

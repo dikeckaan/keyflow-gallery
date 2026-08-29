@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Carregador conectado"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Guui ギエルメ (#8448, 22 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8448,
+  "author": "Guui ギエルメ",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/8448"
+ },
+ "flow": {
+  "name": "Carregador conectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

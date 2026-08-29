@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "音楽再生開始時 音量調整"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 21 steps. Adapted from a MacroDroid template by クリシェ (#7926, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7926,
+  "author": "クリシェ",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7926"
+ },
+ "flow": {
+  "name": "音楽再生開始時 音量調整",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "18"
+    }
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "VOLUME_UP"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.amazon.mp3,com.spotify.music,jp.co.aniuta.android.aniutaap"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

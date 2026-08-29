@@ -1,0 +1,79 @@
+{
+ "title": {
+  "en": "Calcy+Hal+PoGo"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 8 steps. Adapted from a MacroDroid template by Shadowk1ller (#7728, 5 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7728,
+  "author": "Shadowk1ller",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/7728"
+ },
+ "flow": {
+  "name": "Calcy+Hal+PoGo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.nianticlabs.pokemongo"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "COMEÇAR AGORA"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.pokemod.hal.public"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "START SERVICE"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "tesmath.calcy"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

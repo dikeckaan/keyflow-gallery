@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Notification flash"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by TASさん[TASソフト] (#8068, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8068,
+  "author": "TASさん[TASソフト]",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8068"
+ },
+ "flow": {
+  "name": "Notification flash",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

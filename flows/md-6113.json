@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Massage security"
+ },
+ "description": {
+  "en": "Trigger: app foreground, key. 3 steps. Adapted from a MacroDroid template by apurba (#6113, 4 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6113,
+  "author": "apurba",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6113"
+ },
+ "flow": {
+  "name": "Massage security",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "welcome"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.vivo.gallery,com.android.filemanager,com.android.mms,com.truecaller"
+   },
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

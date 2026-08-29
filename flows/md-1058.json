@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Sun rise/set 🌄"
+ },
+ "description": {
+  "en": "Trigger: sun, sun. 2 steps. Adapted from a MacroDroid template by W!lloO (#1058, 6 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1058,
+  "author": "W!lloO",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/1058"
+ },
+ "flow": {
+  "name": "Sun rise/set 🌄",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "🌅",
+     "text": "Sunrise"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "🌇",
+     "text": "Sunset"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SUN",
+    "param": "sunrise"
+   },
+   {
+    "type": "SUN",
+    "param": "sunset"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

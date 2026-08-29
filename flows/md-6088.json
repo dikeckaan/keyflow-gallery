@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Shake for Flashlight / Camera"
+ },
+ "description": {
+  "en": "Trigger: shake. 9 steps. Adapted from a MacroDroid template by Noah Kriagl (#6088, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6088,
+  "author": "Noah Kriagl",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/6088"
+ },
+ "flow": {
+  "name": "Shake for Flashlight / Camera",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.GoogleCamera"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

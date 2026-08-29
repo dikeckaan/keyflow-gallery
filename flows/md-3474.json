@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Wifi activado alertar"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by Pedritochi (#3474, 14 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3474,
+  "author": "Pedritochi",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/3474"
+ },
+ "flow": {
+  "name": "Wifi activado alertar",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Cualquier red"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "100% Notice"
+ },
+ "description": {
+  "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by Letrixix (#7270, 14 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7270,
+  "author": "Letrixix",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/7270"
+ },
+ "flow": {
+  "name": "100% Notice",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Puoi scollegare il telefono, la batteria è al $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "100"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

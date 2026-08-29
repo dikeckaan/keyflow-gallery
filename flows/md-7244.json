@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "The Equestrian Calendar"
+ },
+ "description": {
+  "en": "Trigger: boot, time, time, time, time. 3 steps. Adapted from a MacroDroid template by SensMe.dat (#7244, 0 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7244,
+  "author": "SensMe.dat",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7244"
+ },
+ "flow": {
+  "name": "The Equestrian Calendar",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "The Equestrian Calendar",
+     "text": "Feb 1 - Rainbow Dashs birthday"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "The Equestrian Calendar",
+     "text": "May 3 - Pinkie Pies birthday"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "The Equestrian Calendar",
+     "text": "Oct 25 - Muffins birthday"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "06:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "12:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "18:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

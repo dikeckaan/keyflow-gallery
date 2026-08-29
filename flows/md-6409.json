@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Garder l'écran éveillé"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 6 steps. Adapted from a MacroDroid template by 3MMA (#6409, 11 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6409,
+  "author": "3MMA",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/6409"
+ },
+ "flow": {
+  "name": "Garder l'écran éveillé",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "80"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:SEAT BT 9645"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

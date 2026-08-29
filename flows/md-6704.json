@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Mute volume when headphones disconnected"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, headset. 2 steps. Adapted from a MacroDroid template by SensMe.dat (#6704, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6704,
+  "author": "SensMe.dat",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6704"
+ },
+ "flow": {
+  "name": "Mute volume when headphones disconnected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Any Device"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "Flashlight"
+ },
+ "description": {
+  "en": "Trigger: shake. 6 steps. Adapted from a MacroDroid template by unterflieger (#5029, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5029,
+  "author": "unterflieger",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5029"
+ },
+ "flow": {
+  "name": "Flashlight",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$schüttel + 1"
+    },
+    "var": "schüttel"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "schüttel"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

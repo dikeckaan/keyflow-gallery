@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Заряд -"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Алексей1890 (#9558, 13 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9558,
+  "author": "Алексей1890",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/9558"
+ },
+ "flow": {
+  "name": "Заряд -",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Сука, верни провод на место"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

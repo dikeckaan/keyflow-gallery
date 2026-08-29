@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Change Unlocked"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by ACmega (#6082, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6082,
+  "author": "ACmega",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6082"
+ },
+ "flow": {
+  "name": "Change Unlocked",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Unlockable"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "7050"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Unlockable"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

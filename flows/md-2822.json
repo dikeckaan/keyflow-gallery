@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Sallayarak feneri aç"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Tugayoz (#2822, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2822,
+  "author": "Tugayoz",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2822"
+ },
+ "flow": {
+  "name": "Sallayarak feneri aç",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

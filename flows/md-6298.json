@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "При понижении батареи до 30% произносится текст."
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by AtomMacro (#6298, 39 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6298,
+  "author": "AtomMacro",
+  "stars": 39,
+  "url": "https://templates.macrodroid.com/view/6298"
+ },
+ "flow": {
+  "name": "При понижении батареи до 30% произносится текст.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Я кушать хочу."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

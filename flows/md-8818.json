@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Odeon atv"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by multibox (#8818, 2 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8818,
+  "author": "multibox",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8818"
+ },
+ "flow": {
+  "name": "Odeon atv",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0  address EC:2c:BA:31:21:e1\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tv.odeon"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

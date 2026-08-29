@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "📳 de la linterna"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by liftfish75 (#6453, 13 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6453,
+  "author": "liftfish75",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/6453"
+ },
+ "flow": {
+  "name": "📳 de la linterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

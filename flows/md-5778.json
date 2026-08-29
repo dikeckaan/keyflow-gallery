@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Cierra WhatsApp"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by Hendrix2209 (#5778, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5778,
+  "author": "Hendrix2209",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5778"
+ },
+ "flow": {
+  "name": "Cierra WhatsApp",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "System Error"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

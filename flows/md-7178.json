@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Starting Vtube"
+ },
+ "description": {
+  "en": "Trigger: time. 2 steps. Adapted from a MacroDroid template by Nur Ikhsan (#7178, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7178,
+  "author": "Nur Ikhsan",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7178"
+ },
+ "flow": {
+  "name": "Starting Vtube",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Vtube Ads",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Vtube Daily",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

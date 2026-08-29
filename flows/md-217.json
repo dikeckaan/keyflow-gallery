@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "Nav example - google maps"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by HSVBamafan (#217, 16 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 217,
+  "author": "HSVBamafan",
+  "stars": 16,
+  "url": "https://templates.macrodroid.com/view/217"
+ },
+ "flow": {
+  "name": "Nav example - google maps",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "google.navigation:q=1600 Pennsylvania Avenue NW, Washington, DC"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

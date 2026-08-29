@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Popup and message upon install of app"
+ },
+ "description": {
+  "en": "Trigger: app installed. 3 steps. Adapted from a MacroDroid template by youtubegamer929 (#3841, 3 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3841,
+  "author": "youtubegamer929",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3841"
+ },
+ "flow": {
+  "name": "Popup and message upon install of app",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Application has been installed"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "App",
+     "text": "Application has been installed"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

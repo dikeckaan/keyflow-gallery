@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "ClearDefaultPhone 2"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 7 steps. Adapted from a MacroDroid template by dkeer (#8569, 0 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8569,
+  "author": "dkeer",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8569"
+ },
+ "flow": {
+  "name": "ClearDefaultPhone 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Phone"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "CLEAR"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Advanced"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "defaults"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "app.defaultappmanager.pro"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

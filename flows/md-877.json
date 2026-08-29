@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "ВстряWi-Fi часть 2"
+ },
+ "description": {
+  "en": "Trigger: shake. 4 steps. Adapted from a MacroDroid template by Őľęğôņïķ  (#877, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 877,
+  "author": "Őľęğôņïķ ",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/877"
+ },
+ "flow": {
+  "name": "ВстряWi-Fi часть 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

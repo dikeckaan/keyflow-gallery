@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "Фонарик"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by ARCHOS31 (#7330, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7330,
+  "author": "ARCHOS31",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7330"
+ },
+ "flow": {
+  "name": "Фонарик",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

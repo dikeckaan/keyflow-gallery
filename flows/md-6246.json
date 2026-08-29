@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "Send Message To Any WhatsApp No.  Without saving It"
+ },
+ "description": {
+  "en": "Trigger: manual. 5 steps. Adapted from a MacroDroid template by nived.001 (#6246, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6246,
+  "author": "nived.001",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/6246"
+ },
+ "flow": {
+  "name": "Send Message To Any WhatsApp No.  Without saving It",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "NumberCode",
+     "hint": ""
+    },
+    "var": "NumberCode"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Number",
+     "hint": ""
+    },
+    "var": "Number"
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "wa.me/$NumberCode$Number"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Number"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "NumberCode"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

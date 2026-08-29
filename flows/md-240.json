@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "Notific"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 4 steps. Adapted from a MacroDroid template by andrevip87 (#240, 8 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 240,
+  "author": "andrevip87",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/240"
+ },
+ "flow": {
+  "name": "Notific",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Notific",
+     "hint": ""
+    },
+    "var": "Notific"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "🇱​🇪​🇲​🇧​🇷​🇪​🇹​🇪​",
+     "text": "$Notific"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Notific"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

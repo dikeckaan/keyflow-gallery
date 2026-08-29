@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "low-battery at 15%"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Muntakim23 (#6268, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6268,
+  "author": "Muntakim23",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6268"
+ },
+ "flow": {
+  "name": "low-battery at 15%",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

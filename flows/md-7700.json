@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Audible"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 6 steps. Adapted from a MacroDroid template by GabeNewell (#7700, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7700,
+  "author": "GabeNewell",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/7700"
+ },
+ "flow": {
+  "name": "Audible",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.audible.application"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "8000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Play button"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Raycon E55 Earbuds"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

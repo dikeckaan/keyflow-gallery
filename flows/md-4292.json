@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "email notification for specific sender"
+ },
+ "description": {
+  "en": "Trigger: notification. 6 steps. Adapted from a MacroDroid template by salaros (#4292, 9 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4292,
+  "author": "salaros",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/4292"
+ },
+ "flow": {
+  "name": "email notification for specific sender",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Work",
+     "text": "Email from work"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Do not disturb"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.my.mail|any sender"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

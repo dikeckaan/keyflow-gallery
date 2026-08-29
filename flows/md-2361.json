@@ -1,0 +1,88 @@
+{
+ "title": {
+  "en": "Cargador Conectado"
+ },
+ "description": {
+  "en": "Trigger: power. 10 steps. Adapted from a MacroDroid template by Arthur97 (#2361, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2361,
+  "author": "Arthur97",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2361"
+ },
+ "flow": {
+  "name": "Cargador Conectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "7"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "53"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Conectado"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery_temp centígrados"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Conectado "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$battery_temp centígrados de temperatura de batería "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

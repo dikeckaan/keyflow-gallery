@@ -1,0 +1,157 @@
+{
+ "title": {
+  "en": "Wibox Apertura"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 21 steps. Adapted from a MacroDroid template by MorGotH (#7423, 1 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7423,
+  "author": "MorGotH",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7423"
+ },
+ "flow": {
+  "name": "Wibox Apertura",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.fermax.wibox"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Portero"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "132",
+     "y": "1706"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "579",
+     "y": "1948"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "875",
+     "y": "1706"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "539",
+     "y": "1706"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

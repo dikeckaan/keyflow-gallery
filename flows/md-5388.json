@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Mi Fit auto run"
+ },
+ "description": {
+  "en": "Trigger: boot. 1 steps. Adapted from a MacroDroid template by Ermindo (#5388, 0 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5388,
+  "author": "Ermindo",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5388"
+ },
+ "flow": {
+  "name": "Mi Fit auto run",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.xiaomi.hm.health"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

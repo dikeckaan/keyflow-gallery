@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Falar horas"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by Wenderson Paz (#6267, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6267,
+  "author": "Wenderson Paz",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6267"
+ },
+ "flow": {
+  "name": "Falar horas",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "são $hour horas e $minute minutos"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

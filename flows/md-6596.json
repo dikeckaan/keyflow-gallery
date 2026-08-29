@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Sreen always on"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 3 steps. Adapted from a MacroDroid template by Vince77 (#6596, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6596,
+  "author": "Vince77",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6596"
+ },
+ "flow": {
+  "name": "Sreen always on",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Screen always on. Battery $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Important Note Before Opening An App"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#6070, 10 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6070,
+  "author": "Ihtsham-ulhuq",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/6070"
+ },
+ "flow": {
+  "name": "Important Note Before Opening An App",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Important Note",
+     "text": "Write Note Here!"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Important Note",
+     "text": "Write Note Here!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

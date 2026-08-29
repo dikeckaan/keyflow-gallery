@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "APAGAR pantalla con el [VOLUMEN - ] + [SENSOR CERCA]"
+ },
+ "description": {
+  "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by PieroZV777 (#1990, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1990,
+  "author": "PieroZV777",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1990"
+ },
+ "flow": {
+  "name": "APAGAR pantalla con el [VOLUMEN - ] + [SENSOR CERCA]",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

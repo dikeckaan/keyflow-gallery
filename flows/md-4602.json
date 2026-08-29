@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Дневной режим"
+ },
+ "description": {
+  "en": "Trigger: manual. 7 steps. Adapted from a MacroDroid template by Langsuir (#4602, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4602,
+  "author": "Langsuir",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4602"
+ },
+ "flow": {
+  "name": "Дневной режим",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "20"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "50"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Дневной режим вкл"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

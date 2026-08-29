@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "🟧 𝗫𝗜𝗔𝗢𝗠𝗜 Remove battery warning"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, power. 1 steps. Adapted from a MacroDroid template by - C - (#7741, 14 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7741,
+  "author": "- C -",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/7741"
+ },
+ "flow": {
+  "name": "🟧 𝗫𝗜𝗔𝗢𝗠𝗜 Remove battery warning",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Nicht jetzt"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "19"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "9"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Auto watch later"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Secret (#3397, 11 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3397,
+  "author": "Secret",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/3397"
+ },
+ "flow": {
+  "name": "Auto watch later",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATIONS"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "WATCH LATER"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.google.android.youtube|WATCH LATER"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

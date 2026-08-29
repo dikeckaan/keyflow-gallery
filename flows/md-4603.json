@@ -1,0 +1,70 @@
+{
+ "title": {
+  "en": "Ночной режим"
+ },
+ "description": {
+  "en": "Trigger: manual. 7 steps. Adapted from a MacroDroid template by Langsuir (#4603, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4603,
+  "author": "Langsuir",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4603"
+ },
+ "flow": {
+  "name": "Ночной режим",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Ночной режим вкл"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

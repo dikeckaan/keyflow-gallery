@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Alternar Estado da Lanterna"
+ },
+ "description": {
+  "en": "Trigger: headset. 4 steps. Adapted from a MacroDroid template by GuiSousa135 (#3954, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3954,
+  "author": "GuiSousa135",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3954"
+ },
+ "flow": {
+  "name": "Alternar Estado da Lanterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_STOPWATCH",
+    "params": {
+     "name": "C1"
+    },
+    "var": "sw"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$sw",
+     "op": "<",
+     "right": "3"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "C1",
+     "action": "stop"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

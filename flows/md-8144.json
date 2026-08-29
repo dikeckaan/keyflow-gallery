@@ -1,0 +1,151 @@
+{
+ "title": {
+  "en": "(OUTDATED) Sleep Timer"
+ },
+ "description": {
+  "en": "Trigger: manual. 20 steps. Adapted from a MacroDroid template by NP-chaonay (#8144, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8144,
+  "author": "NP-chaonay",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8144"
+ },
+ "flow": {
+  "name": "(OUTDATED) Sleep Timer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "InitVol"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "Vol"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "($MinDuration/$InitVol)*60"
+    },
+    "var": "EveryDuration"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$FadingOut",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "100"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Vol - 1"
+    },
+    "var": "Vol"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "($MinDuration)*60"
+    },
+    "var": "EveryDuration"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "SleepTimer",
+     "text": "The music is playing, even the SleepTimer has stopped. Please investigate."
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

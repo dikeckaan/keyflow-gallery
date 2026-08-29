@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Motion Detection Alarm"
+ },
+ "description": {
+  "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by sidhantverma (#11616, 11 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11616,
+  "author": "sidhantverma",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/11616"
+ },
+ "flow": {
+  "name": "Motion Detection Alarm",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "20"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.tplink.iot|Motion Detected"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

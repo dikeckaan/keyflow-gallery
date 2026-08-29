@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "Display Awake"
+ },
+ "description": {
+  "en": "Trigger: manual. 6 steps. Adapted from a MacroDroid template by Manikandan Selva (#8469, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8469,
+  "author": "Manikandan Selva",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8469"
+ },
+ "flow": {
+  "name": "Display Awake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Action ",
+     "text": "Display Awake ?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Download Mode On"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Download Mode Off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

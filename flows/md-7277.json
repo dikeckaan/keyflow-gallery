@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Say Battery"
+ },
+ "description": {
+  "en": "Trigger: power, power. 2 steps. Adapted from a MacroDroid template by Letrixix (#7277, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7277,
+  "author": "Letrixix",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/7277"
+ },
+ "flow": {
+  "name": "Say Battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "La carica è al $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

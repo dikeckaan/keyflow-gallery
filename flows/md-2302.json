@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "FaceboOk MessEnger Text to Speech!"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by BGP (#2302, 19 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2302,
+  "author": "BGP",
+  "stars": 19,
+  "url": "https://templates.macrodroid.com/view/2302"
+ },
+ "flow": {
+  "name": "FaceboOk MessEnger Text to Speech!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "120"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.facebook.orca"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

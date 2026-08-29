@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Security info lock-ed"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by Artiom  (#1406, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1406,
+  "author": "Artiom ",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1406"
+ },
+ "flow": {
+  "name": "Security info lock-ed",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "security (locked)",
+     "text": "ваша устроиство успешно разблокировна"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,96 @@
+{
+ "title": {
+  "en": "WhatsApp Web Shortcut"
+ },
+ "description": {
+  "en": "Trigger: quick tile, quick tile. 11 steps. Adapted from a MacroDroid template by paprika (#821, 3 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 821,
+  "author": "paprika",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/821"
+ },
+ "flow": {
+  "name": "WhatsApp Web Shortcut",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "550"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Diğer seçenekler"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "350"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "WhatsApp Web"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Tüm cihazlardan çık"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "çıkış"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   },
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "AppSales : Free apps 👜"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by W!lloO (#591, 47 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 591,
+  "author": "W!lloO",
+  "stars": 47,
+  "url": "https://templates.macrodroid.com/view/591"
+ },
+ "flow": {
+  "name": "AppSales : Free apps 👜",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Now free"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "net.tsapps.appsales"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

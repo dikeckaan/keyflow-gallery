@@ -1,0 +1,94 @@
+{
+ "title": {
+  "en": "MM-HUD"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 10 steps. Adapted from a MacroDroid template by MacroManiac (#4274, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4274,
+  "author": "MacroManiac",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4274"
+ },
+ "flow": {
+  "name": "MM-HUD",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$MM_HUD_SHOW",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "MM_HUD_SHOW"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "MM_HUD_SHOW"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "5"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "($battery_temp*(9/5))+32"
+    },
+    "var": "MM_HUDI_BATTERY"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "BATTERY HUD:\n$battery_tempC / $MM_HUDI_BATTERYF @ $battery%"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

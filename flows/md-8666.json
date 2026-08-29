@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Odio on"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by multibox (#8666, 0 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8666,
+  "author": "multibox",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8666"
+ },
+ "flow": {
+  "name": "Odio on",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0  address EC:2c:BA:31:21:e1\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tv.odeon"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Evitar a tela acessa no bolso V1.0"
+ },
+ "description": {
+  "en": "Trigger: screen. 6 steps. Adapted from a MacroDroid template by elieston (#198, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 198,
+  "author": "elieston",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/198"
+ },
+ "flow": {
+  "name": "Evitar a tela acessa no bolso V1.0",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

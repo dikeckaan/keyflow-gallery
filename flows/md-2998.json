@@ -1,0 +1,86 @@
+{
+ "title": {
+  "en": "Huawei Freebuds 3"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 10 steps. Adapted from a MacroDroid template by Romanglem (#2998, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2998,
+  "author": "Romanglem",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2998"
+ },
+ "flow": {
+  "name": "Huawei Freebuds 3",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.huaweioverseas.smarthome"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1110"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "155",
+     "y": "624"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "80"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:FreeBuds 3"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Leggi messaggio"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by Nan (#421, 153 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 421,
+  "author": "Nan",
+  "stars": 153,
+  "url": "https://templates.macrodroid.com/view/421"
+ },
+ "flow": {
+  "name": "Leggi messaggio",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_title$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

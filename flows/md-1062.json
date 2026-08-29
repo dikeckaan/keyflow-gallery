@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "Strava track start"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 8 steps. Adapted from a MacroDroid template by sachin8 (#1062, 5 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1062,
+  "author": "sachin8",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1062"
+ },
+ "flow": {
+  "name": "Strava track start",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.strava"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Record Activity"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Record Activity"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "START"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

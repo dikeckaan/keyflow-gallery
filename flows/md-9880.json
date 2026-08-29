@@ -1,0 +1,124 @@
+{
+ "title": {
+  "en": "☑️Выбери значок MacroDroid☑️ v2"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 13 steps. Adapted from a MacroDroid template by NikWonder (#9880, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9880,
+  "author": "NikWonder",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9880"
+ },
+ "flow": {
+  "name": "☑️Выбери значок MacroDroid☑️ v2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "MacroDroid иконка",
+     "text": "Оригинальная MacroDroid иконка"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "MacroDroid иконка",
+     "text": "Микрофон иконка"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "MacroDroid иконка",
+     "text": "Иконка медиа-кнопки"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "MacroDroid иконка",
+     "text": "Пустая иконка"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Скоро будет больше иконок!"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

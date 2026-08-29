@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Volume diminui sozinho em certos aplicativos"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by Larii (#3263, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3263,
+  "author": "Larii",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3263"
+ },
+ "flow": {
+  "name": "Volume diminui sozinho em certos aplicativos",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "35"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "net.appcake,com.facebook.katana,com.instagram.android,com.android.chrome"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

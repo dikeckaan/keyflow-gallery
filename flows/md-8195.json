@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Fast Charging (Macrodroid triggering) Checking and Auto-Warn"
+ },
+ "description": {
+  "en": "Trigger: power. 5 steps. Adapted from a MacroDroid template by NP-chaonay (#8195, 22 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8195,
+  "author": "NP-chaonay",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/8195"
+ },
+ "flow": {
+  "name": "Fast Charging (Macrodroid triggering) Checking and Auto-Warn",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Battery Care",
+     "text": "The device in fast charging state. This affect long-term battery health."
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Battery Care",
+     "text": "The device is not in fast charging state."
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

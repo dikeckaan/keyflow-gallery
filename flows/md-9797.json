@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Set duration hours"
+ },
+ "description": {
+  "en": "Trigger: manual. 2 steps. Adapted from a MacroDroid template by RamonSK (#9797, 2 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9797,
+  "author": "RamonSK",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9797"
+ },
+ "flow": {
+  "name": "Set duration hours",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "duration_hours_anti",
+     "hint": ""
+    },
+    "var": "duration_hours_anti"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "new_duration"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

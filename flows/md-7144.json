@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Laderückmeldung"
+ },
+ "description": {
+  "en": "Trigger: power. 10 steps. Adapted from a MacroDroid template by droidboy (#7144, 1 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7144,
+  "author": "droidboy",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7144"
+ },
+ "flow": {
+  "name": "Laderückmeldung",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "70"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Danke, ich war schon am verhungern. "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Wurde auch Zeit, hab vielen Dank."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Danke, ich bin ganz schön geschlaucht."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Danke, die Ruhe wird mir gut tun "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Super, nur ein kleines Nickerchen, dann bin ich wieder fit."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Okay, lass mich eben verschnaufen."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Ein kleiner Snack und ich bin wieder voll da."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Nicht der Rede wert, aber ich esse kurz was."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

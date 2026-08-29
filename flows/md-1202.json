@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Timeout-15sec"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 2 steps. Adapted from a MacroDroid template by Mary To (#1202, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1202,
+  "author": "Mary To",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1202"
+ },
+ "flow": {
+  "name": "Timeout-15sec",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "15"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Timeout 15sec"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

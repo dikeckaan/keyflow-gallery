@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Flash"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Benoit (#555, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 555,
+  "author": "Benoit",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/555"
+ },
+ "flow": {
+  "name": "Flash",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Confirmer la suite ",
+     "text": "Flash ? "
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Dingless screen off"
+ },
+ "description": {
+  "en": "Trigger: screen. 3 steps. Adapted from a MacroDroid template by aygross (#182, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 182,
+  "author": "aygross",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/182"
+ },
+ "flow": {
+  "name": "Dingless screen off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

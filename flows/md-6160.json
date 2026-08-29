@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "K-Intelligence sleep Clock"
+ },
+ "description": {
+  "en": "Trigger: interval. 5 steps. Adapted from a MacroDroid template by CherryJus (#6160, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6160,
+  "author": "CherryJus",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6160"
+ },
+ "flow": {
+  "name": "K-Intelligence sleep Clock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "《$hour:$minute》장비를 정지합니다."
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

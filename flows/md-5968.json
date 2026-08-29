@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Data on/off trigger"
+ },
+ "description": {
+  "en": "Trigger: interval, interval. 1 steps. Adapted from a MacroDroid template by Serino (#5968, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5968,
+  "author": "Serino",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/5968"
+ },
+ "flow": {
+  "name": "Data on/off trigger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Enabled"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   },
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

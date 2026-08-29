@@ -1,0 +1,124 @@
+{
+ "title": {
+  "en": "Pause Bluetooth Car Autoplay"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 16 steps. Adapted from a MacroDroid template by Layler123  (#668, 6 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 668,
+  "author": "Layler123 ",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/668"
+ },
+ "flow": {
+  "name": "Pause Bluetooth Car Autoplay",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "15"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "VOLUME_DOWN"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.maxmpz.audioplayer"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "15"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:HandsFreeLink R"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Battery level speaker"
+ },
+ "description": {
+  "en": "Trigger: battery below. 4 steps. Adapted from a MacroDroid template by Lekisi (#6835, 3 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6835,
+  "author": "Lekisi",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6835"
+ },
+ "flow": {
+  "name": "Battery level speaker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$battery percentage"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

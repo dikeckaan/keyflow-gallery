@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Block WhatsApp"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by DRAGO gamer (#6412, 2 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6412,
+  "author": "DRAGO gamer",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6412"
+ },
+ "flow": {
+  "name": "Block WhatsApp",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

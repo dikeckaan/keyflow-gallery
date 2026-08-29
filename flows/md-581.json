@@ -1,0 +1,33 @@
+{
+ "title": {
+  "en": "Facebook Messenger Dark Mode"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by vampirakos (#581, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 581,
+  "author": "vampirakos",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/581"
+ },
+ "flow": {
+  "name": "Facebook Messenger Dark Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "am start -n \"com.facebook.orca/com.facebook.abtest.gkprefs.GkSettingsListActivity\""
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "(OUTDATED) Fast Charging Warning"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by NP-chaonay (#8193, 7 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8193,
+  "author": "NP-chaonay",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/8193"
+ },
+ "flow": {
+  "name": "(OUTDATED) Fast Charging Warning",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Battery Care",
+     "text": "The device in fast charging mode. This affect long-term battery health."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

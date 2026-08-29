@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "change wifi state with different application"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by zeeshanmehdi (#6153, 3 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6153,
+  "author": "zeeshanmehdi",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6153"
+ },
+ "flow": {
+  "name": "change wifi state with different application",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_CONNECT",
+    "params": {
+     "ssid": "JioFi3",
+     "password": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.chess,com.masomo.headball2,com.ludo.king,com.innersloth.spacemafia,com.miniclip.eightballpool,com.jio.media.ondemand,com.activision.callofduty.shooter,se.itatake.gumslinger,com.blacklight.callbreak,com.supercell.clashroyale,com.miniclip.carrom,com.miniclip.minifootball"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

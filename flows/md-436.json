@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Ses aça uzun bas-sonraki parçaya geç."
+ },
+ "description": {
+  "en": "Trigger: key. 1 steps. Adapted from a MacroDroid template by swxtr (#436, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 436,
+  "author": "swxtr",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/436"
+ },
+ "flow": {
+  "name": "Ses aça uzun bas-sonraki parçaya geç.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

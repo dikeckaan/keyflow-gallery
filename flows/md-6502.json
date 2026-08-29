@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "KakaoTalk-Noti"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by DSJ (#6502, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6502,
+  "author": "DSJ",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6502"
+ },
+ "flow": {
+  "name": "KakaoTalk-Noti",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "카톡,메세지가 도착하였습니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.project.jjan.pushdelivery"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

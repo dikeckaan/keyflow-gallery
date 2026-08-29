@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Şarj bağlantısı bildirimi"
+ },
+ "description": {
+  "en": "Trigger: power, power. 7 steps. Adapted from a MacroDroid template by berkaycnty (#4892, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4892,
+  "author": "berkaycnty",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4892"
+ },
+ "flow": {
+  "name": "Şarj bağlantısı bildirimi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "⚠️ŞARJ ÇIKARTILDI⚠️\n              PİL: %$battery"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "⚡⚡HIZLI ŞARJ BAĞLANDI⚡⚡\n                      PİL: %$battery"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

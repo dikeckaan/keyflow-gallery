@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "battery charge"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by poory (#9739, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9739,
+  "author": "poory",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9739"
+ },
+ "flow": {
+  "name": "battery charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charge disconnected "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

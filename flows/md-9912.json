@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "battery save cpu [ROOT]"
+ },
+ "description": {
+  "en": "Trigger: interval. 1 steps. Adapted from a MacroDroid template by Paradexed (#9912, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9912,
+  "author": "Paradexed",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9912"
+ },
+ "flow": {
+  "name": "battery save cpu [ROOT]",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "chmod +rwx /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor\necho powersave > /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor\nchmod +rwx /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor\necho schedutil > /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor\ncat /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor\nchmod +rwx /sys/kernel/gpu/gpu_governor\necho powersave > /sys/kernel/gpu/gpu_governor\ncat /sys/kernel/gpu/gpu_governor"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

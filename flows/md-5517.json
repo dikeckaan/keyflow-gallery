@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "NoADs"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by Mathmania (#5517, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5517,
+  "author": "Mathmania",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5517"
+ },
+ "flow": {
+  "name": "NoADs",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.android.vending,com.sec.android.app.sbrowser"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

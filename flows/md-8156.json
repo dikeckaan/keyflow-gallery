@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Разряд"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Zubr68 (#8156, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8156,
+  "author": "Zubr68",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8156"
+ },
+ "flow": {
+  "name": "Разряд",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Слав,ну ты чего?Забыл про меня? мне пипец заряда почти нет"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "21"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

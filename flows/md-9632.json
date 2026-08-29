@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Flashlight Toggle v.1.0"
+ },
+ "description": {
+  "en": "Trigger: key. 6 steps. Adapted from a MacroDroid template by BlasterWz (#9632, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9632,
+  "author": "BlasterWz",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9632"
+ },
+ "flow": {
+  "name": "Flashlight Toggle v.1.0",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Flash Off"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Flash On"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,88 @@
+{
+ "title": {
+  "en": "Sound when you enter"
+ },
+ "description": {
+  "en": "Trigger: screen. 9 steps. Adapted from a MacroDroid template by alvarotek (#188, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 188,
+  "author": "alvarotek",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/188"
+ },
+ "flow": {
+  "name": "Sound when you enter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "front"
+    },
+    "var": "photo"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "entrada"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "enter"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

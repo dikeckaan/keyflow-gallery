@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Headphones volume down"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by moronvv (#8664, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8664,
+  "author": "moronvv",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8664"
+ },
+ "flow": {
+  "name": "Headphones volume down",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "25"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

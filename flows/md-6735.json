@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Disable silent mode"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by SensMe.dat (#6735, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6735,
+  "author": "SensMe.dat",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6735"
+ },
+ "flow": {
+  "name": "Disable silent mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "60"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "60"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Any Network"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

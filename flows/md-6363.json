@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Translate"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 3 steps. Adapted from a MacroDroid template by wajdi Snoussi (#6363, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6363,
+  "author": "wajdi Snoussi",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6363"
+ },
+ "flow": {
+  "name": "Translate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "cherche",
+     "hint": ""
+    },
+    "var": "cherche"
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://context.reverso.net/traduction/anglais-francais/$cherche"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "cherche"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

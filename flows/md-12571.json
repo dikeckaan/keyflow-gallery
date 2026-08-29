@@ -1,0 +1,171 @@
+{
+ "title": {
+  "en": "Dating portal finder"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 16 steps. Adapted from a MacroDroid template by YTDaniel (#12571, 2 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12571,
+  "author": "YTDaniel",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/12571"
+ },
+ "flow": {
+  "name": "Dating portal finder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Alters Überprüfung",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Guard",
+     "text": "Du bist leider noch zu jung komme mit 18 wieder"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Alter",
+     "hint": ""
+    },
+    "var": "Alter"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Alter",
+     "op": "<",
+     "right": "18"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Alters Überprüfung"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Dating App",
+     "text": "Du bist leider noch zu jung "
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Alter",
+     "op": ">",
+     "right": "17"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Menü",
+     "hint": ""
+    },
+    "var": "Menü"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Menü",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwjStdjSkuH3AhXC61EKHfBNDF4YABACGgJ3cw&ae=2&ohost=www.google.com&cid=CAESbOD2LUdteApAEcB0IVhcRMP-n4HBJklVYI1E49VfBDupIpyHqhekDx-EwntiYzJQLt31boT4LItENWejTeVyir190p8YtCs9XbczdLMHlfHdoxMeuyOVIjVr4U_AzuADKpqAQUbLwKR789XHWA&sig=AOD64_3FQnsOKWpMGu_OoeXF3ojyYLzYoA&q&adurl&ved=2ahUKEwiB4M7SkuH3AhXNSfEDHXBNBYsQ0Qx6BAgFEAE"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Alter",
+     "op": ">",
+     "right": "49"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "ü 50",
+     "hint": ""
+    },
+    "var": "ü 50"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ü 50",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "http://clickserve.dartsearch.net/link/click?&ds_a_cid=229000314&ds_a_caid=2038045808&ds_a_agid=72730419355&ds_a_fiid=&ds_a_lid=kwd-301988759257&&ds_e_adid=508470434355&ds_e_matchtype=search&ds_e_device=m&ds_e_network=g&&ds_url_v=2&ds_dest_url=https://mt.k.keyade.com/mck/1/?kaPt=google&kaTckM=p&kaPcId=68454&kaTckId=508470434355&kaTgtId=kwd-301988759257&kaAcId=514&kaCpnId=&kaCpnPtId=2038045808&kaAdgPtId=72730419355&kaNtw=search&kaKwd=zweisam&kaDmn=&kaTgt=&kaNtw2=g&kaMtTp=e&kaAdPos=&kaDev=m&kaFiId=&kaGp=9044285&kaGi=&kaRdt=https://www.zweisam.de/unlogged/landing/bn%3Fmtcmk%253D912659%2526gclid%253D"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

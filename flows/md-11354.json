@@ -1,0 +1,90 @@
+{
+ "title": {
+  "en": "Clipboard Security (override)"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 9 steps. Adapted from a MacroDroid template by Godzy (#11354, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11354,
+  "author": "Godzy",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/11354"
+ },
+ "flow": {
+  "name": "Clipboard Security (override)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Clipboard cleaning started..."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2300"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "empty"
+    },
+    "var": "cbEmptyMsg"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "100"
+    },
+    "var": "cbEmptyMsgNr"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "100"
+    }
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": " $cbEmptyMsg$cbEmptyMsgNr"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$cbEmptyMsgNr - 1"
+    },
+    "var": "cbEmptyMsgNr"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": "  "
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Clipboard is safe!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

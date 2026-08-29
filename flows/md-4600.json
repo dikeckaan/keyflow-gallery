@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Notification reminder"
+ },
+ "description": {
+  "en": "Trigger: interval. 1 steps. Adapted from a MacroDroid template by AndyR (#4600, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4600,
+  "author": "AndyR",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4600"
+ },
+ "flow": {
+  "name": "Notification reminder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "you have notifications "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

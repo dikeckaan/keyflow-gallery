@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Hotspot Connection Alert V.2\nWorks With 9.0 And + Versions"
+ },
+ "description": {
+  "en": "Trigger: notification. 9 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#4632, 11 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4632,
+  "author": "Ihtsham-ulhuq",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/4632"
+ },
+ "flow": {
+  "name": "Hotspot Connection Alert V.2\nWorks With 9.0 And + Versions",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$not_text"
+    },
+    "var": "Connections"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Connections",
+     "op": "contains",
+     "right": "*(1|2|3|4|5|6|7|8|9|10) connected, *(0|1|2|3|4|5|6|7|8|9|10) blocked"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_text"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Alert!        Alert!        Alert!       Alert!",
+     "text": "SomeOne Has Connected Your Device!"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|*device connected|*Tethering or hotspot active"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

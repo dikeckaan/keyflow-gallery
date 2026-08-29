@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Open Spotify With HeadPhones"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by DXI.Inc (#3191, 5 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3191,
+  "author": "DXI.Inc",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/3191"
+ },
+ "flow": {
+  "name": "Open Spotify With HeadPhones",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

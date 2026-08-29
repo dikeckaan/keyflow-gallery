@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "Bluetooth Autoplay Music"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 7 steps. Adapted from a MacroDroid template by soprgal (#5192, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5192,
+  "author": "soprgal",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5192"
+ },
+ "flow": {
+  "name": "Bluetooth Autoplay Music",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Confirm Macro",
+     "text": "Do you want to play music?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "deezer.android.app"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Sabbat E12 Ultra"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Background Sound Player v.2\n10000% Working"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#7901, 6 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7901,
+  "author": "Ihtsham-ulhuq",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/7901"
+ },
+ "flow": {
+  "name": "Background Sound Player v.2\n10000% Working",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Search"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Search",
+     "hint": ""
+    },
+    "var": "Search"
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://m.soundcloud.com/search?q=$Search"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "app update check"
+ },
+ "description": {
+  "en": "Trigger: manual. 5 steps. Adapted from a MacroDroid template by KGALAXIES5 (#807, 18 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 807,
+  "author": "KGALAXIES5",
+  "stars": 18,
+  "url": "https://templates.macrodroid.com/view/807"
+ },
+ "flow": {
+  "name": "app update check",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.vending"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "160",
+     "y": "250"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "500",
+     "y": "821"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

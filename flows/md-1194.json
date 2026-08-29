@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "Autoplay"
+ },
+ "description": {
+  "en": "Trigger: headset. 6 steps. Adapted from a MacroDroid template by AravindaRaj (#1194, 8 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1194,
+  "author": "AravindaRaj",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/1194"
+ },
+ "flow": {
+  "name": "Autoplay",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "20"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.music"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Auto play music starts now"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "74"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Access_Wifi"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid, network. 2 steps. Adapted from a MacroDroid template by pr3jker (#2325, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2325,
+  "author": "pr3jker",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/2325"
+ },
+ "flow": {
+  "name": "Access_Wifi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "AccessWifi - mobile off"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "AccessWifi - mobile on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "MEO-6J71MA5T"
+   },
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

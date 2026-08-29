@@ -1,0 +1,101 @@
+{
+ "title": {
+  "en": "Alexa cascos"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth. 11 steps. Adapted from a MacroDroid template by Dekron (#12454, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12454,
+  "author": "Dekron",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/12454"
+ },
+ "flow": {
+  "name": "Alexa cascos",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.amazon.dee.app"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "55"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "12"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "24"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "51"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "51"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:LE_WH-1000XM3"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Mibao S4"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

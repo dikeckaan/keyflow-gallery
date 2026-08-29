@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Unlock Counter"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 2 steps. Adapted from a MacroDroid template by Dylanb (#5014, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5014,
+  "author": "Dylanb",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5014"
+ },
+ "flow": {
+  "name": "Unlock Counter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$unlocks + 1"
+    },
+    "var": "unlocks"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Unlocks: $unlocks"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

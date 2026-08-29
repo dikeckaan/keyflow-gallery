@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "News 2"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by Jaysell (#9318, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9318,
+  "author": "Jaysell",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9318"
+ },
+ "flow": {
+  "name": "News 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "News 1",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "04:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

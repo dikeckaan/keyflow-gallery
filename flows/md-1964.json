@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "DND button"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 6 steps. Adapted from a MacroDroid template by Lawsonator (#1964, 6 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1964,
+  "author": "Lawsonator",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/1964"
+ },
+ "flow": {
+  "name": "DND button",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "off"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "alarms"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

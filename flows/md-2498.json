@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Tabletop Candle Snuff"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by MisterCake (#2498, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2498,
+  "author": "MisterCake",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2498"
+ },
+ "flow": {
+  "name": "Tabletop Candle Snuff",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

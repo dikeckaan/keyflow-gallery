@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Carregador desconectado"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Guui ギエルメ (#8449, 17 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8449,
+  "author": "Guui ギエルメ",
+  "stars": 17,
+  "url": "https://templates.macrodroid.com/view/8449"
+ },
+ "flow": {
+  "name": "Carregador desconectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

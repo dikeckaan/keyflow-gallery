@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Youtube Shorts"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by Fareed (#10174, 5 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10174,
+  "author": "Fareed",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/10174"
+ },
+ "flow": {
+  "name": "Youtube Shorts",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.youtube"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Shorts"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Cron"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9515, 7 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9515,
+  "author": "SuperTv",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/9515"
+ },
+ "flow": {
+  "name": "Cron",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "cron",
+     "action": "start"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.mm.droid.livetv"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

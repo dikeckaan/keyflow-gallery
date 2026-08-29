@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Flip to turn the screen on and off"
+ },
+ "description": {
+  "en": "Trigger: flip, flip. 2 steps. Adapted from a MacroDroid template by TASさん[TASソフト] (#7610, 8 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7610,
+  "author": "TASさん[TASソフト]",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/7610"
+ },
+ "flow": {
+  "name": "Flip to turn the screen on and off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   },
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

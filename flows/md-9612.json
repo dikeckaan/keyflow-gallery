@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "コピーした内容でTwitter検索"
+ },
+ "description": {
+  "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by Dango (#9612, 6 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9612,
+  "author": "Dango",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/9612"
+ },
+ "flow": {
+  "name": "コピーした内容でTwitter検索",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CLIPBOARD",
+    "var": "clipboard"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://mobile.twitter.com/search?q=$clipboard&src=typed_query&f=live"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

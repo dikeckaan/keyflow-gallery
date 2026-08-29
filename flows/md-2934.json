@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Выкл экран ACC"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by Александр В.. (#2934, 1 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2934,
+  "author": "Александр В..",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2934"
+ },
+ "flow": {
+  "name": "Выкл экран ACC",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

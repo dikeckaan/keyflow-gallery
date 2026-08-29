@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Connect usb and batery +"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Artiom  (#1404, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1404,
+  "author": "Artiom ",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1404"
+ },
+ "flow": {
+  "name": "Connect usb and batery +",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "security (battery power)",
+     "text": "устроиство зарежается"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

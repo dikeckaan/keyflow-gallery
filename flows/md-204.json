@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "YouTube : Skip ads 🚫 (Volume buttons)"
+ },
+ "description": {
+  "en": "Trigger: key, key. 5 steps. Adapted from a MacroDroid template by W!lloO (#204, 129 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 204,
+  "author": "W!lloO",
+  "stars": 129,
+  "url": "https://templates.macrodroid.com/view/204"
+ },
+ "flow": {
+  "name": "YouTube : Skip ads 🚫 (Volume buttons)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.youtube"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Skip ad"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

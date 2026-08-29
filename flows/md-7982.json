@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Şarj kalemi"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by bnemir (#7982, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7982,
+  "author": "bnemir",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/7982"
+ },
+ "flow": {
+  "name": "Şarj kalemi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "şarja ihtiyacım mı var? "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

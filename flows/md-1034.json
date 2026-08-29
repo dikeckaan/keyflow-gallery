@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Mobile internet switch on/off (root is not required)"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by mcicekler (#1034, 25 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1034,
+  "author": "mcicekler",
+  "stars": 25,
+  "url": "https://templates.macrodroid.com/view/1034"
+ },
+ "flow": {
+  "name": "Mobile internet switch on/off (root is not required)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATIONS"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1060"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Mobil veri"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "40"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

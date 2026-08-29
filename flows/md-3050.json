@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Auto Silent Mode - 11:30pm to 5:30am"
+ },
+ "description": {
+  "en": "Trigger: time, time. 2 steps. Adapted from a MacroDroid template by Vinod Acharya (#3050, 57 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3050,
+  "author": "Vinod Acharya",
+  "stars": 57,
+  "url": "https://templates.macrodroid.com/view/3050"
+ },
+ "flow": {
+  "name": "Auto Silent Mode - 11:30pm to 5:30am",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "23:30",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "05:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

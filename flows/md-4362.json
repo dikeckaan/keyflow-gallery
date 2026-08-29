@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Flip-to-Shh OFF"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by eyez (#4362, 14 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4362,
+  "author": "eyez",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/4362"
+ },
+ "flow": {
+  "name": "Flip-to-Shh OFF",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

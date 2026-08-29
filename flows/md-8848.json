@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Reset Redeem Var"
+ },
+ "description": {
+  "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by jasonkhoo87 (#8848, 0 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8848,
+  "author": "jasonkhoo87",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8848"
+ },
+ "flow": {
+  "name": "Reset Redeem Var",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Redeem_Shopee"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Redeem_Oppo"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Redeem_WebNovel"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

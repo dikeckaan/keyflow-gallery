@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Enable low ringer/notification volume at home"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by SensMe.dat (#6694, 8 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6694,
+  "author": "SensMe.dat",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/6694"
+ },
+ "flow": {
+  "name": "Enable low ringer/notification volume at home",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "40"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "40"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Don't Even Tri-Fi"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

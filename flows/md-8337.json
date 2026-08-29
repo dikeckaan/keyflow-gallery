@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Camera open"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by jai raj (#8337, 9 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8337,
+  "author": "jai raj",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/8337"
+ },
+ "flow": {
+  "name": "Camera open",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "अबे ओ,पहले आईने में,अपनी शकल देख।"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.GoogleCamera"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

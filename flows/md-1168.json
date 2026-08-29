@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Anti-Shutdown"
+ },
+ "description": {
+  "en": "Trigger: broadcast. 3 steps. Adapted from a MacroDroid template by ubaidillah25 (#1168, 7 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1168,
+  "author": "ubaidillah25",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/1168"
+ },
+ "flow": {
+  "name": "Anti-Shutdown",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "android.intent.action.CLOSE_SYSTEM_DIALOGS",
+     "data": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "android.intent.action.CLOSE_SYSTEM_DIALOGS"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

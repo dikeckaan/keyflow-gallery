@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Flashlight🔦"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by macka 32 (#4684, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4684,
+  "author": "macka 32",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4684"
+ },
+ "flow": {
+  "name": "Flashlight🔦",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Goodtime persistent timer"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Rolodophone (#1707, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1707,
+  "author": "Rolodophone",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1707"
+ },
+ "flow": {
+  "name": "Goodtime persistent timer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.apps.adrcotfas.goodtime"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.apps.adrcotfas.goodtime"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

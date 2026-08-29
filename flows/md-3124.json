@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "WiFi notification"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 2 steps. Adapted from a MacroDroid template by Lawsonator (#3124, 19 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3124,
+  "author": "Lawsonator",
+  "stars": 19,
+  "url": "https://templates.macrodroid.com/view/3124"
+ },
+ "flow": {
+  "name": "WiFi notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "WiFi connected",
+     "text": "$wifi_ssid"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Any Network"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

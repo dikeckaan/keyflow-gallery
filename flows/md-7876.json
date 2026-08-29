@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Auto Override Force Dark"
+ },
+ "description": {
+  "en": "Trigger: boot. 1 steps. Adapted from a MacroDroid template by GiraffeCubed (#7876, 7 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7876,
+  "author": "GiraffeCubed",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/7876"
+ },
+ "flow": {
+  "name": "Auto Override Force Dark",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "setprop debug.hwui.force_dark true"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

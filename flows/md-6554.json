@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Roblox counter"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Dewayne -_- (#6554, 12 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6554,
+  "author": "Dewayne -_-",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/6554"
+ },
+ "flow": {
+  "name": "Roblox counter",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Roblox + 1"
+    },
+    "var": "Roblox"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "You Opened Roblox : $Roblox Times!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.roblox.client"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

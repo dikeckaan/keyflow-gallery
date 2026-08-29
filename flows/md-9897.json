@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Charger connected"
+ },
+ "description": {
+  "en": "Trigger: power. 4 steps. Adapted from a MacroDroid template by mega6453 (#9897, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9897,
+  "author": "mega6453",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9897"
+ },
+ "flow": {
+  "name": "Charger connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "8"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "21"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "charger connected"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

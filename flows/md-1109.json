@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Screen Timeout - 30s"
+ },
+ "description": {
+  "en": "Trigger: variable. 2 steps. Adapted from a MacroDroid template by lasagnesaurusrex (#1109, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1109,
+  "author": "lasagnesaurusrex",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1109"
+ },
+ "flow": {
+  "name": "Screen Timeout - 30s",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "30"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Setting screen timeout to 30s."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "VARIABLE",
+    "param": "screen_timeout_level"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

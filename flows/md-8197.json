@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "(Gym)Spotify-Bluetooth"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 1 steps. Adapted from a MacroDroid template by KumarBarot (#8197, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8197,
+  "author": "KumarBarot",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8197"
+ },
+ "flow": {
+  "name": "(Gym)Spotify-Bluetooth",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Soundcore Life Note"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

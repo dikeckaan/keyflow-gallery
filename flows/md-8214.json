@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "ScreenOffOnFaceDown"
+ },
+ "description": {
+  "en": "Trigger: flip. 4 steps. Adapted from a MacroDroid template by rEaL-jAsE (#8214, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8214,
+  "author": "rEaL-jAsE",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/8214"
+ },
+ "flow": {
+  "name": "ScreenOffOnFaceDown",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,64 @@
+{
+ "title": {
+  "en": "插耳机音量调节"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, headset. 4 steps. Adapted from a MacroDroid template by 似若、尘埃 (#9384, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9384,
+  "author": "似若、尘埃",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9384"
+ },
+ "flow": {
+  "name": "插耳机音量调节",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "60"
+    }
+   },
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "70"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Any Device"
+   },
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

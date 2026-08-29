@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Day Mode Volume"
+ },
+ "description": {
+  "en": "Trigger: time. 5 steps. Adapted from a MacroDroid template by Dharu (#4187, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4187,
+  "author": "Dharu",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/4187"
+ },
+ "flow": {
+  "name": "Day Mode Volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "80"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

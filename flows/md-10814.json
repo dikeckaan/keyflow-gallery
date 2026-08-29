@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Screen Off 📴 &  Blip 📳"
+ },
+ "description": {
+  "en": "Trigger: screen. 3 steps. Adapted from a MacroDroid template by W!lloO (#10814, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10814,
+  "author": "W!lloO",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/10814"
+ },
+ "flow": {
+  "name": "Screen Off 📴 &  Blip 📳",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

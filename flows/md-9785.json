@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "WebCrate Save Link to Personal WebCrate"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 3 steps. Adapted from a MacroDroid template by robb (#9785, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9785,
+  "author": "robb",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9785"
+ },
+ "flow": {
+  "name": "WebCrate Save Link to Personal WebCrate",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "link",
+     "hint": ""
+    },
+    "var": "link"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Saving $link to your WebCrate"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "ENTER-WEBCRATE-URL/$link"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

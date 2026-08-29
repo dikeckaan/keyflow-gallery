@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Question of the day ❔"
+ },
+ "description": {
+  "en": "Trigger: interval, time. 2 steps. Adapted from a MacroDroid template by W!lloO (#4045, 3 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4045,
+  "author": "W!lloO",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4045"
+ },
+ "flow": {
+  "name": "Question of the day ❔",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://www.gotquestions.net/admin/BackendSubmit/QuestionOfTheDay?lid=1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Got Questions"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   },
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

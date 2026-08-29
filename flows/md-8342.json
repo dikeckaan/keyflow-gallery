@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Speak notification"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by jai raj (#8342, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8342,
+  "author": "jai raj",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8342"
+ },
+ "flow": {
+  "name": "Speak notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_title"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

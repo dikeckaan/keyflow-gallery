@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "動画アプリ再生制御"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by hana (#693, 7 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 693,
+  "author": "hana",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/693"
+ },
+ "flow": {
+  "name": "動画アプリ再生制御",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "!=",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "動画を観るならWi-Fi接続で！",
+     "text": "現在Wi-Fi接続されていません。\nLTE接続時に動画を視聴し過ぎるとデータ量超過となり、通信料金が上がったり速度制限がかかったりするので注意しましょう。"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "jp.unext.mediaplayer,com.amazon.avod.thirdpartyclient,com.google.android.youtube,tv.every.delishkitchen"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

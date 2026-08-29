@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Markets Closing Soon!"
+ },
+ "description": {
+  "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by Off (#2867, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2867,
+  "author": "Off",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2867"
+ },
+ "flow": {
+  "name": "Markets Closing Soon!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.yahoo.mobile.client.android.finance"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Markets Closing Soon!",
+     "text": "10 Minute Warning!"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "15:50",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

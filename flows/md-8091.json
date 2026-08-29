@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "NotiNote"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 6 steps. Adapted from a MacroDroid template by Jeffy (#8091, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8091,
+  "author": "Jeffy",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8091"
+ },
+ "flow": {
+  "name": "NotiNote",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Note",
+     "hint": ""
+    },
+    "var": "Note"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Note",
+     "op": "==",
+     "right": "Fail[]"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Notification Failed To Send, Please Try Again"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "NotiNote",
+     "text": "$Note"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Note Sent :)"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

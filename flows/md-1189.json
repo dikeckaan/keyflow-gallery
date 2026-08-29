@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Bluetooth Music tz"
+ },
+ "description": {
+  "en": "Trigger: bluetooth, bluetooth, bluetooth, bluetooth. 1 steps. Adapted from a MacroDroid template by C-Mba1 (#1189, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1189,
+  "author": "C-Mba1",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1189"
+ },
+ "flow": {
+  "name": "Bluetooth Music tz",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:RB-200HB"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:C-Mba MHC-V77DW"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:CHARGE2+"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:BlueJay"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

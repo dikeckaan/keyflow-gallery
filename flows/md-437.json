@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "screen on without button"
+ },
+ "description": {
+  "en": "Trigger: proximity. 5 steps. Adapted from a MacroDroid template by berak (#437, 51 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 437,
+  "author": "berak",
+  "stars": 51,
+  "url": "https://templates.macrodroid.com/view/437"
+ },
+ "flow": {
+  "name": "screen on without button",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": ">",
+     "right": "15"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

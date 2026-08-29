@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "03 - Play Spotfy"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by andersoncruz (#5287, 0 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5287,
+  "author": "andersoncruz",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5287"
+ },
+ "flow": {
+  "name": "03 - Play Spotfy",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.spotify.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

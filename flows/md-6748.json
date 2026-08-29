@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Play/stop"
+ },
+ "description": {
+  "en": "Trigger: proximity. 2 steps. Adapted from a MacroDroid template by smekalmar (#6748, 2 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6748,
+  "author": "smekalmar",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6748"
+ },
+ "flow": {
+  "name": "Play/stop",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

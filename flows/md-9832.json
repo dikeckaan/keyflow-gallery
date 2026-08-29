@@ -1,0 +1,169 @@
+{
+ "title": {
+  "en": "Bluetooth Ear Buds Battery Level Notifier"
+ },
+ "description": {
+  "en": "Trigger: broadcast. 18 steps. Adapted from a MacroDroid template by seamus911 (#9832, 3 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9832,
+  "author": "seamus911",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9832"
+ },
+ "flow": {
+  "name": "Bluetooth Ear Buds Battery Level Notifier",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "75"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "50"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "25"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "10"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "5"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$BTBattery",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Remaining is $BTBattery%"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "android.bluetooth.device.action.BATTERY_LEVEL_CHANGED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

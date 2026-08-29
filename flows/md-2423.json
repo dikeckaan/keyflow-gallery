@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "音量ライト"
+ },
+ "description": {
+  "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by ぷーたん (#2423, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2423,
+  "author": "ぷーたん",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/2423"
+ },
+ "flow": {
+  "name": "音量ライト",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

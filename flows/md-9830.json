@@ -1,0 +1,169 @@
+{
+ "title": {
+  "en": "Auto brightness"
+ },
+ "description": {
+  "en": "Trigger: screen. 22 steps. Adapted from a MacroDroid template by tcspirit (#9830, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9830,
+  "author": "tcspirit",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9830"
+ },
+ "flow": {
+  "name": "Auto brightness",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "2"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "3"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "5"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "10"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "20"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "30"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "40"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "60"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "Ayarlanan Parlaklık"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "OTO"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$brightness"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$3 saniye sonrası",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$3 saniye sonrası + 1"
+    },
+    "var": "3 saniye sonrası"
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "[Bu Makro]"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$3 saniye sonrası + 1"
+    },
+    "var": "3 saniye sonrası"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

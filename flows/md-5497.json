@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Screen on"
+ },
+ "description": {
+  "en": "Trigger: unlocked, unlocked, unlocked. 1 steps. Adapted from a MacroDroid template by mosta (#5497, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5497,
+  "author": "mosta",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5497"
+ },
+ "flow": {
+  "name": "Screen on",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "30"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

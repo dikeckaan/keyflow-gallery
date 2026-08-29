@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Auto Off Screen While Locked"
+ },
+ "description": {
+  "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#8236, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8236,
+  "author": "HADIZGAMER06",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/8236"
+ },
+ "flow": {
+  "name": "Auto Off Screen While Locked",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

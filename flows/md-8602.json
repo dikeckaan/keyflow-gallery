@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Lanterna ao chacoalhar"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by Tiago M. Barreto (#8602, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8602,
+  "author": "Tiago M. Barreto",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8602"
+ },
+ "flow": {
+  "name": "Lanterna ao chacoalhar",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

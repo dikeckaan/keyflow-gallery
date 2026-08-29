@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "Lanza botón rojo fichar"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by FCM (#6384, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6384,
+  "author": "FCM",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6384"
+ },
+ "flow": {
+  "name": "Lanza botón rojo fichar",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Botón rojo entrada",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "06:35",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

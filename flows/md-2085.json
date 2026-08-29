@@ -1,0 +1,114 @@
+{
+ "title": {
+  "en": "Google Translate History Cleaner"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 15 steps. Adapted from a MacroDroid template by gerty_l (#2085, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2085,
+  "author": "gerty_l",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/2085"
+ },
+ "flow": {
+  "name": "Google Translate History Cleaner",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.apps.translate"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Zijmenu openen"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Instellingen"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "GESCHIEDENIS WISSEN"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "JA"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "50"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1050"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

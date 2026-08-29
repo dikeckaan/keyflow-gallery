@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Screen unlock"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by Hænds supp (#8356, 11 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8356,
+  "author": "Hænds supp",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/8356"
+ },
+ "flow": {
+  "name": "Screen unlock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Welcome back Sir to your device"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

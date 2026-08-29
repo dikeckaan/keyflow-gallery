@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Volume restore (2 of 2)"
+ },
+ "description": {
+  "en": "Trigger: manual. 6 steps. Adapted from a MacroDroid template by fritistat (#185, 5 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 185,
+  "author": "fritistat",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/185"
+ },
+ "flow": {
+  "name": "Volume restore (2 of 2)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume restored. Media: $VolMedia  Notif: $VolNotification"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

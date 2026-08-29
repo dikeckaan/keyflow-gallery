@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Z archiver Roll 7 recent recalls( ko ye)"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Kokoko (#2188, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2188,
+  "author": "Kokoko",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2188"
+ },
+ "flow": {
+  "name": "Z archiver Roll 7 recent recalls( ko ye)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "58"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "350"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "458",
+     "y": "705"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

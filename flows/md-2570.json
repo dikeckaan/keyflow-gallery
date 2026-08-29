@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "BT-tether post actions (spec dev)"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 4 steps. Adapted from a MacroDroid template by VencDee (#2570, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2570,
+  "author": "VencDee",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2570"
+ },
+ "flow": {
+  "name": "BT-tether post actions (spec dev)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "MD",
+     "text": "BT tether post actions"
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Honor10vd"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Screen off"
+ },
+ "description": {
+  "en": "Trigger: screen. 1 steps. Adapted from a MacroDroid template by mosta (#5496, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5496,
+  "author": "mosta",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5496"
+ },
+ "flow": {
+  "name": "Screen off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

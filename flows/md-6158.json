@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "⏮️ Müzik Kontrol ⏭️"
+ },
+ "description": {
+  "en": "Trigger: key, key. 8 steps. Adapted from a MacroDroid template by ༆༺Mahmut TUĞ༻࿐ (#6158, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6158,
+  "author": "༆༺Mahmut TUĞ༻࿐",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6158"
+ },
+ "flow": {
+  "name": "⏮️ Müzik Kontrol ⏭️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "MEDIA_PREV"
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "MEDIA_PREV"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

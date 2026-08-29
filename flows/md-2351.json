@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Abrir Titanium Backup"
+ },
+ "description": {
+  "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by Wenes Aquino (#2351, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2351,
+  "author": "Wenes Aquino",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/2351"
+ },
+ "flow": {
+  "name": "Abrir Titanium Backup",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.keramidas.TitaniumBackup"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "01:59",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

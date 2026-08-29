@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Screen off 2"
+ },
+ "description": {
+  "en": "Trigger: proximity. 1 steps. Adapted from a MacroDroid template by Fimario (#4568, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4568,
+  "author": "Fimario",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4568"
+ },
+ "flow": {
+  "name": "Screen off 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

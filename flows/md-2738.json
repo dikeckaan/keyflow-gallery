@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "イヤホン取外し時音漏れ防止"
+ },
+ "description": {
+  "en": "Trigger: headset. 5 steps. Adapted from a MacroDroid template by kaz-m (#2738, 13 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2738,
+  "author": "kaz-m",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/2738"
+ },
+ "flow": {
+  "name": "イヤホン取外し時音漏れ防止",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

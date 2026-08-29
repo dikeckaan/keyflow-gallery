@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Notification charge necessaire"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by Rem74 (#8588, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8588,
+  "author": "Rem74",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8588"
+ },
+ "flow": {
+  "name": "Notification charge necessaire",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "le téléphone a besoin d'être chargé"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

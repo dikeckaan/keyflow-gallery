@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Fire Emblem Heroes volume control"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by pqpq (#5068, 1 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5068,
+  "author": "pqpq",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5068"
+ },
+ "flow": {
+  "name": "Fire Emblem Heroes volume control",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "15"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.nintendo.zaba"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

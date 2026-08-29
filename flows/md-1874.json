@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "Notifications displayed ℹ️"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by W!lloO (#1874, 9 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1874,
+  "author": "W!lloO",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/1874"
+ },
+ "flow": {
+  "name": "Notifications displayed ℹ️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFICATIONS"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

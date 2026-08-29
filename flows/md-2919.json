@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Contador de Abdominales"
+ },
+ "description": {
+  "en": "Trigger: flip. 5 steps. Adapted from a MacroDroid template by Futur@ (#2919, 11 stars)."
+ },
+ "tags": [
+  "sport",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2919,
+  "author": "Futur@",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/2919"
+ },
+ "flow": {
+  "name": "Contador de Abdominales",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$contador + 1"
+    },
+    "var": "contador"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$contador"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$contador"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

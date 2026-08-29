@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Abrir apps brilho maximo"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by adairfolmer (#8475, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8475,
+  "author": "adairfolmer",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8475"
+ },
+ "flow": {
+  "name": "Abrir apps brilho maximo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "90"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.photos,com.sec.android.app.camera,com.sec.android.gallery3d"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Включение фонарика взмахом телефона🔦📲"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by AtomMacro (#6293, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6293,
+  "author": "AtomMacro",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/6293"
+ },
+ "flow": {
+  "name": "Включение фонарика взмахом телефона🔦📲",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

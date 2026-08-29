@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Auto Tap Install Button (Part 2)"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed, app installed. 1 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#8318, 6 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8318,
+  "author": "HADIZGAMER06",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/8318"
+ },
+ "flow": {
+  "name": "Auto Tap Install Button (Part 2)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BACK"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

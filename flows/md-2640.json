@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Alert When HeadPhone Connected Or Inserted(Display Dialog)"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 2 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2640, 57 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2640,
+  "author": "Ihtsham-ulhuq",
+  "stars": 57,
+  "url": "https://templates.macrodroid.com/view/2640"
+ },
+ "flow": {
+  "name": "Alert When HeadPhone Connected Or Inserted(Display Dialog)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Write You Name Here",
+     "text": " HeadPhone Connected"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Write You Name Here",
+     "text": " HeadPhone Disconnected"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

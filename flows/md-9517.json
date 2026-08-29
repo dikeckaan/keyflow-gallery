@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "1Mac vivo"
+ },
+ "description": {
+  "en": "Trigger: boot, app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9517, 8 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9517,
+  "author": "SuperTv",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/9517"
+ },
+ "flow": {
+  "name": "1Mac vivo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0 address ec:2c:a9:b1:7d:02\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.mm.droid.livetv"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

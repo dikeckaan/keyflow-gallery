@@ -1,0 +1,96 @@
+{
+ "title": {
+  "en": "Emergency Screen Brightness on Shake"
+ },
+ "description": {
+  "en": "Trigger: shake. 9 steps. Adapted from a MacroDroid template by JWebb38222 (#1546, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1546,
+  "author": "JWebb38222",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1546"
+ },
+ "flow": {
+  "name": "Emergency Screen Brightness on Shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$brightness"
+    },
+    "var": "IntBrightness"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$IntBrightness",
+     "op": "<",
+     "right": "26"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$intShakeCount + 1"
+    },
+    "var": "intShakeCount"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$intShakeCount",
+     "op": ">",
+     "right": "2"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "50"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "intShakeCount"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "intShakeCount"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

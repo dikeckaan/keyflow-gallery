@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "work - waze"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by HSVBamafan (#216, 13 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 216,
+  "author": "HSVBamafan",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/216"
+ },
+ "flow": {
+  "name": "work - waze",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "waze://?favorite=Work&navigate=yes"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

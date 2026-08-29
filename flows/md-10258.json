@@ -1,0 +1,99 @@
+{
+ "title": {
+  "en": "Mi true witeless basic s"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 10 steps. Adapted from a MacroDroid template by OndraJePan (#10258, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10258,
+  "author": "OndraJePan",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/10258"
+ },
+ "flow": {
+  "name": "Mi true witeless basic s",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "🎤",
+     "text": "Opravdu chcete spustit powerAMP"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.maxmpz.audioplayer"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "🎤",
+     "text": "Opravdu chcete spustit Spotify"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Mi True Wireless EBs Basic S"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

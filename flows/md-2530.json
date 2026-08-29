@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Brightness Level Popup Notification"
+ },
+ "description": {
+  "en": "Trigger: screen, unlocked. 3 steps. Adapted from a MacroDroid template by Tim K (#2530, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2530,
+  "author": "Tim K",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2530"
+ },
+ "flow": {
+  "name": "Brightness Level Popup Notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BRIGHTNESS",
+    "var": "brightness"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Brightness level is $brightness%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

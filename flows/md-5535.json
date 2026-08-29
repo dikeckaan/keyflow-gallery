@@ -1,0 +1,33 @@
+{
+ "title": {
+  "en": "Touch lock"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by RaghunandanMH (#5535, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5535,
+  "author": "RaghunandanMH",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5535"
+ },
+ "flow": {
+  "name": "Touch lock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

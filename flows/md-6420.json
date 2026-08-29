@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Auto carrier select"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by supersam (#6420, 4 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6420,
+  "author": "supersam",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6420"
+ },
+ "flow": {
+  "name": "Auto carrier select",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Use carrier number"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.dialer"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

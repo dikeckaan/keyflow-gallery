@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Battery Charging...Wi-Fi OFF-ON"
+ },
+ "description": {
+  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by sin5 (#2586, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2586,
+  "author": "sin5",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2586"
+ },
+ "flow": {
+  "name": "Battery Charging...Wi-Fi OFF-ON",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery Charging...Wi-Fi OFF-ON"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Next Music by shake"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by grandetilismo (#5547, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5547,
+  "author": "grandetilismo",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5547"
+ },
+ "flow": {
+  "name": "Next Music by shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

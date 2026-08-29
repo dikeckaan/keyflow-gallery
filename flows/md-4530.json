@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Autotorch"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by SsNipeR1 (#4530, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4530,
+  "author": "SsNipeR1",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4530"
+ },
+ "flow": {
+  "name": "Autotorch",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

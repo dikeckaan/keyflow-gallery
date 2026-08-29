@@ -1,0 +1,71 @@
+{
+ "title": {
+  "en": "Pavlok3 - Consistent Reminder"
+ },
+ "description": {
+  "en": "Trigger: interval. 6 steps. Adapted from a MacroDroid template by Nexs (#8440, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8440,
+  "author": "Nexs",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8440"
+ },
+ "flow": {
+  "name": "Pavlok3 - Consistent Reminder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "10"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "18"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "com.pavlok.pavlokcore.WIDGET_VIBRATE",
+     "data": ""
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$Reminder"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Reminder: ",
+     "text": "$Reminder"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

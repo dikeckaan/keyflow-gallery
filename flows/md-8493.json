@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Carregador conectado"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by adairfolmer (#8493, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8493,
+  "author": "adairfolmer",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8493"
+ },
+ "flow": {
+  "name": "Carregador conectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Carregador conectado. Iniciando carregamento. Avisarei quando estiver carregado."
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "60"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

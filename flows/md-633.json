@@ -1,0 +1,121 @@
+{
+ "title": {
+  "en": "ALARM критический заряд батареи"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below. 10 steps. Adapted from a MacroDroid template by PLAVO (#633, 14 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 633,
+  "author": "PLAVO",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/633"
+ },
+ "flow": {
+  "name": "ALARM критический заряд батареи",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ALARM остаток батареи $battery"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ALARM остаток батареи $battery"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ALARM остаток батареи $battery"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ALARM остаток батареи $battery"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ALARM остаток батареи $battery"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "9"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "8"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "7"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "6"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "3"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "2"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

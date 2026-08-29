@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Message on boot"
+ },
+ "description": {
+  "en": "Trigger: boot. 3 steps. Adapted from a MacroDroid template by youtubegamer929 (#3842, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3842,
+  "author": "youtubegamer929",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3842"
+ },
+ "flow": {
+  "name": "Message on boot",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Welcome"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Boot",
+     "text": "Welcome"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

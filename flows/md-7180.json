@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "Vtube Daily"
+ },
+ "description": {
+  "en": "Trigger: manual. 12 steps. Adapted from a MacroDroid template by Nur Ikhsan (#7180, 1 stars)."
+ },
+ "tags": [
+  "news",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7180,
+  "author": "Nur Ikhsan",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7180"
+ },
+ "flow": {
+  "name": "Vtube Daily",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "900",
+     "y": "2200"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Daily Reward"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Check In"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Vtube Daily",
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,225 @@
+{
+ "title": {
+  "en": "Troubleshooting and supporting MacroDroid"
+ },
+ "description": {
+  "en": "Trigger: manual. 22 steps. Adapted from a MacroDroid template by Lawsonator (#4321, 14 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4321,
+  "author": "Lawsonator",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/4321"
+ },
+ "flow": {
+  "name": "Troubleshooting and supporting MacroDroid",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Device flip triggers",
+     "text": "Save battery by using flip trigger only while screen is on? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Device flip triggers",
+     "text": "Disable vibrate when device is flipped?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Proximity sensor triggers",
+     "text": "Save battery by using proximity sensor trigger only while screen is on? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Cell tower triggers",
+     "text": "Save battery by reducing frequency of cell tower updates?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "WiFi triggers",
+     "text": "Disable WiFi background scans in MacroDroid? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Light sensor triggers",
+     "text": "Disable light sensor checks to save battery? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Device facing triggers",
+     "text": "Save battery by using device facing constraint only while screen is on? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Device shake triggers",
+     "text": "Save battery by using device shake trigger only while screen is on? \n\n(\"No\" option uses more battery)"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Save info for later?",
+     "text": "Would you like a text file with support to be saved to your SD card?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WRITE_FILE",
+    "params": {
+     "name": "MDsupport.txt",
+     "text": "MacroDroid forums: https://www.tapatalk.com/groups/macrodroid/\n\nReddit: https://www.reddit.com/r/macrodroid/\n\nMy MacroDroid Support group on Telegram: https://t.me/joinchat/tTmR9Y1N7-QwZTdk\n\nAnd for those who remain on WhatsApp: \nhttps://chat.whatsapp.com/LlamYJWB3LN3nBerltPdiM\n\nPetition to stop Google from damaging automation apps including MacroDroid:\nhttp://chng.it/n8h6Bc2B",
+     "mode": "overwrite"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Donate options",
+     "text": "MacroDroid has options for donation. You can donate via PayPal to support@macrodroid.com or\nby pressing the Home tab at the bottom and pulling out the left side menu and pressing donate to proceed via play store"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Update and review",
+     "text": "We will check for updates to MacroDroid in the play store. \n\nDon't forget to give it a rating if you haven't done so already. This helps other people see how MacroDroid helps you"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

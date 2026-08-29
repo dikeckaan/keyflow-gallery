@@ -1,0 +1,106 @@
+{
+ "title": {
+  "en": "Find phone"
+ },
+ "description": {
+  "en": "Trigger: notification. 11 steps. Adapted from a MacroDroid template by Deadpool24700 (#9111, 5 stars)."
+ },
+ "tags": [
+  "location-based",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9111,
+  "author": "Deadpool24700",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/9111"
+ },
+ "flow": {
+  "name": "Find phone",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "100"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "5"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|track_phone_anup"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

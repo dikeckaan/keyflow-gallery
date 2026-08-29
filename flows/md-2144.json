@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Sarj Bildirimi (SpecsX)"
+ },
+ "description": {
+  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by SpecsX (#2144, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2144,
+  "author": "SpecsX",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2144"
+ },
+ "flow": {
+  "name": "Sarj Bildirimi (SpecsX)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Batarya Yüzde $battery! Sıcaklık $battery_temp! Şarj Olmaya Başladım.  "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

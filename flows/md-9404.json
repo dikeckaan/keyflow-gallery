@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Night Mode"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by ®£7€/#$ €₱@#$ (#9404, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9404,
+  "author": "®£7€/#$ €₱@#$",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9404"
+ },
+ "flow": {
+  "name": "Night Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

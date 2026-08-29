@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Moon Reader Pro Auto read aloud"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by Joiebringer (#1385, 10 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1385,
+  "author": "Joiebringer",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/1385"
+ },
+ "flow": {
+  "name": "Moon Reader Pro Auto read aloud",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "500",
+     "y": "900"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "347",
+     "y": "1738"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.flyersoft.moonreaderp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,352 @@
+{
+ "title": {
+  "en": "Set up remote alert for Applerta (Spanish)"
+ },
+ "description": {
+  "en": "Trigger: manual. 55 steps. Adapted from a MacroDroid template by Applerta (#6943, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6943,
+  "author": "Applerta",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6943"
+ },
+ "flow": {
+  "name": "Set up remote alert for Applerta (Spanish)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CLIPBOARD",
+    "var": "clipboard"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.arlosoft.macrodroid"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "125",
+     "y": "508"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Ingrese nombre del macro"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Añadir disparador"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Buscar"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$macrodroidWebhookSelect"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "360",
+     "y": "476"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Copy weblink"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$clipboard"
+    },
+    "var": "url"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$acceptButton"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Añadir Acción"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Buscar"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Enviar señal (intent)"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Activity"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Broadcast"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Introduzca acción aquí"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$acceptButton"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Aceptar"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.esoluzion.applerta"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "7000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "494",
+     "y": "126"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$configRemoteDangerAlert"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Webhook (URL)"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Enter the URL."
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "DONE"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Macro ejecutada."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

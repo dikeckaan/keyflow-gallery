@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Work Time PC"
+ },
+ "description": {
+  "en": "Trigger: calendar. 1 steps. Adapted from a MacroDroid template by Truthdrdan (#4788, 0 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4788,
+  "author": "Truthdrdan",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4788"
+ },
+ "flow": {
+  "name": "Work Time PC",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Work Time"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "CALENDAR",
+    "param": "start,CSS"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

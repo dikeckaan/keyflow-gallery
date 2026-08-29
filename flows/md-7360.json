@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Palm Screen On"
+ },
+ "description": {
+  "en": "Trigger: flip. 3 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#7360, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7360,
+  "author": "HADIZGAMER06",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7360"
+ },
+ "flow": {
+  "name": "Palm Screen On",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

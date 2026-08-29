@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "ТЕЛЕФОН САДИТСЯ АААА!!!"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by TURENAS (#6191, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6191,
+  "author": "TURENAS",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6191"
+ },
+ "flow": {
+  "name": "ТЕЛЕФОН САДИТСЯ АААА!!!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Сука! вставь кабель назад!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

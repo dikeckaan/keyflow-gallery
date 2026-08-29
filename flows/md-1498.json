@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "Yes or No"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by Pizza4dayz (#1498, 9 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1498,
+  "author": "Pizza4dayz",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/1498"
+ },
+ "flow": {
+  "name": "Yes or No",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "0",
+     "max": "1"
+    },
+    "var": "Randoms"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Yes"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "No"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

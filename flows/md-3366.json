@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "Nivel de batería al 10%"
+ },
+ "description": {
+  "en": "Trigger: battery below. 6 steps. Adapted from a MacroDroid template by *** AJCX *** (#3366, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3366,
+  "author": "*** AJCX ***",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3366"
+ },
+ "flow": {
+  "name": "Nivel de batería al 10%",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Nivel de batería muy bajo, al $battery%"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Cargue batería "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

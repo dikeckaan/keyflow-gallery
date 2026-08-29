@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Dimmer"
+ },
+ "description": {
+  "en": "Trigger: key. 3 steps. Adapted from a MacroDroid template by timekeeper (#1871, 2 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1871,
+  "author": "timekeeper",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1871"
+ },
+ "flow": {
+  "name": "Dimmer",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "6"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

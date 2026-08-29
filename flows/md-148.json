@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Whatsapp messaggi"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by Defender (#148, 21 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 148,
+  "author": "Defender",
+  "stars": 21,
+  "url": "https://templates.macrodroid.com/view/148"
+ },
+ "flow": {
+  "name": "Whatsapp messaggi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Charge the Phone"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below. 2 steps. Adapted from a MacroDroid template by Mustapha Seven (#2017, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2017,
+  "author": "Mustapha Seven",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/2017"
+ },
+ "flow": {
+  "name": "Charge the Phone",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Charge the phone's battery, please! "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "40"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

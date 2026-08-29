@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Shake to call Assistant"
+ },
+ "description": {
+  "en": "Trigger: shake. 2 steps. Adapted from a MacroDroid template by MarcStray (#2425, 38 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2425,
+  "author": "MarcStray",
+  "stars": 38,
+  "url": "https://templates.macrodroid.com/view/2425"
+ },
+ "flow": {
+  "name": "Shake to call Assistant",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Calling the assistant... "
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.apps.googleassistant"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

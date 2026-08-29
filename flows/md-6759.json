@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Maps subir volumen"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by SinAutor (#6759, 5 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6759,
+  "author": "SinAutor",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6759"
+ },
+ "flow": {
+  "name": "Maps subir volumen",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.maps"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

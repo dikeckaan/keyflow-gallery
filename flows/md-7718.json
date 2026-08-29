@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Screen off & Hide app 🤫"
+ },
+ "description": {
+  "en": "Trigger: screen. 3 steps. Adapted from a MacroDroid template by W!lloO (#7718, 24 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7718,
+  "author": "W!lloO",
+  "stars": 24,
+  "url": "https://templates.macrodroid.com/view/7718"
+ },
+ "flow": {
+  "name": "Screen off & Hide app 🤫",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "near"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

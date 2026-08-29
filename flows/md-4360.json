@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Washing hands reminder"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by deepak027 (#4360, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4360,
+  "author": "deepak027",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4360"
+ },
+ "flow": {
+  "name": "Washing hands reminder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Hey, wash your hands immediately. 👏👏"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "​🇷​🇪​🇲​🇪​🇲​🇧​​🇪​​🇷",
+     "text": "Hey, wash your hands immediately"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Hey, wash your hands immediately. 👏👏"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "180"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

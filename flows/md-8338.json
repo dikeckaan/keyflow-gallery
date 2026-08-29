@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Charge connected"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by jai raj (#8338, 9 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8338,
+  "author": "jai raj",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/8338"
+ },
+ "flow": {
+  "name": "Charge connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "साले,कुत्ते कमीने,  अब फोन को हाथ मत लगा लियो।"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

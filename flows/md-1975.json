@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Trusted face / Face unlock Camera error fix"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 3 steps. Adapted from a MacroDroid template by Quidam isatis (#1975, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1975,
+  "author": "Quidam isatis",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1975"
+ },
+ "flow": {
+  "name": "Trusted face / Face unlock Camera error fix",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.android.facelock"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "killall -9 mm-qcamera-daemon\nkillall -9 mediaserver"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

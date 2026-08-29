@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Wifi toast message"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 2 steps. Adapted from a MacroDroid template by bl4ckv0id (#2230, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2230,
+  "author": "bl4ckv0id",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2230"
+ },
+ "flow": {
+  "name": "Wifi toast message",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wi-Fi On: $wifi_ssid"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Bármely hálózat"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

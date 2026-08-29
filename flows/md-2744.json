@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Activate Android Auto server unit"
+ },
+ "description": {
+  "en": "Trigger: quick tile, quick tile. 2 steps. Adapted from a MacroDroid template by iamgabrieler (#2744, 19 stars)."
+ },
+ "tags": [
+  "quick-setting-tiles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2744,
+  "author": "iamgabrieler",
+  "stars": 19,
+  "url": "https://templates.macrodroid.com/view/2744"
+ },
+ "flow": {
+  "name": "Activate Android Auto server unit",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "am start-foreground-service -W com.google.android.projection.gearhead/com.google.android.projection.gearhead.companion.DeveloperHeadUnitNetworkService"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "am stop-service com.google.android.projection.gearhead/com.google.android.projection.gearhead.companion.DeveloperHeadUnitNetworkService"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   },
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

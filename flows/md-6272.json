@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Sounds When connect Charge."
+ },
+ "description": {
+  "en": "Trigger: power, power. 4 steps. Adapted from a MacroDroid template by hightiago (#6272, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6272,
+  "author": "hightiago",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6272"
+ },
+ "flow": {
+  "name": "Sounds When connect Charge.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Bateria Completa."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Bateria em 15%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

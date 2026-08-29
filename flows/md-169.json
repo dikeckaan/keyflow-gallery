@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "Spy conversations"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by pqL (#169, 123 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 169,
+  "author": "pqL",
+  "stars": 123,
+  "url": "https://templates.macrodroid.com/view/169"
+ },
+ "flow": {
+  "name": "Spy conversations",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RECORD_AUDIO",
+    "params": {
+     "seconds": "300",
+     "name": ""
+    },
+    "var": "recording"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

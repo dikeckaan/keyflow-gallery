@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Audio Feedback (similar as iOS Spotify)"
+ },
+ "description": {
+  "en": "Trigger: key, key. 3 steps. Adapted from a MacroDroid template by nattadasu (#9783, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9783,
+  "author": "nattadasu",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9783"
+ },
+ "flow": {
+  "name": "Audio Feedback (similar as iOS Spotify)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

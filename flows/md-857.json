@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Automatic navigation start in car - Waze"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 2 steps. Adapted from a MacroDroid template by Sedhadi (#857, 94 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 857,
+  "author": "Sedhadi",
+  "stars": 94,
+  "url": "https://templates.macrodroid.com/view/857"
+ },
+ "flow": {
+  "name": "Automatic navigation start in car - Waze",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "waze://?favorite=Work&navigate=yes"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "waze://?favorite=Home&navigate=yes"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:IKCO"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

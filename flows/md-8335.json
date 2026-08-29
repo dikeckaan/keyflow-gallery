@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Screen off"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by jai raj (#8335, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8335,
+  "author": "jai raj",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8335"
+ },
+ "flow": {
+  "name": "Screen off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

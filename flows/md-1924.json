@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Spotify6"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 2 steps. Adapted from a MacroDroid template by zhn (#1924, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1924,
+  "author": "zhn",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1924"
+ },
+ "flow": {
+  "name": "Spotify6",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "70"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Zihni Kulaklık"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

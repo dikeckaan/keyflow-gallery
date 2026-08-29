@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Stop SOS torch 📢🔦"
+ },
+ "description": {
+  "en": "Trigger: key. 2 steps. Adapted from a MacroDroid template by Monte (#7188, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7188,
+  "author": "Monte",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7188"
+ },
+ "flow": {
+  "name": "Stop SOS torch 📢🔦",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Stop SOS",
+     "text": "Do you want to stop the SOS?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "[ROOT] Wifi switching, android 10+ no helper 🇷🇺"
+ },
+ "description": {
+  "en": "Trigger: manual. 5 steps. Adapted from a MacroDroid template by iNemoS*45Rus (#6915, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6915,
+  "author": "iNemoS*45Rus",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/6915"
+ },
+ "flow": {
+  "name": "[ROOT] Wifi switching, android 10+ no helper 🇷🇺",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_ON",
+    "var": "wifi_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$wifi_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "svc wifi disable"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "svc wifi enable"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

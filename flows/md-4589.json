@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Bright Screen🔅"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by Fimario (#4589, 16 stars)."
+ },
+ "tags": [
+  "quick-setting-tiles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4589,
+  "author": "Fimario",
+  "stars": 16,
+  "url": "https://templates.macrodroid.com/view/4589"
+ },
+ "flow": {
+  "name": "Bright Screen🔅",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "90"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

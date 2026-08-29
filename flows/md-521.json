@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "IP адрес"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by Faglo (#521, 3 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 521,
+  "author": "Faglo",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/521"
+ },
+ "flow": {
+  "name": "IP адрес",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_IP",
+    "var": "ip"
+   },
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Подключен к $wifi_ssid",
+     "text": "IP адрес: $ip"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Любая сеть"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

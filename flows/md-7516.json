@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Volume buttons to play/pause music ⏯️"
+ },
+ "description": {
+  "en": "Trigger: key, key. 3 steps. Adapted from a MacroDroid template by W!lloO (#7516, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7516,
+  "author": "W!lloO",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7516"
+ },
+ "flow": {
+  "name": "Volume buttons to play/pause music ⏯️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.sonyericsson.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,96 @@
+{
+ "title": {
+  "en": "Office Mode"
+ },
+ "description": {
+  "en": "Trigger: time. 9 steps. Adapted from a MacroDroid template by sp24 (#5982, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5982,
+  "author": "sp24",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5982"
+ },
+ "flow": {
+  "name": "Office Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "Office Volume",
+     "text": "Enable Office volumes?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "15"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "95"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "09:15",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

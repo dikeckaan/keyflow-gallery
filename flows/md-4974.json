@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "Website to check Email Breach/Hack"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by mattymatt (#4974, 13 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4974,
+  "author": "mattymatt",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/4974"
+ },
+ "flow": {
+  "name": "Website to check Email Breach/Hack",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://haveibeenpwned.com/"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

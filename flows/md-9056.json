@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "YouTube Music pause track"
+ },
+ "description": {
+  "en": "Trigger: flip. 3 steps. Adapted from a MacroDroid template by MPalmero (#9056, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9056,
+  "author": "MPalmero",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9056"
+ },
+ "flow": {
+  "name": "YouTube Music pause track",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

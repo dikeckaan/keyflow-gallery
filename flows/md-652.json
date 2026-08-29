@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "Screen still off when phone locked in charge 📴"
+ },
+ "description": {
+  "en": "Trigger: power, power. 6 steps. Adapted from a MacroDroid template by W!lloO (#652, 6 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 652,
+  "author": "W!lloO",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/652"
+ },
+ "flow": {
+  "name": "Screen still off when phone locked in charge 📴",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

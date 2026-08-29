@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "ENCENDER la pantalla al voltear el celular BOCA ARRIBA"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by PieroZV777 (#1992, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1992,
+  "author": "PieroZV777",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1992"
+ },
+ "flow": {
+  "name": "ENCENDER la pantalla al voltear el celular BOCA ARRIBA",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

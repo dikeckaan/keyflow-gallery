@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Nivel batería"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below. 4 steps. Adapted from a MacroDroid template by *** AJCX *** (#3365, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3365,
+  "author": "*** AJCX ***",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3365"
+ },
+ "flow": {
+  "name": "Nivel batería",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Batería al $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Wake on Alert"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by CaptainChris2020 (#4162, 9 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4162,
+  "author": "CaptainChris2020",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/4162"
+ },
+ "flow": {
+  "name": "Wake on Alert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

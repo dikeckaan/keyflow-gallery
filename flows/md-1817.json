@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Подключение питания"
+ },
+ "description": {
+  "en": "Trigger: power, power. 1 steps. Adapted from a MacroDroid template by GrimMessor (#1817, 5 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1817,
+  "author": "GrimMessor",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1817"
+ },
+ "flow": {
+  "name": "Подключение питания",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

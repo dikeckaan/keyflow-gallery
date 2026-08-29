@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "ekranı döndür galeride"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by viski (#5107, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5107,
+  "author": "viski",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5107"
+ },
+ "flow": {
+  "name": "ekranı döndür galeride",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.miui.gallery"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

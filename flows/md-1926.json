@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Lbobobıbıbı ı ıbıbıbıb"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 2 steps. Adapted from a MacroDroid template by zhn (#1926, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1926,
+  "author": "zhn",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1926"
+ },
+ "flow": {
+  "name": "Lbobobıbıbı ı ıbıbıbıb",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "70"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "999"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

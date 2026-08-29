@@ -1,0 +1,64 @@
+{
+ "title": {
+  "en": "Bluetooth On Trigger"
+ },
+ "description": {
+  "en": "Trigger: screen. 5 steps. Adapted from a MacroDroid template by psyduck (#8962, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8962,
+  "author": "psyduck",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/8962"
+ },
+ "flow": {
+  "name": "Bluetooth On Trigger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BLUETOOTH_ON",
+    "var": "bluetooth_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$bluetooth_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "ALLOW"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

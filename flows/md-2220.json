@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "Linterna cuando la pantalla esta bloqueada"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by lotso0115X (#2220, 20 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2220,
+  "author": "lotso0115X",
+  "stars": 20,
+  "url": "https://templates.macrodroid.com/view/2220"
+ },
+ "flow": {
+  "name": "Linterna cuando la pantalla esta bloqueada",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

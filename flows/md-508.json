@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "earphones action"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by gur (#508, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 508,
+  "author": "gur",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/508"
+ },
+ "flow": {
+  "name": "earphones action",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "33"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

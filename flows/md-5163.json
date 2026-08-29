@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Flip DND rev"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by ARCHOS31 (#5163, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5163,
+  "author": "ARCHOS31",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5163"
+ },
+ "flow": {
+  "name": "Flip DND rev",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Charge"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Rem74 (#8589, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8589,
+  "author": "Rem74",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8589"
+ },
+ "flow": {
+  "name": "Charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "dispositif de charge connecté"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

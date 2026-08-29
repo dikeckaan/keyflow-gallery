@@ -1,0 +1,98 @@
+{
+ "title": {
+  "en": "Regular Notice of hour and Battery"
+ },
+ "description": {
+  "en": "Trigger: interval. 12 steps. Adapted from a MacroDroid template by LuanKa (#999, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 999,
+  "author": "LuanKa",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/999"
+ },
+ "flow": {
+  "name": "Regular Notice of hour and Battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "READ_MINUTE",
+    "var": "minute"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$hourHoras e$minuteminutos"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "bateria em$batterypor cento"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

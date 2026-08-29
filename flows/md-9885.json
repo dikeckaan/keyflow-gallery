@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "Alarm volume"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by ffatty (#9885, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9885,
+  "author": "ffatty",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/9885"
+ },
+ "flow": {
+  "name": "Alarm volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Ligar lanterna"
+ },
+ "description": {
+  "en": "Trigger: proximity. 1 steps. Adapted from a MacroDroid template by Manassés (#9504, 6 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9504,
+  "author": "Manassés",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/9504"
+ },
+ "flow": {
+  "name": "Ligar lanterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

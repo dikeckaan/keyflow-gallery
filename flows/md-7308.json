@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "打开MacroDroid侧边栏 v1.0"
+ },
+ "description": {
+  "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by AngeS (#7308, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7308,
+  "author": "AngeS",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7308"
+ },
+ "flow": {
+  "name": "打开MacroDroid侧边栏 v1.0",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$v_SidebarStatus",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "v_SidebarStatus"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "v_SidebarStatus"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

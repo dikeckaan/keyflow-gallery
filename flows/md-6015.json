@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "BOOT SOUND"
+ },
+ "description": {
+  "en": "Trigger: boot. 1 steps. Adapted from a MacroDroid template by afiffebri123 (#6015, 5 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6015,
+  "author": "afiffebri123",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6015"
+ },
+ "flow": {
+  "name": "BOOT SOUND",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Device is Booting"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

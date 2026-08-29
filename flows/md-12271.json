@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "充電器off時画面off"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by momo99 (#12271, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12271,
+  "author": "momo99",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/12271"
+ },
+ "flow": {
+  "name": "充電器off時画面off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

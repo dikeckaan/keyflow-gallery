@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Start CryptoTab"
+ },
+ "description": {
+  "en": "Trigger: boot. 3 steps. Adapted from a MacroDroid template by Dan1 (#9579, 10 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9579,
+  "author": "Dan1",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/9579"
+ },
+ "flow": {
+  "name": "Start CryptoTab",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "CryptoTab",
+     "action": "reset"
+    }
+   },
+   {
+    "type": "STOPWATCH",
+    "params": {
+     "name": "CryptoTab",
+     "action": "start"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pro.cryptotab.android"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

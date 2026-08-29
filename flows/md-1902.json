@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "Auto Default  Music Playing"
+ },
+ "description": {
+  "en": "Trigger: headset. 2 steps. Adapted from a MacroDroid template by sampra (#1902, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1902,
+  "author": "sampra",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1902"
+ },
+ "flow": {
+  "name": "Auto Default  Music Playing",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.sec.android.app.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

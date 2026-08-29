@@ -1,0 +1,64 @@
+{
+ "title": {
+  "en": "automatic hibernation for greenify"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by Giacomo (#6570, 4 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6570,
+  "author": "Giacomo",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6570"
+ },
+ "flow": {
+  "name": "automatic hibernation for greenify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "250"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "FORZA INTERRUZIONE"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "OK"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.android.settings"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

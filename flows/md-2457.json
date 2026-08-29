@@ -1,0 +1,106 @@
+{
+ "title": {
+  "en": "Bip Mezza Ora Domen"
+ },
+ "description": {
+  "en": "Trigger: time, interval. 11 steps. Adapted from a MacroDroid template by raimea (#2457, 1 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2457,
+  "author": "raimea",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2457"
+ },
+ "flow": {
+  "name": "Bip Mezza Ora Domen",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DAY_OF_WEEK",
+    "var": "day_of_week"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$day_of_week",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "9"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "20"
+    }
+   },
+   {
+    "type": "READ_AIRPLANE",
+    "var": "airplane"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$airplane",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "75"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "65"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "09:30",
+    "days": 1
+   },
+   {
+    "type": "INTERVAL",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

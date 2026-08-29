@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "jthings disable 5min"
+ },
+ "description": {
+  "en": "Trigger: time. 2 steps. Adapted from a MacroDroid template by jthings (#8630, 0 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8630,
+  "author": "jthings",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8630"
+ },
+ "flow": {
+  "name": "jthings disable 5min",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "jthings 5min",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "오분 알림을 종료합니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "14:01",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

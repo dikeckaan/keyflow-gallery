@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Perfil Silencio"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by *** AJCX *** (#4257, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4257,
+  "author": "*** AJCX ***",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4257"
+ },
+ "flow": {
+  "name": "Perfil Silencio",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Perfil Silencio activado "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

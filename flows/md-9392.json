@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Anime soud charge"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by rickounette (#9392, 10 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9392,
+  "author": "rickounette",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/9392"
+ },
+ "flow": {
+  "name": "Anime soud charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

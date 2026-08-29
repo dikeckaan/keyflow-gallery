@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Şarj bildirimi"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Ahmet c. (#6265, 13 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6265,
+  "author": "Ahmet c.",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/6265"
+ },
+ "flow": {
+  "name": "Şarj bildirimi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "şarj, $battery"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

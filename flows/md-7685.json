@@ -1,0 +1,126 @@
+{
+ "title": {
+  "en": "On/OFF Fast Charger"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 16 steps. Adapted from a MacroDroid template by SteevManzo (#7685, 14 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7685,
+  "author": "SteevManzo",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/7685"
+ },
+ "flow": {
+  "name": "On/OFF Fast Charger",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Não pode executar Carregando"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.samsung.android.lool"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Bateria"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Mais configurações de bateria"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Carregamento rápido"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "carregamento_rapido"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$carregamento_rapido",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "(Shortcut) Online Orders"
+ },
+ "description": {
+  "en": "Trigger: key, key. 2 steps. Adapted from a MacroDroid template by Necromancer (#12158, 10 stars)."
+ },
+ "tags": [
+  "shopping",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12158,
+  "author": "Necromancer",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/12158"
+ },
+ "flow": {
+  "name": "(Shortcut) Online Orders",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://www.amazon.in/gp/your-account/order-history"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://www.flipkart.com/account/orders"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

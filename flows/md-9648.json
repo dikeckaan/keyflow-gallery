@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "Pega xereta"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 5 steps. Adapted from a MacroDroid template by harleyee (#9648, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9648,
+  "author": "harleyee",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9648"
+ },
+ "flow": {
+  "name": "Pega xereta",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$pega xereta",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Pega xereta",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "Pega xereta",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "pega xereta"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

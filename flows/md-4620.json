@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "하늘이시여 삼성"
+ },
+ "description": {
+  "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by seng (#4620, 3 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4620,
+  "author": "seng",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4620"
+ },
+ "flow": {
+  "name": "하늘이시여 삼성",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.sec.android.app.sbrowser"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "20",
+     "y": "2100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "59"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

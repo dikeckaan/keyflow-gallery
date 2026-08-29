@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "YouTube : Play/Pause ⏯️"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 6 steps. Adapted from a MacroDroid template by W!lloO (#911, 3 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 911,
+  "author": "W!lloO",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/911"
+ },
+ "flow": {
+  "name": "YouTube : Play/Pause ⏯️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.youtube"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

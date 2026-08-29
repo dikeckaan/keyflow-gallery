@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Deschidere Spotify"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 1 steps. Adapted from a MacroDroid template by vLoNN (#1219, 65 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1219,
+  "author": "vLoNN",
+  "stars": 65,
+  "url": "https://templates.macrodroid.com/view/1219"
+ },
+ "flow": {
+  "name": "Deschidere Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:WH-CH500"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

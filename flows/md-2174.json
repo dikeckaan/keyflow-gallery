@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Wave to Click Photo"
+ },
+ "description": {
+  "en": "Trigger: proximity. 2 steps. Adapted from a MacroDroid template by Vinod Acharya (#2174, 71 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2174,
+  "author": "Vinod Acharya",
+  "stars": 71,
+  "url": "https://templates.macrodroid.com/view/2174"
+ },
+ "flow": {
+  "name": "Wave to Click Photo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "CLICKED"
+    }
+   },
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "back"
+    },
+    "var": "photo"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

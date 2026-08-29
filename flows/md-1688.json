@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Wave Control pro lunched"
+ },
+ "description": {
+  "en": "Trigger: headset, bluetooth. 1 steps. Adapted from a MacroDroid template by sampra (#1688, 2 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1688,
+  "author": "sampra",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/1688"
+ },
+ "flow": {
+  "name": "Wave Control pro lunched",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.MarksThinkTank.WaveControlPro"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:CARBT-1234"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

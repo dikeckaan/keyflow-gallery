@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "zoomclass"
+ },
+ "description": {
+  "en": "Trigger: time. 2 steps. Adapted from a MacroDroid template by niranjanfed (#4608, 3 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4608,
+  "author": "niranjanfed",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4608"
+ },
+ "flow": {
+  "name": "zoomclass",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://us04web.zoom.us/j/5263764665"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "08:05",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Next Video/Music by Shake"
+ },
+ "description": {
+  "en": "Trigger: shake, shake, shake. 4 steps. Adapted from a MacroDroid template by Vinod Acharya (#1452, 189 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1452,
+  "author": "Vinod Acharya",
+  "stars": 189,
+  "url": "https://templates.macrodroid.com/view/1452"
+ },
+ "flow": {
+  "name": "Next Video/Music by Shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "SHAKE"
+   },
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

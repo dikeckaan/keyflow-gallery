@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Trigger screen on interval 15 min cycle"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by Lukas_eco (#5553, 1 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5553,
+  "author": "Lukas_eco",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5553"
+ },
+ "flow": {
+  "name": "Trigger screen on interval 15 min cycle",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "15"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "15"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

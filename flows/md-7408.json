@@ -1,0 +1,78 @@
+{
+ "title": {
+  "en": "App installed notification"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed, app installed. 6 steps. Adapted from a MacroDroid template by SensMe.dat (#7408, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7408,
+  "author": "SensMe.dat",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7408"
+ },
+ "flow": {
+  "name": "App installed notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Application installed",
+     "text": "$app was installed"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Application updated",
+     "text": "$app was updated"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Application removed",
+     "text": "$app was removed"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$app was installed"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$app was updated"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$app was removed"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

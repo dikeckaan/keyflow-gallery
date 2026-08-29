@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Wifi Connected"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 2 steps. Adapted from a MacroDroid template by DSJ (#6500, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6500,
+  "author": "DSJ",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6500"
+ },
+ "flow": {
+  "name": "Wifi Connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "와이파이에 연결되었습니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Any Network"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

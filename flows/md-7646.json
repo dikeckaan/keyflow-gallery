@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "יומן הודעות ווצאפ"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by אהרון (#7646, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7646,
+  "author": "אהרון",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/7646"
+ },
+ "flow": {
+  "name": "יומן הודעות ווצאפ",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_text"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_title"
+    }
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "\n"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

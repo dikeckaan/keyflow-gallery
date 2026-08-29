@@ -1,0 +1,153 @@
+{
+ "title": {
+  "en": "Horas by Pina"
+ },
+ "description": {
+  "en": "Trigger: time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time, time. 7 steps. Adapted from a MacroDroid template by Joao Banana (#9231, 2 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9231,
+  "author": "Joao Banana",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9231"
+ },
+ "flow": {
+  "name": "Horas by Pina",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$hour"
+    },
+    "var": "TC"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "São : $TC horas"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "São $TC horas"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "06:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "08:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "09:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "10:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "11:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "12:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "13:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "14:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "15:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "16:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "17:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "18:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "19:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "20:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "21:00",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

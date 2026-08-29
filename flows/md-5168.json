@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "AUTO MAX ALARM VOLUME"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by gogorama (#5168, 2 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5168,
+  "author": "gogorama",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5168"
+ },
+ "flow": {
+  "name": "AUTO MAX ALARM VOLUME",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.google.android.deskclock"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

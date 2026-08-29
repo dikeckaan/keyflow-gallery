@@ -1,0 +1,76 @@
+{
+ "title": {
+  "en": "BlackPlayer Automatico"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 8 steps. Adapted from a MacroDroid template by Saicobo (#3412, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3412,
+  "author": "Saicobo",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/3412"
+ },
+ "flow": {
+  "name": "BlackPlayer Automatico",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "15"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "320"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.kodarkooperativet.blackplayerex"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

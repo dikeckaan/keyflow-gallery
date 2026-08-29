@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Secret"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by Rishabh1410 (#6528, 5 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6528,
+  "author": "Rishabh1410",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/6528"
+ },
+ "flow": {
+  "name": "Secret",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BLUETOOTH_ON",
+    "var": "bluetooth_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$bluetooth_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Error",
+     "text": "Unfortunately app is Stopped Working"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.gm,com.asus.aihome,com.android.settings,com.ocapps.routerpage,com.microsoft.teams"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

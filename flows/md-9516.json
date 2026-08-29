@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "3Mac odeon"
+ },
+ "description": {
+  "en": "Trigger: boot, app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9516, 10 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9516,
+  "author": "SuperTv",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/9516"
+ },
+ "flow": {
+  "name": "3Mac odeon",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0 address ec:2c:ba:31:15:91\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.tv.odeon"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "зарятка\\charging"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below. 3 steps. Adapted from a MacroDroid template by redne (#1750, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1750,
+  "author": "redne",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1750"
+ },
+ "flow": {
+  "name": "зарятка\\charging",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "зарядка $battery%",
+     "text": ">20%"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "15"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

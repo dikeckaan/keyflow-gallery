@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Lade Begrüßung"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Linopix (#7371, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7371,
+  "author": "Linopix",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7371"
+ },
+ "flow": {
+  "name": "Lade Begrüßung",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "$battery %",
+     "text": "Du Hast Gerade $battery % dein Handy wird Geladen"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

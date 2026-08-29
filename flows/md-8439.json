@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Pavlok3 - Discord Notification"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by Nexs (#8439, 6 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8439,
+  "author": "Nexs",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/8439"
+ },
+ "flow": {
+  "name": "Pavlok3 - Discord Notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "com.pavlok.pavlokcore.WIDGET_VIBRATE",
+     "data": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1250"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "com.pavlok.pavlokcore.WIDGET_VIBRATE",
+     "data": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.discord"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

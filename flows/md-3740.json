@@ -1,0 +1,72 @@
+{
+ "title": {
+  "en": "No more battery in games... 🎮"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below. 7 steps. Adapted from a MacroDroid template by W!lloO (#3740, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3740,
+  "author": "W!lloO",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3740"
+ },
+ "flow": {
+  "name": "No more battery in games... 🎮",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.sega.sonicboomandroid"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery level low ($battery%)\nPlease charge your device!"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Battery level low ($battery%)"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "9"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

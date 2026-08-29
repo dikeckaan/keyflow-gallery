@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "app update on schedule"
+ },
+ "description": {
+  "en": "Trigger: time. 7 steps. Adapted from a MacroDroid template by trenthelms (#2936, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2936,
+  "author": "trenthelms",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2936"
+ },
+ "flow": {
+  "name": "app update on schedule",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.vending"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "160",
+     "y": "250"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "My apps & games"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Update all"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "21:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

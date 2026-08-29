@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Proxim wave screen on"
+ },
+ "description": {
+  "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by VencDee (#2568, 5 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2568,
+  "author": "VencDee",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/2568"
+ },
+ "flow": {
+  "name": "Proxim wave screen on",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

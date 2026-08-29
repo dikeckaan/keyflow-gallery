@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Door open"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by Roger85 (#7938, 1 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7938,
+  "author": "Roger85",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7938"
+ },
+ "flow": {
+  "name": "Door open",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "front door open"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.brilliantlighting.brain"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Remote chrome auto launch"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Deadpool24700 (#9109, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9109,
+  "author": "Deadpool24700",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9109"
+ },
+ "flow": {
+  "name": "Remote chrome auto launch",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Gigabyte Gaming Monster"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.chromeremotedesktop"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

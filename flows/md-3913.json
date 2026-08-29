@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "iptv launcher"
+ },
+ "description": {
+  "en": "Trigger: interval. 7 steps. Adapted from a MacroDroid template by jayneek (#3913, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3913,
+  "author": "jayneek",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3913"
+ },
+ "flow": {
+  "name": "iptv launcher",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.nst.iptvsmarterstvbox"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "IPTV Smarters Pro"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "FAVOURITES"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Now: SportsCenter"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

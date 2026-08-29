@@ -1,0 +1,95 @@
+{
+ "title": {
+  "en": "Music/Media Headphone Volume Controller"
+ },
+ "description": {
+  "en": "Trigger: headset, key. 9 steps. Adapted from a MacroDroid template by Eyarowen (#8129, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8129,
+  "author": "Eyarowen",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8129"
+ },
+ "flow": {
+  "name": "Music/Media Headphone Volume Controller",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "==",
+     "right": "75"
+    }
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "🎵 Headphone Volume Controller",
+     "text": "High volume is detected and may affect your hearing. Reduce the volume?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "60"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Volume set to $volume% as default."
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

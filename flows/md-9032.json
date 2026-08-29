@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "NoSleepWhileNoteTaking"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by mimikaki (#9032, 2 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9032,
+  "author": "mimikaki",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9032"
+ },
+ "flow": {
+  "name": "NoSleepWhileNoteTaking",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.microsoft.office.onenote"
+    }
+   },
+   {
+    "type": "KEEP_AWAKE",
+    "params": {
+     "seconds": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.microsoft.office.onenote"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Song Name Spotify"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by Caio Rossi (#9411, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9411,
+  "author": "Caio Rossi",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9411"
+ },
+ "flow": {
+  "name": "Song Name Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_text - $not_title"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.spotify.music"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

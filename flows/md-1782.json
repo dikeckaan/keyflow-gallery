@@ -1,0 +1,80 @@
+{
+ "title": {
+  "en": "Whatsapp Direct"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 7 steps. Adapted from a MacroDroid template by ran777777 (#1782, 13 stars)."
+ },
+ "tags": [
+  "call-handling",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1782,
+  "author": "ran777777",
+  "stars": 13,
+  "url": "https://templates.macrodroid.com/view/1782"
+ },
+ "flow": {
+  "name": "Whatsapp Direct",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "ContactNumber"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "CountryCode"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "CountryCode",
+     "hint": ""
+    },
+    "var": "CountryCode"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "ContactNumber",
+     "hint": ""
+    },
+    "var": "ContactNumber"
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://api.whatsapp.com/send?phone=$CountryCode$ContactNumber"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "ContactNumber"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "CountryCode"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

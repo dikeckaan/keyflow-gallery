@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "TripLog On"
+ },
+ "description": {
+  "en": "Trigger: app foreground, bluetooth. 1 steps. Adapted from a MacroDroid template by hoyafan (#4595, 1 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4595,
+  "author": "hoyafan",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4595"
+ },
+ "flow": {
+  "name": "TripLog On",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "69"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.bizlog.triplog"
+   },
+   {
+    "type": "BLUETOOTH",
+    "param": "in:U2"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Carregador desconectado"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by B3Galahad (#705, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 705,
+  "author": "B3Galahad",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/705"
+ },
+ "flow": {
+  "name": "Carregador desconectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "carregador desconectado, bateria em $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

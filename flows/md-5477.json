@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Flashlight on the lock screen / Lanterna na tela de bloqueio"
+ },
+ "description": {
+  "en": "Trigger: key, key. 3 steps. Adapted from a MacroDroid template by gprimoli (#5477, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5477,
+  "author": "gprimoli",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5477"
+ },
+ "flow": {
+  "name": "Flashlight on the lock screen / Lanterna na tela de bloqueio",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

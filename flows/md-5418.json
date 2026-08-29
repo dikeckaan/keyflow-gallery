@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Launch spotify when headphones are plugged in"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by TurtReynolds (#5418, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5418,
+  "author": "TurtReynolds",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5418"
+ },
+ "flow": {
+  "name": "Launch spotify when headphones are plugged in",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "WhatsApp  read"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by ievan polka (#11598, 3 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11598,
+  "author": "ievan polka",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/11598"
+ },
+ "flow": {
+  "name": "WhatsApp  read",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_title$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,92 @@
+{
+ "title": {
+  "en": "Intents for Intent Radio App 🇷🇺"
+ },
+ "description": {
+  "en": "Trigger: broadcast. 9 steps. Adapted from a MacroDroid template by iNemoS*45Rus (#3951, 9 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3951,
+  "author": "iNemoS*45Rus",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/3951"
+ },
+ "flow": {
+  "name": "Intents for Intent Radio App 🇷🇺",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "О приложении 🇷🇺",
+     "text": "Intent Radio - это приложение для потокового интернет-радио без графического интерфейса пользователя. Оно контролируется исключительно через отправку намерений.\nПриложения автоматизации, такие как Tasker, должны использоваться для управления воспроизведением путем отправки подходящих широковещательных намерений.\n\nЭто приложение должно быть запущено один раз, прежде чем Android доставит намерения в фоновый сервис. Это функция безопасности Android.\n\nПосле этого, в том числе после перезагрузки, запускать это приложение вообще не нужно. Его служба работает в фоновом режиме.\n\nПроигрыватель медиа:\n\nвсе аспекты воспроизведения мультимедиа обрабатываются встроенным медиаплеером Android. Кроме того, также поддерживаются URL списков воспроизведения (где URL / ссылка должна заканчиваться на «.pls» или «.m3u»).\n\nВо время воспроизведения Intent Radio выводит уведомление, нажатие на него останавливает или возобновляет воспроизведение.\n\nИнтенты управления:\n\norg.smblott.intentradio.PLAY\n\nДополнительно:\nurl: URL для воспроизведения\nname: отображаемое имя\n\nЕсли дополнительное имя не указано, то в качестве отображаемого имени используется URL-адрес. если URL не указан, то используется встроенный URL для BBC Radio 4.\n\norg.smblott.intentradio.STOP\n\nОстановите воспроизведение.\n\norg.smblott.intentradio.PAUSE\n\nПриостановить воспроизведение, но только при воспроизведении.\n\norg.smblott.intentradio.RESTART\n\nНачните воспроизведение, но только если оно приостановлено.\n\norg.smblott.intentradio.STATE_REQUEST\n\nПопросите, чтобы Intent Radio передало свое состояние\n\nЭто намерение не требуется для получения обновлений состояния. Intent Radio транслирует свое состояние автоматически каждый раз, когда изменяется его состояние.\n\nИнтент транслируемый радио:\n\norg.smblott.intentradio.STATE\n\nИнформирует слушателей об изменениях в состоянии. \n\nДополнительно:\nstate: текущее состояние\nurl: текущий URL\nname: текущее имя\n\nзначения state:\nstop\nplay\nplay/buffering\nplay/pause\nplay/dim or error"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "About application 🇬🇧",
+     "text": "Intent Radio is an application for streaming Internet radio without a graphical user interface. It is controlled solely by sending intentions.\nAutomation applications such as Tasker should be used to control playback by sending appropriate broadcast intentions.\n\nThis application must be run once before Android delivers intentions to the background service. This is an Android security feature.\n\nAfter that, including after a reboot, you do not need to run this application at all. his service is running in the background.\n\nMedia player:\n\nAll aspects of multimedia playback are handled by the Android built-in media player. in addition, playlist URLs are also supported (where the URL / link must end with “.pls” or “.m3u”).\n\nDuring playback, Intent Radio displays a notification, clicking on it pauses or resumes playback.\n\nIntents of management:\n\norg.smblott.intentradio.PLAY\n\nAdditionally:\nurl: URL to play\nname: display name\n\nif an alternate name is not specified, then the display URL is used. if no URL is specified, then the built-in URL for BBC Radio 4 is used.\n\norg.smblott.intentradio.STOP\n\nStop playback.\n\norg.smblott.intentradio.PAUSE\n\nPause playback, but only during playback.\n\norg.smblott.intentradio.RESTART\n\nStart playback, but only if it is paused.\n\norg.smblott.intentradio.STATE_REQUEST\n\nAsk Intent Radio to broadcast its status\n\nThis intention is not required to receive status updates. Intent Radio broadcasts its state automatically every time its state changes.\n\nIntent broadcast radio:\n\norg.smblott.intentradio.STATE\n\nInforms listeners about changes in state.\n\nAdditionally:\nstate: current state\nurl: current url\nname: current name\n\nstate values:\nstop\nplay\nplay / buffering\nplay / pause\nplay / dim or error"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://play.google.com/store/apps/details?id=org.smblott.intentradioio"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "org.smblott.intentradio.PLAY",
+     "data": "http://iskatel.hostingradio.ru:8015/iskatel-128.mp3"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "org.smblott.intentradio.STOP",
+     "data": ""
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "org.smblott.intentradio.PAUSE",
+     "data": ""
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "org.smblott.intentradio.RESTART",
+     "data": ""
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "org.smblott.intentradio.STATE_REQUEST",
+     "data": ""
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$name\n$state"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "org.smblott.intentradio.STATE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

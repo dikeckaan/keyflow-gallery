@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Perfil Medio"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by *** AJCX *** (#4256, 3 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4256,
+  "author": "*** AJCX ***",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4256"
+ },
+ "flow": {
+  "name": "Perfil Medio",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "50"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "25"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "50"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "50"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "50"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "call",
+     "level": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Perfil Medio activado "
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

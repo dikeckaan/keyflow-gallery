@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Rick Roll Security"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by ACmega (#6083, 2 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6083,
+  "author": "ACmega",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6083"
+ },
+ "flow": {
+  "name": "Rick Roll Security",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Unlockable",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://youtu.be/DLzxrzFCyOs"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.innersloth.spacemafia,com.discord"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

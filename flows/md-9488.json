@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "LIGAR LANTERNA SHAKE"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by MadoxX (#9488, 4 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9488,
+  "author": "MadoxX",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/9488"
+ },
+ "flow": {
+  "name": "LIGAR LANTERNA SHAKE",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

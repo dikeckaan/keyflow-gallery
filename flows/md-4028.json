@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Rotacion de YouTube"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by Marcos Damián (#4028, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4028,
+  "author": "Marcos Damián",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4028"
+ },
+ "flow": {
+  "name": "Rotacion de YouTube",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.vanced.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Takes charge"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Lekisi (#7105, 11 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7105,
+  "author": "Lekisi",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/7105"
+ },
+ "flow": {
+  "name": "Takes charge",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Thank you sir"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Video apps = rotate on (1/2)"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Alcion (#153, 12 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 153,
+  "author": "Alcion",
+  "stars": 12,
+  "url": "https://templates.macrodroid.com/view/153"
+ },
+ "flow": {
+  "name": "Video apps = rotate on (1/2)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "AUTO_ROTATE",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "120"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "org.telegram.plus,com.facebook.katana,com.facebook.orca,com.google.android.apps.plus,com.instagram.android,com.google.android.youtube,com.google.android.apps.photos,com.rahul.videoderbeta,com.twitter.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

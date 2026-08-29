@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Stumm_aus_Woche"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by volli (#4664, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4664,
+  "author": "volli",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4664"
+ },
+ "flow": {
+  "name": "Stumm_aus_Woche",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "06:30",
+    "days": 62
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

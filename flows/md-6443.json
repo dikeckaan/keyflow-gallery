@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Вкл. Зар."
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Cerxio (#6443, 4 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6443,
+  "author": "Cerxio",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/6443"
+ },
+ "flow": {
+  "name": "Вкл. Зар.",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Ты вставил в меня эту штуку. Как мне хорошо."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

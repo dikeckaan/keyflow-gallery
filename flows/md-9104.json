@@ -1,0 +1,128 @@
+{
+ "title": {
+  "en": "Crytotab212"
+ },
+ "description": {
+  "en": "Trigger: interval. 17 steps. Adapted from a MacroDroid template by dopatabe (#9104, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9104,
+  "author": "dopatabe",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9104"
+ },
+ "flow": {
+  "name": "Crytotab212",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pro.cryptotab.android"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "675",
+     "y": "108"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "675",
+     "y": "108"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Beranda"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "350",
+     "y": "1350"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "350",
+     "y": "850"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "184"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

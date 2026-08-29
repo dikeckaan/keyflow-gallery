@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Hold volume up for un-mute"
+ },
+ "description": {
+  "en": "Trigger: key. 7 steps. Adapted from a MacroDroid template by Xane_MM (#6244, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6244,
+  "author": "Xane_MM",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6244"
+ },
+ "flow": {
+  "name": "Hold volume up for un-mute",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Calls and notifications will play sound"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "150"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

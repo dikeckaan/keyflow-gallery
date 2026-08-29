@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Sleep as Android - Check"
+ },
+ "description": {
+  "en": "Trigger: airplane. 3 steps. Adapted from a MacroDroid template by Der_Kney (#1862, 0 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1862,
+  "author": "Der_Kney",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1862"
+ },
+ "flow": {
+  "name": "Sleep as Android - Check",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "AIRPLANE",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

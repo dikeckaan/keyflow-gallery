@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "Wi-Fi Connected Name"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid. 4 steps. Adapted from a MacroDroid template by seamus911 (#5464, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5464,
+  "author": "seamus911",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5464"
+ },
+ "flow": {
+  "name": "Wi-Fi Connected Name",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "You are now connected to $wifi_ssid."
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Wi-Fi Connected",
+     "text": "You are now connected to $wifi_ssid."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "Any Network"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

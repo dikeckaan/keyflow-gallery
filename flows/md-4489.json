@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Payback"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by AD2007 (#4489, 1 stars)."
+ },
+ "tags": [
+  "shopping",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4489,
+  "author": "AD2007",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4489"
+ },
+ "flow": {
+  "name": "Payback",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BLUETOOTH_ON",
+    "var": "bluetooth_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$bluetooth_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "BLUETOOTH_SET",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "de.payback.client.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

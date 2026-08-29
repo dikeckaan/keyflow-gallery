@@ -1,0 +1,34 @@
+{
+ "title": {
+  "en": "Homebildschirm"
+ },
+ "description": {
+  "en": "Trigger: screen. 1 steps. Adapted from a MacroDroid template by JH1 (#5544, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5544,
+  "author": "JH1",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5544"
+ },
+ "flow": {
+  "name": "Homebildschirm",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Water Reminder"
+ },
+ "description": {
+  "en": "Trigger: interval. 1 steps. Adapted from a MacroDroid template by Venom Hack (#9529, 22 stars)."
+ },
+ "tags": [
+  "health-fitness",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9529,
+  "author": "Venom Hack",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/9529"
+ },
+ "flow": {
+  "name": "Water Reminder",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Drink Water💧"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Ok Google Screen Off"
+ },
+ "description": {
+  "en": "Trigger: screen. 5 steps. Adapted from a MacroDroid template by Durocks (#1837, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1837,
+  "author": "Durocks",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/1837"
+ },
+ "flow": {
+  "name": "Ok Google Screen Off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

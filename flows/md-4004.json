@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Whatsappxtelegram"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by viniciotricolor (#4004, 2 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4004,
+  "author": "viniciotricolor",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4004"
+ },
+ "flow": {
+  "name": "Whatsappxtelegram",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "telegram é bem melhor"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

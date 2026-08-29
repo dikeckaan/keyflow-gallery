@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "App Icon creator"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by pandapool (#4206, 7 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4206,
+  "author": "pandapool",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/4206"
+ },
+ "flow": {
+  "name": "App Icon creator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.arlosoft.macrodroid"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Battery30%-Noti"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by DSJ (#6599, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6599,
+  "author": "DSJ",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/6599"
+ },
+ "flow": {
+  "name": "Battery30%-Noti",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "배터리가 30% 남았습니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "30"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

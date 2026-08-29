@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "подключение зарядного устройства"
+ },
+ "description": {
+  "en": "Trigger: power, power. 3 steps. Adapted from a MacroDroid template by danil fm (#6183, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6183,
+  "author": "danil fm",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6183"
+ },
+ "flow": {
+  "name": "подключение зарядного устройства",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "От души братан. Спасибо что поставил меня на зарядку"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

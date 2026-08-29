@@ -1,0 +1,101 @@
+{
+ "title": {
+  "en": "BATTERY🔋"
+ },
+ "description": {
+  "en": "Trigger: power, power. 10 steps. Adapted from a MacroDroid template by jpastos (#8633, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8633,
+  "author": "jpastos",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8633"
+ },
+ "flow": {
+  "name": "BATTERY🔋",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Συνδέθηκε στο ρεύμα ⚡🔋🔌🔁"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Η μπαταρία ξεκίνησε να φορτίζει "
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Αποσυνδεθηκε απο το ρεύμα ⚡ 🔋 🔌 🔁 "
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Η φόρτιση σταμάτησε. Αποσυνδέθηκε από το ρεύμα "
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

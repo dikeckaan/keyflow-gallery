@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Read notified application name"
+ },
+ "description": {
+  "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by mcicekler (#1032, 35 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1032,
+  "author": "mcicekler",
+  "stars": 35,
+  "url": "https://templates.macrodroid.com/view/1032"
+ },
+ "flow": {
+  "name": "Read notified application name",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_app"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

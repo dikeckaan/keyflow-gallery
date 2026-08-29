@@ -1,0 +1,76 @@
+{
+ "title": {
+  "en": "Wifi_connecton_aleat"
+ },
+ "description": {
+  "en": "Trigger: wifi ssid, network. 7 steps. Adapted from a MacroDroid template by Kamamasa (#8123, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8123,
+  "author": "Kamamasa",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8123"
+ },
+ "flow": {
+  "name": "Wifi_connecton_aleat",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_WIFI_SSID",
+    "var": "wifi_ssid"
+   },
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "!=",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$ssidから切断されました"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$wifi_ssid"
+    },
+    "var": "ssid"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$wifi_ssidに接続されています"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "WIFI_SSID",
+    "param": "ネットワーク指定なし"
+   },
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

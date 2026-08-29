@@ -1,0 +1,78 @@
+{
+ "title": {
+  "en": "Patternlock unlock lock - ROOT"
+ },
+ "description": {
+  "en": "Trigger: network, wifi ssid. 6 steps. Adapted from a MacroDroid template by Jürgen (#458, 14 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 458,
+  "author": "Jürgen",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/458"
+ },
+ "flow": {
+  "name": "Patternlock unlock lock - ROOT",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "!=",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "su -c locksettings set-pattern xxxx(x)"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "!=",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "su -c locksettings clear --old xxxx(x)"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NETWORK",
+    "param": "none"
+   },
+   {
+    "type": "WIFI_SSID",
+    "param": "Jegliches Netz"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

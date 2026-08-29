@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Swipepad° Plasma 💀"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Marlynn Swanigan (#5891, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5891,
+  "author": "Marlynn Swanigan",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5891"
+ },
+ "flow": {
+  "name": "Swipepad° Plasma 💀",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Warning!: Swipepad fired!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "mobi.conduction.swipepad.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

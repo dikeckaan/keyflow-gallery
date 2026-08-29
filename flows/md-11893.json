@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "NFC to google home routine"
+ },
+ "description": {
+  "en": "Trigger: nfc tag. 6 steps. Adapted from a MacroDroid template by Lonewolf438 (#11893, 61 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11893,
+  "author": "Lonewolf438",
+  "stars": 61,
+  "url": "https://templates.macrodroid.com/view/11893"
+ },
+ "flow": {
+  "name": "NFC to google home routine",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.apps.googleassistant"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "600"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "14"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "SET THE NAME OF YOUR ROUTINE"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NFC_TAG",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

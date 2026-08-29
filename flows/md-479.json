@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "Change song ⏮️⏭️ V1 : Locked screen (Volume buttons)"
+ },
+ "description": {
+  "en": "Trigger: key, key. 6 steps. Adapted from a MacroDroid template by W!lloO (#479, 62 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 479,
+  "author": "W!lloO",
+  "stars": 62,
+  "url": "https://templates.macrodroid.com/view/479"
+ },
+ "flow": {
+  "name": "Change song ⏮️⏭️ V1 : Locked screen (Volume buttons)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   },
+   {
+    "type": "MEDIA_PREV"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

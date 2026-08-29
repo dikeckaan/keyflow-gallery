@@ -1,0 +1,48 @@
+{
+ "title": {
+  "en": "abrir wasthapp"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by edrey2007 (#2432, 4 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2432,
+  "author": "edrey2007",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/2432"
+ },
+ "flow": {
+  "name": "abrir wasthapp",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_AIRPLANE",
+    "var": "airplane"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$airplane",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

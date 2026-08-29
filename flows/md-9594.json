@@ -1,0 +1,79 @@
+{
+ "title": {
+  "en": "電話アプリを定期的に起動"
+ },
+ "description": {
+  "en": "Trigger: interval. 9 steps. Adapted from a MacroDroid template by マイケル (#9594, 8 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9594,
+  "author": "マイケル",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/9594"
+ },
+ "flow": {
+  "name": "電話アプリを定期的に起動",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "org.linphone"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "戻る"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "240"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

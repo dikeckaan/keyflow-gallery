@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Stumm_an_WE"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by volli (#4661, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4661,
+  "author": "volli",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4661"
+ },
+ "flow": {
+  "name": "Stumm_an_WE",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 96
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

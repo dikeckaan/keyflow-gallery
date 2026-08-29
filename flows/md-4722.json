@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Увеличить громкости"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by phloreB (#4722, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4722,
+  "author": "phloreB",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4722"
+ },
+ "flow": {
+  "name": "Увеличить громкости",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "58"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

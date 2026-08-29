@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Charger connected"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by эрика (#9251, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9251,
+  "author": "эрика",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9251"
+ },
+ "flow": {
+  "name": "Charger connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

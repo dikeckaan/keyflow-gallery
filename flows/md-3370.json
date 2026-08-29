@@ -1,0 +1,64 @@
+{
+ "title": {
+  "en": "Olvido de teléfono"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 5 steps. Adapted from a MacroDroid template by *** AJCX *** (#3370, 14 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3370,
+  "author": "*** AJCX ***",
+  "stars": 14,
+  "url": "https://templates.macrodroid.com/view/3370"
+ },
+ "flow": {
+  "name": "Olvido de teléfono",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "¡¡¡ ATENCIÓN !!!",
+     "text": "Se olvida su teléfono, recójalo."
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "¡¡Atención!!.   Se olvida su teléfono.   Recójalo, por favor."
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "6000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "10"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "out:fenix 5X Plus"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

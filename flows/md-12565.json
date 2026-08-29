@@ -1,0 +1,163 @@
+{
+ "title": {
+  "en": "RGB Hex Generator"
+ },
+ "description": {
+  "en": "Trigger: manual. 18 steps. Adapted from a MacroDroid template by Emoheadshot (#12565, 4 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 12565,
+  "author": "Emoheadshot",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/12565"
+ },
+ "flow": {
+  "name": "RGB Hex Generator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "FinalValue"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "TempValue"
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "6"
+    }
+   },
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "0",
+     "max": "0"
+    },
+    "var": "NumberOrLetter"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$NumberOrLetter",
+     "op": ">",
+     "right": "0.5"
+    }
+   },
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "1",
+     "max": "6"
+    },
+    "var": "HexNumber"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "[lv=Hex[$HexNumber]]"
+    },
+    "var": "HexLetter"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$HexLetter"
+    },
+    "var": "TempValue"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$FinalValue$TempValue"
+    },
+    "var": "FinalValue"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$NumberOrLetter",
+     "op": "<",
+     "right": "0.5"
+    }
+   },
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "0",
+     "max": "9"
+    },
+    "var": "HexNumber"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$HexNumber"
+    },
+    "var": "TempValue"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$FinalValue$TempValue"
+    },
+    "var": "FinalValue"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "https://www.colorhexa.com/$FinalValue.png"
+    },
+    "var": "Weblink"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$FinalValue"
+    },
+    "var": "RNG-RGB"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "#$FinalValue"
+    },
+    "var": "FinalValue"
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": "$Weblink"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "$Weblink"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

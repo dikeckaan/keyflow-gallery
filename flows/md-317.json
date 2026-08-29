@@ -1,0 +1,116 @@
+{
+ "title": {
+  "en": "App lock-whatsapp(password changes everyday)"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 13 steps. Adapted from a MacroDroid template by deepak027 (#317, 30 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 317,
+  "author": "deepak027",
+  "stars": 30,
+  "url": "https://templates.macrodroid.com/view/317"
+ },
+ "flow": {
+  "name": "App lock-whatsapp(password changes everyday)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DAY_OF_MONTH",
+    "var": "day_of_month"
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "App Locked\nEnter Password"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "app password",
+     "hint": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app password",
+     "op": "==",
+     "right": "27$day_of_month$day_of_month08"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.whatsapp"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Password Match\nApps Lock Now Disabled"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "SET_FLOW_ENABLED",
+    "params": {
+     "name": "App lock-whatsapp",
+     "mode": "on"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$app password",
+     "op": "!=",
+     "right": ""
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Wrong Password!"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "app password"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

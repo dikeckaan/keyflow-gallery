@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "YouTube : Auto play ▶️"
+ },
+ "description": {
+  "en": "Trigger: unlocked, app foreground. 1 steps. Adapted from a MacroDroid template by W!lloO (#1383, 24 stars)."
+ },
+ "tags": [
+  "video",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1383,
+  "author": "W!lloO",
+  "stars": 24,
+  "url": "https://templates.macrodroid.com/view/1383"
+ },
+ "flow": {
+  "name": "YouTube : Auto play ▶️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.youtube"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

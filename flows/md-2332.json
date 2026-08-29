@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "AccessWifi - mobile on v2"
+ },
+ "description": {
+  "en": "Trigger: manual. 4 steps. Adapted from a MacroDroid template by pr3jker (#2332, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2332,
+  "author": "pr3jker",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/2332"
+ },
+ "flow": {
+  "name": "AccessWifi - mobile on v2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "locky"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "wificasa"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

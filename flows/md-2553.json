@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Linterna"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by cynmai (#2553, 31 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2553,
+  "author": "cynmai",
+  "stars": 31,
+  "url": "https://templates.macrodroid.com/view/2553"
+ },
+ "flow": {
+  "name": "Linterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

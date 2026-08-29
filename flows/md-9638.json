@@ -1,0 +1,54 @@
+{
+ "title": {
+  "en": "initiate_flauncher"
+ },
+ "description": {
+  "en": "Trigger: boot. 4 steps. Adapted from a MacroDroid template by dallascaribe (#9638, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9638,
+  "author": "dallascaribe",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9638"
+ },
+ "flow": {
+  "name": "initiate_flauncher",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "me.efesser.flauncher"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "20"
+    }
+   },
+   {
+    "type": "VOLUME_UP"
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,106 @@
+{
+ "title": {
+  "en": "低电量报警器"
+ },
+ "description": {
+  "en": "Trigger: battery below, power, power. 10 steps. Adapted from a MacroDroid template by Honest Life (#4326, 5 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4326,
+  "author": "Honest Life",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/4326"
+ },
+ "flow": {
+  "name": "低电量报警器",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "<",
+     "right": "10"
+    }
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put secure accessibility_display_daltonizer 0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "电量低，请充电"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put secure accessibility_display_daltonizer -1"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "service call SurfaceFlinger 1014 i32 0"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "21"
+   },
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

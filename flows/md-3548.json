@@ -1,0 +1,77 @@
+{
+ "title": {
+  "en": "hetphone"
+ },
+ "description": {
+  "en": "Trigger: headset, headset. 6 steps. Adapted from a MacroDroid template by abdalrahmenMaher (#3548, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3548,
+  "author": "abdalrahmenMaher",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3548"
+ },
+ "flow": {
+  "name": "hetphone",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "hetphone conected"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "hetphone not conected"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   },
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

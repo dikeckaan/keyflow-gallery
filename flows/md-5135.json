@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Smart photo / press long -"
+ },
+ "description": {
+  "en": "Trigger: key. 1 steps. Adapted from a MacroDroid template by grandetilismo (#5135, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5135,
+  "author": "grandetilismo",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5135"
+ },
+ "flow": {
+  "name": "Smart photo / press long -",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "front"
+    },
+    "var": "photo"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "触摸坐标开关"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Honest Life (#4325, 5 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4325,
+  "author": "Honest Life",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/4325"
+ },
+ "flow": {
+  "name": "触摸坐标开关",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put system pointer_location 0"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "settings put system pointer_location 1"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "触摸开关"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

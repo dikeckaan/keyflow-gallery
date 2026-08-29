@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Automatic photo"
+ },
+ "description": {
+  "en": "Trigger: proximity. 1 steps. Adapted from a MacroDroid template by Fimario (#4567, 11 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4567,
+  "author": "Fimario",
+  "stars": 11,
+  "url": "https://templates.macrodroid.com/view/4567"
+ },
+ "flow": {
+  "name": "Automatic photo",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "front"
+    },
+    "var": "photo"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

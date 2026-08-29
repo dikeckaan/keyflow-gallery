@@ -1,0 +1,175 @@
+{
+ "title": {
+  "en": "Auto Backup Newly Installed & Updated Apps via SAI"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed. 22 steps. Adapted from a MacroDroid template by AutoBot54 (#11810, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11810,
+  "author": "AutoBot54",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/11810"
+ },
+ "flow": {
+  "name": "Auto Backup Newly Installed & Updated Apps via SAI",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$app"
+    },
+    "var": "App_Installed_Name"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "$app"
+    },
+    "var": "App_Updated_Name"
+   },
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "App Backup",
+     "text": "Do you want to Backup this $app?"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.aefyr.sai"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "6000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Backup"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Search apps"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": "$App_Installed_Name$App_Updated_Name"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TYPE_TEXT",
+    "params": {
+     "text": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "$App_Installed_Name$App_Updated_Name"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Backup"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Backup"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "App_Installed_Name"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "App_Updated_Name"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

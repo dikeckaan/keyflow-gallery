@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Auto Notify New Installed App"
+ },
+ "description": {
+  "en": "Trigger: app installed, app installed. 1 steps. Adapted from a MacroDroid template by HADIZGAMER06 (#8992, 3 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8992,
+  "author": "HADIZGAMER06",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8992"
+ },
+ "flow": {
+  "name": "Auto Notify New Installed App",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Package Installer",
+     "text": "New app installed. "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   },
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

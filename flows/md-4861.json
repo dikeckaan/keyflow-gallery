@@ -1,0 +1,265 @@
+{
+ "title": {
+  "en": "Bish AFK Kill"
+ },
+ "description": {
+  "en": "Trigger: manual. 36 steps. Adapted from a MacroDroid template by MistAlex (#4861, 10 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4861,
+  "author": "MistAlex",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/4861"
+ },
+ "flow": {
+  "name": "Bish AFK Kill",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "bot started"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "640"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "200",
+     "y": "640"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1878",
+     "y": "420"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1878",
+     "y": "420"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1878",
+     "y": "420"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1878",
+     "y": "420"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2250"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "20"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1700",
+     "y": "230"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "430",
+     "y": "780"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "430",
+     "y": "780"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "430",
+     "y": "780"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "430",
+     "y": "780"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1880",
+     "y": "225"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1880",
+     "y": "225"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "100"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1880",
+     "y": "225"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1880",
+     "y": "225"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   },
+   {
+    "type": "LOG",
+    "params": {
+     "text": "bot ended"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

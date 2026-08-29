@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Quit Apps Pt 4"
+ },
+ "description": {
+  "en": "Trigger: manual. 6 steps. Adapted from a MacroDroid template by MadHater (#4284, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4284,
+  "author": "MadHater",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/4284"
+ },
+ "flow": {
+  "name": "Quit Apps Pt 4",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Recents"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "745",
+     "y": "2288"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "4000"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Tor"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

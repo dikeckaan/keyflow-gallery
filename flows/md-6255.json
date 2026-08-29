@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Charge pop message and speek a charge concocted"
+ },
+ "description": {
+  "en": "Trigger: power. 4 steps. Adapted from a MacroDroid template by nhj (#6255, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6255,
+  "author": "nhj",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6255"
+ },
+ "flow": {
+  "name": "Charge pop message and speek a charge concocted",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "charge full karo mojy"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Volume buttons = Camera 📷"
+ },
+ "description": {
+  "en": "Trigger: key, key. 6 steps. Adapted from a MacroDroid template by W!lloO (#966, 86 stars)."
+ },
+ "tags": [
+  "photography",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 966,
+  "author": "W!lloO",
+  "stars": 86,
+  "url": "https://templates.macrodroid.com/view/966"
+ },
+ "flow": {
+  "name": "Volume buttons = Camera 📷",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "!=",
+     "right": "com.sonyericsson.android.camera"
+    }
+   },
+   {
+    "type": "READ_MUSIC_ACTIVE",
+    "var": "music_active"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$music_active",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "back"
+    },
+    "var": "photo"
+   },
+   {
+    "type": "TAKE_PICTURE",
+    "params": {
+     "facing": "front"
+    },
+    "var": "photo"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   },
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

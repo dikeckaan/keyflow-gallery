@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Notification Sound Off"
+ },
+ "description": {
+  "en": "Trigger: time, time. 2 steps. Adapted from a MacroDroid template by H D (#1317, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1317,
+  "author": "H D",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1317"
+ },
+ "flow": {
+  "name": "Notification Sound Off",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "45"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:30",
+    "days": 127
+   },
+   {
+    "type": "TIME",
+    "param": "05:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

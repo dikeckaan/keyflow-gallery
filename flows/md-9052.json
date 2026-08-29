@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Crypto Miner"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by chelowechek :3 (#9052, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9052,
+  "author": "chelowechek :3",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9052"
+ },
+ "flow": {
+  "name": "Crypto Miner",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pro.cryptotab.android"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "287",
+     "y": "915"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "180"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

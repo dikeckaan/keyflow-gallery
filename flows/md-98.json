@@ -1,0 +1,58 @@
+{
+ "title": {
+  "en": "Кнопка громкости следующего трека"
+ },
+ "description": {
+  "en": "Trigger: key. 5 steps. Adapted from a MacroDroid template by Billard (#98, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 98,
+  "author": "Billard",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/98"
+ },
+ "flow": {
+  "name": "Кнопка громкости следующего трека",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_HEADSET",
+    "var": "headset"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$headset",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "24"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Headphones unplugged"
+ },
+ "description": {
+  "en": "Trigger: headset. 2 steps. Adapted from a MacroDroid template by gur (#510, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 510,
+  "author": "gur",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/510"
+ },
+ "flow": {
+  "name": "Headphones unplugged",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "1"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

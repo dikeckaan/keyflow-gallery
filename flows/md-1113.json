@@ -1,0 +1,112 @@
+{
+ "title": {
+  "en": "Screen Timeout - 10m"
+ },
+ "description": {
+  "en": "Trigger: variable, variable, variable. 11 steps. Adapted from a MacroDroid template by lasagnesaurusrex (#1113, 3 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1113,
+  "author": "lasagnesaurusrex",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1113"
+ },
+ "flow": {
+  "name": "Screen Timeout - 10m",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "IF",
+    "params": {
+     "left": "$decreasing",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_timeout_level",
+     "op": "==",
+     "right": "5"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Attention!"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_timeout_level",
+     "op": "==",
+     "right": "6"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "About to set screen timeout to 10m."
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Setting screen timeout to 10m!"
+    }
+   },
+   {
+    "type": "SCREEN_TIMEOUT",
+    "params": {
+     "seconds": "600"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "4"
+    },
+    "var": "screen_timeout_level"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "VARIABLE",
+    "param": "screen_timeout_level"
+   },
+   {
+    "type": "VARIABLE",
+    "param": "screen_timeout_level"
+   },
+   {
+    "type": "VARIABLE",
+    "param": "screen_timeout_level"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,84 @@
+{
+ "title": {
+  "en": "Al agitar el tlf encender dispositivo compatible con  IFTTT"
+ },
+ "description": {
+  "en": "Trigger: shake. 9 steps. Adapted from a MacroDroid template by crloslm (#4041, 1 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4041,
+  "author": "crloslm",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4041"
+ },
+ "flow": {
+  "name": "Al agitar el tlf encender dispositivo compatible con  IFTTT",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_PROXIMITY",
+    "var": "proximity"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$proximity",
+     "op": "==",
+     "right": "far"
+    }
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "==",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "HTTP_GET",
+    "params": {
+     "url": "Url ifttt"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

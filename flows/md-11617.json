@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Update MD"
+ },
+ "description": {
+  "en": "Trigger: manual. 3 steps. Adapted from a MacroDroid template by Snurre (#11617, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11617,
+  "author": "Snurre",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/11617"
+ },
+ "flow": {
+  "name": "Update MD",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "play.Google.com/store/apps/details?id=com.arlosoft.macrodroid"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "570",
+     "y": "600"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

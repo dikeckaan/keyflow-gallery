@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Wifikopuncaub5v5vyb"
+ },
+ "description": {
+  "en": "Trigger: network. 1 steps. Adapted from a MacroDroid template by zhn (#1925, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1925,
+  "author": "zhn",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1925"
+ },
+ "flow": {
+  "name": "Wifikopuncaub5v5vyb",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NETWORK",
+    "param": "none"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

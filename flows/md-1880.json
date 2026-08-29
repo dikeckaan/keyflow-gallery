@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Tenta abrir app ele fecha!"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 6 steps. Adapted from a MacroDroid template by FederalBru (#1880, 871 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1880,
+  "author": "FederalBru",
+  "stars": 871,
+  "url": "https://templates.macrodroid.com/view/1880"
+ },
+ "flow": {
+  "name": "Tenta abrir app ele fecha!",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "70"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.whatsapp,com.google.android.apps.docs"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

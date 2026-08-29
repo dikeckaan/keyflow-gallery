@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "WhatsApp Messenger Check"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by Santosh Kewat (#1136, 7 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1136,
+  "author": "Santosh Kewat",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/1136"
+ },
+ "flow": {
+  "name": "WhatsApp Messenger Check",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Please check WhatsApp for priority response."
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "WhatsApp",
+     "text": "WhatsApp Priority Message Received"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|ring"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

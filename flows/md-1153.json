@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Dingless remake v3 no duck part 1"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by aygross (#1153, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1153,
+  "author": "aygross",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1153"
+ },
+ "flow": {
+  "name": "Dingless remake v3 no duck part 1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "priority"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Flip flap torch 🔦"
+ },
+ "description": {
+  "en": "Trigger: flip, flip. 3 steps. Adapted from a MacroDroid template by W!lloO (#1045, 3 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1045,
+  "author": "W!lloO",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1045"
+ },
+ "flow": {
+  "name": "Flip flap torch 🔦",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "down"
+   },
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

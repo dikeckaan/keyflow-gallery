@@ -1,0 +1,78 @@
+{
+ "title": {
+  "en": "Check for audio activity utility (ROOT)"
+ },
+ "description": {
+  "en": "Trigger: interval. 7 steps. Adapted from a MacroDroid template by Natrox (#5269, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5269,
+  "author": "Natrox",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5269"
+ },
+ "flow": {
+  "name": "Check for audio activity utility (ROOT)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "dumpsys audio -c | grep ID:"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Audio states",
+     "op": "contains",
+     "right": "state:started"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "Sound active"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Sound active"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

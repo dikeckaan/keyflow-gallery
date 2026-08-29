@@ -31,11 +31,15 @@ function build() {
       hasScript: r.script,
       text: encodeFlow(doc.flow),
       mermaid: toMermaid(doc.flow),
+      source: doc.source || null,
     };
   });
 
-  const index = { version: 1, updated: null, count: items.length, flows: items };
-  fs.writeFileSync(path.join(DOCS, 'index.json'), JSON.stringify(index, null, 2));
+  // index.json: uygulama cekiyor. Sema (mermaid) sayfada var, indekste yok -
+  // 800 akista indeks boyutunu iki katina cikariyordu. Kompakt JSON.
+  const slim = items.map(({ mermaid, ...rest }) => rest);
+  const index = { version: 2, updated: null, count: slim.length, flows: slim };
+  fs.writeFileSync(path.join(DOCS, 'index.json'), JSON.stringify(index));
   fs.writeFileSync(path.join(DOCS, 'gallery.html'), page(items));
   console.log(`${items.length} akis yazildi -> docs/index.json, docs/gallery.html`);
 }

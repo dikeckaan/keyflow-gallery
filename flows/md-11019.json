@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Spotify Auto Fones"
+ },
+ "description": {
+  "en": "Trigger: headset. 3 steps. Adapted from a MacroDroid template by Ângelo Carvalho (#11019, 1 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11019,
+  "author": "Ângelo Carvalho",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/11019"
+ },
+ "flow": {
+  "name": "Spotify Auto Fones",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

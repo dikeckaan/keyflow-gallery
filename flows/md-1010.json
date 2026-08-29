@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Read Deleted Whatsapp Messages"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by mcicekler (#1010, 294 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1010,
+  "author": "mcicekler",
+  "stars": 294,
+  "url": "https://templates.macrodroid.com/view/1010"
+ },
+ "flow": {
+  "name": "Read Deleted Whatsapp Messages",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "$not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

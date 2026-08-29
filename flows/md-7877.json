@@ -1,0 +1,553 @@
+{
+ "title": {
+  "en": "Notificação"
+ },
+ "description": {
+  "en": "Trigger: screen. 87 steps. Adapted from a MacroDroid template by letycia (#7877, 6 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7877,
+  "author": "letycia",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/7877"
+ },
+ "flow": {
+  "name": "Notificação",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Pare de ter medo do que pode dar errado.💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "💬E se empolgue pelo que pode dar certo.💭🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Cada dia 1 degrau.💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Cada degrau uma luta.💪"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "E a cada luta um aprendizado.💫"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Sou mais forte do que penso.🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "E serei mais feliz do que imagino.💭🌇🎡"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "A meta é ser melhor que ontem.💭🌇🎡"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Deus nunca disse que ia ser fácil.💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Ele disse que valeria a pena!💭♥️"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Não aceite ser o mesmo que você foi ontem.💭🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "A única coisa que cai do céu é chuva.🌧🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "O resto é luta!💭🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Nunca desista do seu sonho só por causa💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "...do tempo que vai levar para realizá-lo.🌌🎡💭"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "O tempo vai passar de qualquer forma.⏳🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Enche o peito de coragem e sai pra matar um leão por dia.🦁🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Se você conseguir agradece porquê os leões estão extintos.🦁🛸🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Acorde cedo todos os dias porquê💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "...os sonhos que você tem se não vai realizá dormindo.🥱💭🛸"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Não espere que as coisas aconteçam.💭👽"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "faça acontecer.🪐🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Vai acontecer. Porquê eu vou fazer acontecer!🪐🌇🛸"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Não treine até acertar.💭🌌"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Treine até que seja impossível errar.🛸🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Ainda é muito cedo pra ser tarde demais.💭🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Nada é impossível.🛸"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Tem que acreditar.🌌"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Ouse Fazer.🌌🛸"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Ouse sonhar.💭🎡🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Utilize seu tempo⏳ para fazer algo produtivo.🛸👽🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Você tem duas escolhas fazer agora, ou se arrepender depois.💭🌌"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Eai vai escolher qual?🤷🏽‍♀️💭🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Que o dia comece bem!🎡♥️"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "E termine melhor!🌌🛸♥️"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "não deixe seus sonhos serem apenas sonhos!💭🌌🛸"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Não deixe para amanhã o que você pode fazer hoje.💭🛸🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "A única forma de alcançar o impossível 💬👽🌌"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "É acreditando que é possível.💭🌌🛸"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "ser se quiser ser.💭🌇🪐"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Não importa o que esteja por vir.💬🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Acredite em você.💭🎡🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Cada dia uma luta diferente.🌌"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "A cada dia uma Vitória.🌌"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "insista, persista e não desista.🎡🌌♥️"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "O que você escolhe fazer hoje💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Tem o poder de mudar seu amanhã.💭🎡🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "A tempo de fazer acontecer!💭🌇🪐"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Você quer?💭🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Então faça acontecer!🌇🪐"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Porque a única coisa que cai do céu é chuva.💭🌧🌇🎡"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "É você contra você.💭🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Sempre foi.🌇"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Todo pensamento positivo💬"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Te impulsiona na direção certa.💭🌇♥️"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Sempre pensando nos meus objetivos.💭"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "E correndo atrás🌇♥️"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Você só irá conquistar o que deseja💬🌇"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Quando você se esforçar para isso.💭🌇"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

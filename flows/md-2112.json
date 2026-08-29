@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "Brightness low morning"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 4 steps. Adapted from a MacroDroid template by Erez (#2112, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2112,
+  "author": "Erez",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2112"
+ },
+ "flow": {
+  "name": "Brightness low morning",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "5"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "6"
+    }
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

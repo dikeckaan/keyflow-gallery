@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "自動通知読み上げ"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by terorin (#11882, 0 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11882,
+  "author": "terorin",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/11882"
+ },
+ "flow": {
+  "name": "自動通知読み上げ",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "20"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$not_title"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

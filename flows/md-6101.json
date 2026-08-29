@@ -1,0 +1,104 @@
+{
+ "title": {
+  "en": "Kitap okuma"
+ },
+ "description": {
+  "en": "Trigger: time. 11 steps. Adapted from a MacroDroid template by irsoy (#6101, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6101,
+  "author": "irsoy",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/6101"
+ },
+ "flow": {
+  "name": "Kitap okuma",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Kitap okuma zamanı"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "iyi geceler"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "alarm",
+     "level": "30"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "30"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "30"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "23:10",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

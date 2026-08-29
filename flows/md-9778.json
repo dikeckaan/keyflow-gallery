@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Bloqueio de toques acidentais"
+ },
+ "description": {
+  "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by Fernando Guerreiro (#9778, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9778,
+  "author": "Fernando Guerreiro",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9778"
+ },
+ "flow": {
+  "name": "Bloqueio de toques acidentais",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

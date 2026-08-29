@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Shutdown detect"
+ },
+ "description": {
+  "en": "Trigger: broadcast. 1 steps. Adapted from a MacroDroid template by Lawsonator (#5281, 7 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5281,
+  "author": "Lawsonator",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/5281"
+ },
+ "flow": {
+  "name": "Shutdown detect",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Shutting down"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "android.intent.action.ACTION_SHUTDOWN"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

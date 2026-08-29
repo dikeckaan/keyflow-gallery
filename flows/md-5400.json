@@ -1,0 +1,59 @@
+{
+ "title": {
+  "en": "Devicenameclipcopier"
+ },
+ "description": {
+  "en": "Trigger: proximity. 5 steps. Adapted from a MacroDroid template by ARCHOS31 (#5400, 0 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5400,
+  "author": "ARCHOS31",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/5400"
+ },
+ "flow": {
+  "name": "Devicenameclipcopier",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DEVICE_MODEL",
+    "var": "device_model"
+   },
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "COPY_TO_CLIPBOARD",
+    "params": {
+     "text": "$device_model"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Device name copied to clipboard"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

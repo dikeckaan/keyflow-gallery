@@ -1,0 +1,79 @@
+{
+ "title": {
+  "en": "NavBar For Keboard Enabler"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 8 steps. Adapted from a MacroDroid template by DroidMon (#5347, 2 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5347,
+  "author": "DroidMon",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5347"
+ },
+ "flow": {
+  "name": "NavBar For Keboard Enabler",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pl.damianpiwowarski.keyboardetection"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pl.damianpiwowarski.navbarapps"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "1006",
+     "y": "153"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "General settings"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Change behavior of detecting the keyboard"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "ENABLE"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

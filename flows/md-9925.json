@@ -1,0 +1,39 @@
+{
+ "title": {
+  "en": "Автозапуск"
+ },
+ "description": {
+  "en": "Trigger: unlocked, boot. 1 steps. Adapted from a MacroDroid template by Hadlayner (#9925, 1 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9925,
+  "author": "Hadlayner",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9925"
+ },
+ "flow": {
+  "name": "Автозапуск",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "ru.rt.video.app.tv"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   },
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

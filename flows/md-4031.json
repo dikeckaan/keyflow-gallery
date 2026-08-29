@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Ekran Kilidi Karşılaması"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by BDenizG (#4031, 1 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4031,
+  "author": "BDenizG",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4031"
+ },
+ "flow": {
+  "name": "Ekran Kilidi Karşılaması",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Merhaba Nasıl Yardımcı Olabilirim"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

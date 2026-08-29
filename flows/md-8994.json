@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Bateria carregada"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by odof (#8994, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8994,
+  "author": "odof",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8994"
+ },
+ "flow": {
+  "name": "Bateria carregada",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "carregador desconectado "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

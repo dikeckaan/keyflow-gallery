@@ -1,0 +1,43 @@
+{
+ "title": {
+  "en": "Bildschirm ist cool"
+ },
+ "description": {
+  "en": "Trigger: screen. 2 steps. Adapted from a MacroDroid template by Louis herke (#1905, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1905,
+  "author": "Louis herke",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/1905"
+ },
+ "flow": {
+  "name": "Bildschirm ist cool",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Hallo wenn sie los legen wollen bitte geben sie Louis das Huawei y 6 2019 oder zeichnen sie das richtige Muster ein"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

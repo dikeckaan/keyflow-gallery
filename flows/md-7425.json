@@ -1,0 +1,143 @@
+{
+ "title": {
+  "en": "Peso ideal ❔"
+ },
+ "description": {
+  "en": "Trigger: manual. 16 steps. Adapted from a MacroDroid template by Eduardo R. Silva (#7425, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7425,
+  "author": "Eduardo R. Silva",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7425"
+ },
+ "flow": {
+  "name": "Peso ideal ❔",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Altura"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Altura",
+     "hint": ""
+    },
+    "var": "Altura"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Nome"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Nome",
+     "hint": ""
+    },
+    "var": "Nome"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Escolha"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Escolha",
+     "hint": ""
+    },
+    "var": "Escolha"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Escolha",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "ABS(($Altura-100)-($Altura-150)/4)"
+    },
+    "var": "Soma"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$Soma Kilos"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$Nome, seu peso ideal é de, $Soma kilos"
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$Escolha",
+     "op": "==",
+     "right": "2"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "ABS(($Altura-100)-($Altura-150)/2)+1"
+    },
+    "var": "Soma"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$Soma Kilos"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$Nome, seu peso ideal é de, $Soma kilos"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

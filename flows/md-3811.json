@@ -1,0 +1,75 @@
+{
+ "title": {
+  "en": "Sleep timer for Spotify"
+ },
+ "description": {
+  "en": "Trigger: shake. 8 steps. Adapted from a MacroDroid template by komershanto (#3811, 8 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3811,
+  "author": "komershanto",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/3811"
+ },
+ "flow": {
+  "name": "Sleep timer for Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "55"
+    }
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "count",
+     "hint": ""
+    },
+    "var": "count"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

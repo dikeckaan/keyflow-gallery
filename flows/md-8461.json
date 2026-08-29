@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Charging Popup"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by simpsons (#8461, 4 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8461,
+  "author": "simpsons",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8461"
+ },
+ "flow": {
+  "name": "Charging Popup",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Charging"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

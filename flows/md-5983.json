@@ -1,0 +1,46 @@
+{
+ "title": {
+  "en": "Wave2Wake"
+ },
+ "description": {
+  "en": "Trigger: proximity. 3 steps. Adapted from a MacroDroid template by sp24 (#5983, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5983,
+  "author": "sp24",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5983"
+ },
+ "flow": {
+  "name": "Wave2Wake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

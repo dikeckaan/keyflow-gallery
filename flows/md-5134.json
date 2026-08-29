@@ -1,0 +1,33 @@
+{
+ "title": {
+  "en": "Next Music/Youtube Music by shake"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by grandetilismo (#5134, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5134,
+  "author": "grandetilismo",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/5134"
+ },
+ "flow": {
+  "name": "Next Music/Youtube Music by shake",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MEDIA_NEXT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

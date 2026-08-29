@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "Ekran ışığı açılır-kapanır"
+ },
+ "description": {
+  "en": "Trigger: notification. 6 steps. Adapted from a MacroDroid template by Morgion (#7443, 0 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7443,
+  "author": "Morgion",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/7443"
+ },
+ "flow": {
+  "name": "Ekran ışığı açılır-kapanır",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "20"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

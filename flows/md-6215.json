@@ -1,0 +1,106 @@
+{
+ "title": {
+  "en": "CloudEdge V1.1"
+ },
+ "description": {
+  "en": "Trigger: notification. 15 steps. Adapted from a MacroDroid template by DoreDan (#6215, 7 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6215,
+  "author": "DoreDan",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/6215"
+ },
+ "flow": {
+  "name": "CloudEdge V1.1",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "alarms"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.cloudedge.smarteye"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "HOME"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "DOORBELL RESTARTED"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.cloudedge.smarteye|App is running"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

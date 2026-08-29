@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "app update check(modified)"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by tasjaspruit (#1000, 7 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1000,
+  "author": "tasjaspruit",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/1000"
+ },
+ "flow": {
+  "name": "app update check(modified)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.vending"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "160",
+     "y": "250"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Mijn apps en games"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.android.vending"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

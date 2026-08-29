@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Unlock 🔓"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 4 steps. Adapted from a MacroDroid template by Dharu (#4189, 46 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4189,
+  "author": "Dharu",
+  "stars": 46,
+  "url": "https://templates.macrodroid.com/view/4189"
+ },
+ "flow": {
+  "name": "Unlock 🔓",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "READ_BATTERY_TEMP",
+    "var": "battery_temp"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "500"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Hello   ÐHÄŘÄŇÎ  🔋$battery%   $battery_temp°"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

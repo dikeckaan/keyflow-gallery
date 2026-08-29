@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "SpecsX Fener"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by SpecsX (#2146, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2146,
+  "author": "SpecsX",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/2146"
+ },
+ "flow": {
+  "name": "SpecsX Fener",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

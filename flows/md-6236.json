@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "Default Google Account Passwords"
+ },
+ "description": {
+  "en": "Trigger: manual. 5 steps. Adapted from a MacroDroid template by Vinod Acharya (#6236, 29 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6236,
+  "author": "Vinod Acharya",
+  "stars": 29,
+  "url": "https://templates.macrodroid.com/view/6236"
+ },
+ "flow": {
+  "name": "Default Google Account Passwords",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "CONFIRM",
+    "params": {
+     "title": "      Choose Required Action",
+     "text": "  ↩ For Default Google Account ↪\n\n\n          View/Manage Passwords\n\n                              OR\n\n      Check Security of Passwords\n\n"
+    },
+    "var": "ok"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$ok",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://passwords.google.com/?hl=en"
+    }
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "https://passwords.google.com/checkup/start?"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

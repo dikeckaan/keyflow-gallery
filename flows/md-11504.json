@@ -1,0 +1,99 @@
+{
+ "title": {
+  "en": "Flashlight_Volume_Timeout"
+ },
+ "description": {
+  "en": "Trigger: key. 10 steps. Adapted from a MacroDroid template by IVoidWarranties (#11504, 4 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11504,
+  "author": "IVoidWarranties",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/11504"
+ },
+ "flow": {
+  "name": "Flashlight_Volume_Timeout",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$VarLocalTorchStatus",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "0"
+    },
+    "var": "VarLocalTorchStatus"
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "on"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "1"
+    },
+    "var": "VarLocalTorchStatus"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10000"
+    }
+   },
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "off"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "0"
+    },
+    "var": "VarLocalTorchStatus"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "KEY",
+    "param": "25"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

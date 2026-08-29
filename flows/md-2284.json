@@ -1,0 +1,55 @@
+{
+ "title": {
+  "en": "Signal every hour. Interval Clock"
+ },
+ "description": {
+  "en": "Trigger: interval. 4 steps. Adapted from a MacroDroid template by bendix9009 (#2284, 5 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2284,
+  "author": "bendix9009",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/2284"
+ },
+ "flow": {
+  "name": "Signal every hour. Interval Clock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

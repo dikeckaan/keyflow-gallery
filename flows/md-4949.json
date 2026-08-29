@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Donate! Пожертвовать"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by Brothers Mobile (#4949, 3 stars)."
+ },
+ "tags": [
+  "shopping",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4949,
+  "author": "Brothers Mobile",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4949"
+ },
+ "flow": {
+  "name": "Donate! Пожертвовать",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://www.donationalerts.com/r/brothers_mobile"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,42 @@
+{
+ "title": {
+  "en": "Lecker"
+ },
+ "description": {
+  "en": "Trigger: power. 2 steps. Adapted from a MacroDroid template by Linopix (#7378, 1 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7378,
+  "author": "Linopix",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7378"
+ },
+ "flow": {
+  "name": "Lecker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Danke ",
+     "text": "Danke mHhh das hat gut geschmeckt jetzt habe ich wieder $battery%"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

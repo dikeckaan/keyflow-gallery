@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "Power Mod"
+ },
+ "description": {
+  "en": "Trigger: power, power. 1 steps. Adapted from a MacroDroid template by Kizert (#5849, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5849,
+  "author": "Kizert",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5849"
+ },
+ "flow": {
+  "name": "Power Mod",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "space.linuxct.rogcontroller"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

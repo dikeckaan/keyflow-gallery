@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Ir pra Casa abre GPS"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by adairfolmer (#8481, 4 stars)."
+ },
+ "tags": [
+  "maps-navigation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8481,
+  "author": "adairfolmer",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8481"
+ },
+ "flow": {
+  "name": "Ir pra Casa abre GPS",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "google.navigation:q=Casa"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

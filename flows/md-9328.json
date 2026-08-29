@@ -1,0 +1,66 @@
+{
+ "title": {
+  "en": "Chessica - bee network miner"
+ },
+ "description": {
+  "en": "Trigger: time. 6 steps. Adapted from a MacroDroid template by Chessica (#9328, 3 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9328,
+  "author": "Chessica",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/9328"
+ },
+ "flow": {
+  "name": "Chessica - bee network miner",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "network.bee.app"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "544",
+     "y": "1275"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Done!"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "07:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

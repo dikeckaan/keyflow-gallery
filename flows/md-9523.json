@@ -1,0 +1,41 @@
+{
+ "title": {
+  "en": "DPLMFC"
+ },
+ "description": {
+  "en": "Trigger: boot, app foreground. 1 steps. Adapted from a MacroDroid template by SuperTv (#9523, 9 stars)."
+ },
+ "tags": [
+  "house-home",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9523,
+  "author": "SuperTv",
+  "stars": 9,
+  "url": "https://templates.macrodroid.com/view/9523"
+ },
+ "flow": {
+  "name": "DPLMFC",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "ROOT_SHELL",
+    "params": {
+     "value": "ip link set eth0 down\nip link set eth0  address D0:76:58:44:23:94\nip link set eth0 up"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   },
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.valor.mfc.droid.tvapp.generic,com.mm.droid.livetv.duoprime"
+   }
+  ]
+ },
+ "author": "dikeckaan",
+ "warnRoot": true
+}

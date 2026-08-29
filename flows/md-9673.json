@@ -1,0 +1,40 @@
+{
+ "title": {
+  "en": "auto desligue"
+ },
+ "description": {
+  "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by #RICK (#9673, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9673,
+  "author": "#RICK",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/9673"
+ },
+ "flow": {
+  "name": "auto desligue",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

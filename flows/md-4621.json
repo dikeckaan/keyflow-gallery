@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "하늘이시여 크롬(기본)"
+ },
+ "description": {
+  "en": "Trigger: interval. 7 steps. Adapted from a MacroDroid template by seng (#4621, 3 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4621,
+  "author": "seng",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4621"
+ },
+ "flow": {
+  "name": "하늘이시여 크롬(기본)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WAKE_SCREEN"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.android.chrome"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "http://m.soribada.com/app/event"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "20",
+     "y": "2260"
+    }
+   },
+   {
+    "type": "WAKE_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "58"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

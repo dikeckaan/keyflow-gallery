@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Play media on headphone insert"
+ },
+ "description": {
+  "en": "Trigger: headset. 6 steps. Adapted from a MacroDroid template by messo8080 (#388, 0 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 388,
+  "author": "messo8080",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/388"
+ },
+ "flow": {
+  "name": "Play media on headphone insert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "37"
+    }
+   },
+   {
+    "type": "READ_NETWORK",
+    "var": "network"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$network",
+     "op": "!=",
+     "right": "wifi"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

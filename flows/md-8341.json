@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Screen unlock"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by jai raj (#8341, 4 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8341,
+  "author": "jai raj",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8341"
+ },
+ "flow": {
+  "name": "Screen unlock",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "अबे ओ, कभी फोन को आराम भी दे दिया कर।"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

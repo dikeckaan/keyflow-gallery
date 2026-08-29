@@ -1,0 +1,81 @@
+{
+ "title": {
+  "en": "Spotify Alarm 2⏲️🎶🇬🇧"
+ },
+ "description": {
+  "en": "Trigger: time. 8 steps. Adapted from a MacroDroid template by giovaniq03 (#6398, 6 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6398,
+  "author": "giovaniq03",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/6398"
+ },
+ "flow": {
+  "name": "Spotify Alarm 2⏲️🎶🇬🇧",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Tu Biblioteca"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Liked Songs"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Afterthought"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "00:07",
+    "days": 126
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

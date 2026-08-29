@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Power On"
+ },
+ "description": {
+  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by bigslam (#302, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 302,
+  "author": "bigslam",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/302"
+ },
+ "flow": {
+  "name": "Power On",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

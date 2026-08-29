@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Flashing drawer alert"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 3 steps. Adapted from a MacroDroid template by HSVBamafan (#649, 2 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 649,
+  "author": "HSVBamafan",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/649"
+ },
+ "flow": {
+  "name": "Flashing drawer alert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "5"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "350"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "350"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

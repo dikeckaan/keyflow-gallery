@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "добро пожаловать"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by redne (#1746, 1 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1746,
+  "author": "redne",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1746"
+ },
+ "flow": {
+  "name": "добро пожаловать",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Добро пожаловать"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

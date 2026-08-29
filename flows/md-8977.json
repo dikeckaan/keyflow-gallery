@@ -1,0 +1,65 @@
+{
+ "title": {
+  "en": "Заряженно"
+ },
+ "description": {
+  "en": "Trigger: power, battery below. 5 steps. Adapted from a MacroDroid template by Delt82 (#8977, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8977,
+  "author": "Delt82",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8977"
+ },
+ "flow": {
+  "name": "Заряженно",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$battery",
+     "op": "==",
+     "right": "100"
+    }
+   },
+   {
+    "type": "READ_CHARGING",
+    "var": "charging"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$charging",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "заряженно"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "50"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

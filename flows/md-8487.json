@@ -1,0 +1,45 @@
+{
+ "title": {
+  "en": "Desligar tela agitando"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by adairfolmer (#8487, 4 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8487,
+  "author": "adairfolmer",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8487"
+ },
+ "flow": {
+  "name": "Desligar tela agitando",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

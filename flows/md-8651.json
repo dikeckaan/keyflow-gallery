@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Say Text Battery Charger Connected"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Krishanu Nandy (#8651, 0 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8651,
+  "author": "Krishanu Nandy",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8651"
+ },
+ "flow": {
+  "name": "Say Text Battery Charger Connected",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Battery Charging No Need To Worry"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

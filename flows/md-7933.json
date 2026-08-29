@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "BATTERY %10"
+ },
+ "description": {
+  "en": "Trigger: battery below. 1 steps. Adapted from a MacroDroid template by SAVAŞ03 (#7933, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7933,
+  "author": "SAVAŞ03",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/7933"
+ },
+ "flow": {
+  "name": "BATTERY %10",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "pil yüzde 10"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

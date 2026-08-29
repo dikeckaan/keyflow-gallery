@@ -1,0 +1,47 @@
+{
+ "title": {
+  "en": "Charging Ended"
+ },
+ "description": {
+  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by DSJ (#6496, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6496,
+  "author": "DSJ",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/6496"
+ },
+ "flow": {
+  "name": "Charging Ended",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "$battery% 충전되었습니다."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

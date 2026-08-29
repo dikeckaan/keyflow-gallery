@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Fone desconectado"
+ },
+ "description": {
+  "en": "Trigger: headset. 1 steps. Adapted from a MacroDroid template by Guui ギエルメ (#8451, 3 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8451,
+  "author": "Guui ギエルメ",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/8451"
+ },
+ "flow": {
+  "name": "Fone desconectado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Fone desconectado"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "HEADSET",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

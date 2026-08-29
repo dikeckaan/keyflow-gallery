@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "MIUI Second Space Notification + Sound"
+ },
+ "description": {
+  "en": "Trigger: notification. 2 steps. Adapted from a MacroDroid template by Snufkinn (#2205, 5 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2205,
+  "author": "Snufkinn",
+  "stars": 5,
+  "url": "https://templates.macrodroid.com/view/2205"
+ },
+ "flow": {
+  "name": "MIUI Second Space Notification + Sound",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Second Space",
+     "text": "You have a new notification"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.miui.securitycore"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

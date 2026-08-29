@@ -1,0 +1,44 @@
+{
+ "title": {
+  "en": "Abri  Spotify"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 2 steps. Adapted from a MacroDroid template by Icaro 007 (#7846, 7 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7846,
+  "author": "Icaro 007",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/7846"
+ },
+ "flow": {
+  "name": "Abri  Spotify",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "16"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Mi True Wireless EBs Basic"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

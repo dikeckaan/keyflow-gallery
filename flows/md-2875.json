@@ -1,0 +1,73 @@
+{
+ "title": {
+  "en": "Double Tap On Proximity To Lock The Screen"
+ },
+ "description": {
+  "en": "Trigger: proximity. 7 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2875, 113 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2875,
+  "author": "Ihtsham-ulhuq",
+  "stars": 113,
+  "url": "https://templates.macrodroid.com/view/2875"
+ },
+ "flow": {
+  "name": "Double Tap On Proximity To Lock The Screen",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Lock + 1"
+    },
+    "var": "Lock"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Lock"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "LOCK_SCREEN"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "Lock"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "PROXIMITY",
+    "param": "near"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

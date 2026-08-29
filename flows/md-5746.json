@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Cargando"
+ },
+ "description": {
+  "en": "Trigger: power. 1 steps. Adapted from a MacroDroid template by Javier tecno (#5746, 3 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5746,
+  "author": "Javier tecno",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/5746"
+ },
+ "flow": {
+  "name": "Cargando",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "cargando"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "POWER",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Offline in night, eco mode, save battery"
+ },
+ "description": {
+  "en": "Trigger: time, airplane, time, airplane. 1 steps. Adapted from a MacroDroid template by Lukas_eco (#5551, 1 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5551,
+  "author": "Lukas_eco",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/5551"
+ },
+ "flow": {
+  "name": "Offline in night, eco mode, save battery",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "22:00",
+    "days": 127
+   },
+   {
+    "type": "AIRPLANE",
+    "param": "on"
+   },
+   {
+    "type": "TIME",
+    "param": "05:55",
+    "days": 127
+   },
+   {
+    "type": "AIRPLANE",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

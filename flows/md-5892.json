@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Agent Mode Boot Notification 🕴"
+ },
+ "description": {
+  "en": "Trigger: boot. 1 steps. Adapted from a MacroDroid template by Marlynn Swanigan (#5892, 2 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5892,
+  "author": "Marlynn Swanigan",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/5892"
+ },
+ "flow": {
+  "name": "Agent Mode Boot Notification 🕴",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "Waterproof mode Activated....Girlfriend's mascara mode closed...Push for agent mode tutorial...Warning: Agent mode automatically launches dangerous triggers. In case of accidental launch, DO NOT touch the screen call the police, turn on air conditioning, and evacuate."
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BOOT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

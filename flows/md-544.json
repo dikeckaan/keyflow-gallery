@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "環境別設定"
+ },
+ "description": {
+  "en": "Trigger: variable. 6 steps. Adapted from a MacroDroid template by ynFlare (#544, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 544,
+  "author": "ynFlare",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/544"
+ },
+ "flow": {
+  "name": "環境別設定",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Day time setting"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Night time setting"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Home setting"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Out mode"
+    }
+   },
+   {
+    "type": "RUN_FLOW",
+    "params": {
+     "name": "Job"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "set"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "VARIABLE",
+    "param": "set"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

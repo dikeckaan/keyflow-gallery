@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "Atalho lanterna"
+ },
+ "description": {
+  "en": "Trigger: shake. 1 steps. Adapted from a MacroDroid template by h-cyber (#2715, 2 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2715,
+  "author": "h-cyber",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2715"
+ },
+ "flow": {
+  "name": "Atalho lanterna",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "TORCH",
+    "params": {
+     "mode": "toggle"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

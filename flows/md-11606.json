@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Modo vibración activado y desactivado"
+ },
+ "description": {
+  "en": "Trigger: screen, screen. 4 steps. Adapted from a MacroDroid template by Comglorerate (#11606, 4 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11606,
+  "author": "Comglorerate",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/11606"
+ },
+ "flow": {
+  "name": "Modo vibración activado y desactivado",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "100"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "on"
+   },
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

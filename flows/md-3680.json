@@ -1,0 +1,36 @@
+{
+ "title": {
+  "en": "silent"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 1 steps. Adapted from a MacroDroid template by JirkaN (#3680, 0 stars)."
+ },
+ "tags": [
+  "quick-setting-tiles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3680,
+  "author": "JirkaN",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/3680"
+ },
+ "flow": {
+  "name": "silent",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

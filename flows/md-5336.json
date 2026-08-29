@@ -1,0 +1,85 @@
+{
+ "title": {
+  "en": "Google Translate 🔤"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 9 steps. Adapted from a MacroDroid template by W!lloO (#5336, 6 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5336,
+  "author": "W!lloO",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/5336"
+ },
+ "flow": {
+  "name": "Google Translate 🔤",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "READ_FOREGROUND_APP",
+    "var": "foreground_app"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$foreground_app",
+     "op": "==",
+     "right": "com.google.android.apps.translate"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Tap to enter text"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.apps.translate"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,63 @@
+{
+ "title": {
+  "en": "Zendesk New IT Job Speak notification"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by skay (#1149, 1 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1149,
+  "author": "skay",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/1149"
+ },
+ "flow": {
+  "name": "Zendesk New IT Job Speak notification",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_HOUR",
+    "var": "hour"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": ">=",
+     "right": "7"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$hour",
+     "op": "<",
+     "right": "18"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "You have a New IT Job: "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.zendesk.android"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

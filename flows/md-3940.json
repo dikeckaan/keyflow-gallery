@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Live Channel Remap"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by DeltaS (#3940, 1 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3940,
+  "author": "DeltaS",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/3940"
+ },
+ "flow": {
+  "name": "Live Channel Remap",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.youtube.tv"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "com.google.android.tv"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

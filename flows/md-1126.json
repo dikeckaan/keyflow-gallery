@@ -1,0 +1,193 @@
+{
+ "title": {
+  "en": "Animated Clock (60min interval)"
+ },
+ "description": {
+  "en": "Trigger: interval. 27 steps. Adapted from a MacroDroid template by Ninetynine (#1126, 3 stars)."
+ },
+ "tags": [
+  "personalisation",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1126,
+  "author": "Ninetynine",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/1126"
+ },
+ "flow": {
+  "name": "Animated Clock (60min interval)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "10"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "20"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "20"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "60"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

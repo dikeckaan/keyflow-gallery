@@ -1,0 +1,51 @@
+{
+ "title": {
+  "en": "Pavlok 3 - Element notifications"
+ },
+ "description": {
+  "en": "Trigger: notification. 3 steps. Adapted from a MacroDroid template by AtlasMPav (#8512, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8512,
+  "author": "AtlasMPav",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/8512"
+ },
+ "flow": {
+  "name": "Pavlok 3 - Element notifications",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "com.pavlok.pavlokcore.WIDGET_VIBRATE",
+     "data": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "com.pavlok.pavlokcore.WIDGET_VIBRATE",
+     "data": ""
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "im.vector.app"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

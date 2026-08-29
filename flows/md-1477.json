@@ -1,0 +1,52 @@
+{
+ "title": {
+  "en": "Memomaker"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 3 steps. Adapted from a MacroDroid template by lennart (#1477, 8 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1477,
+  "author": "lennart",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/1477"
+ },
+ "flow": {
+  "name": "Memomaker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "Info",
+     "hint": ""
+    },
+    "var": "Info"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Info",
+     "text": "$Info"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "Info"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

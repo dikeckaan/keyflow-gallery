@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Turn on Wifi"
+ },
+ "description": {
+  "en": "Trigger: app foreground. 1 steps. Adapted from a MacroDroid template by Kay_cee (#4899, 0 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4899,
+  "author": "Kay_cee",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/4899"
+ },
+ "flow": {
+  "name": "Turn on Wifi",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "WIFI_SET",
+    "params": {
+     "mode": "on"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_FOREGROUND",
+    "param": "cn.xender"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

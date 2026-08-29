@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Dice Simulator"
+ },
+ "description": {
+  "en": "Trigger: shake. 3 steps. Adapted from a MacroDroid template by pandapool (#4202, 6 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4202,
+  "author": "pandapool",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/4202"
+ },
+ "flow": {
+  "name": "Dice Simulator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RANDOM",
+    "params": {
+     "min": "1",
+     "max": "12"
+    },
+    "var": "dice"
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "The dice rolled to $dice"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

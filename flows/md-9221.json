@@ -1,0 +1,88 @@
+{
+ "title": {
+  "en": "GU Coolant Over Temperature"
+ },
+ "description": {
+  "en": "Trigger: broadcast, variable. 7 steps. Adapted from a MacroDroid template by pspeirs (#9221, 1 stars)."
+ },
+ "tags": [
+  "auto-vehicles",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9221,
+  "author": "pspeirs",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9221"
+ },
+ "flow": {
+  "name": "GU Coolant Over Temperature",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$local_temp"
+    },
+    "var": "engine_coolant_temperature_torque"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$engine_coolant_temperature_torque",
+     "op": ">",
+     "right": "100.0"
+    }
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$flag_overtemp",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "flag_overtemp"
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "OVER TEMPERATURE ALARM!",
+     "text": "Measured Temp: $engine_coolant_temperature_torque Deg C\nYou should STOP immediately."
+    }
+   },
+   {
+    "type": "END_IF"
+   },
+   {
+    "type": "ELSE"
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "flag_overtemp"
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BROADCAST",
+    "param": "engine_coolant_temperature_torque"
+   },
+   {
+    "type": "VARIABLE",
+    "param": "local_temp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

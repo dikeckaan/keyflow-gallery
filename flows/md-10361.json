@@ -1,0 +1,62 @@
+{
+ "title": {
+  "en": "🟢 Send WhatsApp message to people who are not in your contac"
+ },
+ "description": {
+  "en": "Trigger: shake. 4 steps. Adapted from a MacroDroid template by Carlos Henrique (#10361, 85 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 10361,
+  "author": "Carlos Henrique",
+  "stars": 85,
+  "url": "https://templates.macrodroid.com/view/10361"
+ },
+ "flow": {
+  "name": "🟢 Send WhatsApp message to people who are not in your contac",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "phone_number"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "phone_number",
+     "hint": ""
+    },
+    "var": "phone_number"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$phone_number",
+     "op": ">",
+     "right": "0"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://api.whatsapp.com/send?phone=+$country_code$phone_number"
+    }
+   },
+   {
+    "type": "END_IF"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

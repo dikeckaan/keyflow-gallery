@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "USB & Files explorer 🗂️"
+ },
+ "description": {
+  "en": "Trigger: usb. 1 steps. Adapted from a MacroDroid template by W!lloO (#1598, 6 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1598,
+  "author": "W!lloO",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/1598"
+ },
+ "flow": {
+  "name": "USB & Files explorer 🗂️",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "pl.mkexplorer.kormateusz"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "USB",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

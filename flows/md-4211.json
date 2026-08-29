@@ -1,0 +1,69 @@
+{
+ "title": {
+  "en": "Instant Whatsapp (INDIA Only)"
+ },
+ "description": {
+  "en": "Trigger: quick tile. 6 steps. Adapted from a MacroDroid template by Surojit Bhuimali (#4211, 3 stars)."
+ },
+ "tags": [
+  "social",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4211,
+  "author": "Surojit Bhuimali",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/4211"
+ },
+ "flow": {
+  "name": "Instant Whatsapp (INDIA Only)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": ""
+    },
+    "var": "WhatsappNumber"
+   },
+   {
+    "type": "INPUT_DIALOG",
+    "params": {
+     "title": "WhatsappNumber",
+     "hint": ""
+    },
+    "var": "WhatsappNumber"
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://api.whatsapp.com/send?phone=+91$WhatsappNumber"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "Whatsapp"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1500"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "QUICK_TILE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

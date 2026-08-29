@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Screen📱"
+ },
+ "description": {
+  "en": "Trigger: unlocked. 1 steps. Adapted from a MacroDroid template by Galaxy111 (#8571, 0 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8571,
+  "author": "Galaxy111",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/8571"
+ },
+ "flow": {
+  "name": "Screen📱",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Open screen window",
+     "text": " Welcome! 😁"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "UNLOCKED"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

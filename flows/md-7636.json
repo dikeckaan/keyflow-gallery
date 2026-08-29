@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Notification Log"
+ },
+ "description": {
+  "en": "Trigger: notification. 1 steps. Adapted from a MacroDroid template by SmartAbhishek (#7636, 147 stars)."
+ },
+ "tags": [
+  "communication",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7636,
+  "author": "SmartAbhishek",
+  "stars": 147,
+  "url": "https://templates.macrodroid.com/view/7636"
+ },
+ "flow": {
+  "name": "Notification Log",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LOG",
+    "params": {
+     "text": "📌 $not_app --> $not_title --> $not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "com.whatsapp"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,32 @@
+{
+ "title": {
+  "en": "Switch The Safety Notification Linker"
+ },
+ "description": {
+  "en": "Trigger: manual. 1 steps. Adapted from a MacroDroid template by Marlynn Swanigan (#7279, 3 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7279,
+  "author": "Marlynn Swanigan",
+  "stars": 3,
+  "url": "https://templates.macrodroid.com/view/7279"
+ },
+ "flow": {
+  "name": "Switch The Safety Notification Linker",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "co.uk.captainstu72.homeswitch"
+    }
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,61 @@
+{
+ "title": {
+  "en": "\"Notification\" Pop-Up - Update"
+ },
+ "description": {
+  "en": "Trigger: notification. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#4217, 59 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4217,
+  "author": "Ihtsham-ulhuq",
+  "stars": 59,
+  "url": "https://templates.macrodroid.com/view/4217"
+ },
+ "flow": {
+  "name": "\"Notification\" Pop-Up - Update",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_LOCKED",
+    "var": "locked"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$locked",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "!=",
+     "right": "priority"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_app= $not_text"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": ""
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

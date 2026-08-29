@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "Night Mode Volume"
+ },
+ "description": {
+  "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by Dharu (#4188, 8 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4188,
+  "author": "Dharu",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/4188"
+ },
+ "flow": {
+  "name": "Night Mode Volume",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "5"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "system",
+     "level": "-1"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "19:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,49 @@
+{
+ "title": {
+  "en": "Уведомление о низком зарядя батареи"
+ },
+ "description": {
+  "en": "Trigger: battery below. 3 steps. Adapted from a MacroDroid template by Dastish (#3530, 2 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3530,
+  "author": "Dastish",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/3530"
+ },
+ "flow": {
+  "name": "Уведомление о низком зарядя батареи",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_DND",
+    "var": "dnd"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$dnd",
+     "op": "==",
+     "right": "none"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Аккумулятор разряжен"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

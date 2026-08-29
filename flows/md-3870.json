@@ -1,0 +1,74 @@
+{
+ "title": {
+  "en": "Hotspot Connection Alert"
+ },
+ "description": {
+  "en": "Trigger: notification. 7 steps. Adapted from a MacroDroid template by naitslime (#3870, 17 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3870,
+  "author": "naitslime",
+  "stars": 17,
+  "url": "https://templates.macrodroid.com/view/3870"
+ },
+ "flow": {
+  "name": "Hotspot Connection Alert",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$not_title"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Alert!        Alert!        Alert!       Alert!",
+     "text": "SomeOne Has Connected Your Device!"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "|* device connected"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

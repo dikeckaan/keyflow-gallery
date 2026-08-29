@@ -1,0 +1,97 @@
+{
+ "title": {
+  "en": "low battery indicator"
+ },
+ "description": {
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below. 2 steps. Adapted from a MacroDroid template by macka 32 (#4561, 1 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4561,
+  "author": "macka 32",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/4561"
+ },
+ "flow": {
+  "name": "low battery indicator",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_BATTERY",
+    "var": "battery"
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "$battery"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BATTERY_BELOW",
+    "param": "20"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "18"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "16"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "14"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "12"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "10"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "9"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "8"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "7"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "6"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "5"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "4"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "3"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "2"
+   },
+   {
+    "type": "BATTERY_BELOW",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "YouTube"
+ },
+ "description": {
+  "en": "Trigger: flip. 1 steps. Adapted from a MacroDroid template by AarushGamer (#6706, 10 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6706,
+  "author": "AarushGamer",
+  "stars": 10,
+  "url": "https://templates.macrodroid.com/view/6706"
+ },
+ "flow": {
+  "name": "YouTube",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.google.android.youtube"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "FLIP",
+    "param": "up"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

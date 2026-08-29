@@ -1,0 +1,79 @@
+{
+ "title": {
+  "en": "Augmenter/Baisser Media graduellement"
+ },
+ "description": {
+  "en": "Trigger: manual. 8 steps. Adapted from a MacroDroid template by Flipper Sly (#4128, 4 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4128,
+  "author": "Flipper Sly",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4128"
+ },
+ "flow": {
+  "name": "Augmenter/Baisser Media graduellement",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "10"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$volume"
+    },
+    "var": "Volume Media"
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   },
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "100"
+    }
+   },
+   {
+    "type": "MATH",
+    "params": {
+     "expr": "$Volume Media + 1"
+    },
+    "var": "Volume Media"
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "750"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "-1"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": []
+ },
+ "author": "dikeckaan"
+}

@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Show App On Download"
+ },
+ "description": {
+  "en": "Trigger: app installed. 1 steps. Adapted from a MacroDroid template by DXI.Inc (#3353, 7 stars)."
+ },
+ "tags": [
+  "utilities",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3353,
+  "author": "DXI.Inc",
+  "stars": 7,
+  "url": "https://templates.macrodroid.com/view/3353"
+ },
+ "flow": {
+  "name": "Show App On Download",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "New App/Game Downloaded",
+     "text": "$app"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "in"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

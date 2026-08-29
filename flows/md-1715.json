@@ -1,0 +1,91 @@
+{
+ "title": {
+  "en": "Volume on when smart watch disconnects"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 9 steps. Adapted from a MacroDroid template by ashes (#1715, 21 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1715,
+  "author": "ashes",
+  "stars": 21,
+  "url": "https://templates.macrodroid.com/view/1715"
+ },
+ "flow": {
+  "name": "Volume on when smart watch disconnects",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_VOLUME",
+    "var": "volume"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$volume",
+     "op": "<",
+     "right": "0"
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "vibrate "
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "0"
+    },
+    "var": "vibrate "
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "75"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "75"
+    }
+   },
+   {
+    "type": "NOTIFICATION",
+    "params": {
+     "title": "Galaxy Watch - out of range",
+     "text": "Setting volume on for ringing and notifications on phone. Any manual adjustments will cancel the phone from muting when back in range."
+    }
+   },
+   {
+    "type": "SET_VAR",
+    "params": {
+     "value": "1"
+    },
+    "var": "wedidit"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "out:Galaxy Watch (A973)"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

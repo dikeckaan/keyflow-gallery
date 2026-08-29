@@ -1,0 +1,67 @@
+{
+ "title": {
+  "en": "Bluetooth Auto Play"
+ },
+ "description": {
+  "en": "Trigger: bluetooth. 6 steps. Adapted from a MacroDroid template by Hauke (#3581, 6 stars)."
+ },
+ "tags": [
+  "music-audio",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 3581,
+  "author": "Hauke",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/3581"
+ },
+ "flow": {
+  "name": "Bluetooth Auto Play",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.spotify.music"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "ring",
+     "level": "30"
+    }
+   },
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "notification",
+     "level": "30"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "3000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "BLUETOOTH",
+    "param": "in:Any Device"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

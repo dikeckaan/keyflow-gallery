@@ -1,0 +1,60 @@
+{
+ "title": {
+  "en": "Obsidian Shake to go home"
+ },
+ "description": {
+  "en": "Trigger: shake. 5 steps. Adapted from a MacroDroid template by ffatty (#11328, 6 stars)."
+ },
+ "tags": [
+  "productivity",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 11328,
+  "author": "ffatty",
+  "stars": 6,
+  "url": "https://templates.macrodroid.com/view/11328"
+ },
+ "flow": {
+  "name": "Obsidian Shake to go home",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "obsidian://advanced-uri?vault=VaultieVault&commandid=homepage%3Aopen-homepage"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "35"
+    }
+   },
+   {
+    "type": "LAUNCH_INTENT",
+    "params": {
+     "uri": "obsidian://advanced-uri?vault=VaultieVault&commandid=workspace%3Aclose-others"
+    }
+   },
+   {
+    "type": "VIBRATE",
+    "params": {
+     "ms": "300"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": " "
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHAKE"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

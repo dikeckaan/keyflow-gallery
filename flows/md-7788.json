@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "音を鳴らす"
+ },
+ "description": {
+  "en": "Trigger: notification. 4 steps. Adapted from a MacroDroid template by スライム (#7788, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 7788,
+  "author": "スライム",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/7788"
+ },
+ "flow": {
+  "name": "音を鳴らす",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "100"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.sonyericsson.music"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "MEDIA_PLAY_PAUSE"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "NOTIFICATION",
+    "param": "jp.naver.line.android|音を鳴らす"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

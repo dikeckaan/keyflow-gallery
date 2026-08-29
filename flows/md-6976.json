@@ -1,0 +1,106 @@
+{
+ "title": {
+  "en": "pi cryptocurrency auto miner"
+ },
+ "description": {
+  "en": "Trigger: interval. 14 steps. Adapted from a MacroDroid template by rohitradz (#6976, 22 stars)."
+ },
+ "tags": [
+  "miscellaneous",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 6976,
+  "author": "rohitradz",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/6976"
+ },
+ "flow": {
+  "name": "pi cryptocurrency auto miner",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_SCREEN_ON",
+    "var": "screen_on"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$screen_on",
+     "op": "==",
+     "right": "1"
+    }
+   },
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "PI is going to launch in 5 seconds"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.blockchainvault"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "5000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "0 π/h"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "MINE"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "2000"
+    }
+   },
+   {
+    "type": "CLICK_TEXT",
+    "params": {
+     "text": "DISMISS"
+    }
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "BACK"
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1440"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

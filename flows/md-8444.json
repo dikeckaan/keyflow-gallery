@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "App updated info"
+ },
+ "description": {
+  "en": "Trigger: app installed. 1 steps. Adapted from a MacroDroid template by Java developer (#8444, 4 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 8444,
+  "author": "Java developer",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/8444"
+ },
+ "flow": {
+  "name": "App updated info",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "NOTIFY",
+    "params": {
+     "text": "SOME PROGRAM HAS BEEN UPDATED!"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "APP_INSTALLED",
+    "param": "out"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

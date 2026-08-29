@@ -1,0 +1,53 @@
+{
+ "title": {
+  "en": "Anti Shutdown - Android 9 (Pie)"
+ },
+ "description": {
+  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by Henrianto (#5722, 22 stars)."
+ },
+ "tags": [
+  "security",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5722,
+  "author": "Henrianto",
+  "stars": 22,
+  "url": "https://templates.macrodroid.com/view/5722"
+ },
+ "flow": {
+  "name": "Anti Shutdown - Android 9 (Pie)",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "REPEAT",
+    "params": {
+     "times": "20"
+    }
+   },
+   {
+    "type": "SEND_BROADCAST",
+    "params": {
+     "action": "android.intent.action.CLOSE_SYSTEM_DIALOGS",
+     "data": ""
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "200"
+    }
+   },
+   {
+    "type": "END_REPEAT"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "INTERVAL",
+    "param": "1"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

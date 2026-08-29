@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Day Mode"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by ®£7€/#$ €₱@#$ (#9405, 1 stars)."
+ },
+ "tags": [
+  "notifications",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 9405,
+  "author": "®£7€/#$ €₱@#$",
+  "stars": 1,
+  "url": "https://templates.macrodroid.com/view/9405"
+ },
+ "flow": {
+  "name": "Day Mode",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "vibrate"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "09:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

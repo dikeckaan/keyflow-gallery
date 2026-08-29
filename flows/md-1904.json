@@ -1,0 +1,68 @@
+{
+ "title": {
+  "en": "FFXIV OTP"
+ },
+ "description": {
+  "en": "Trigger: shortcut. 7 steps. Adapted from a MacroDroid template by goat (#1904, 71 stars)."
+ },
+ "tags": [
+  "games",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1904,
+  "author": "goat",
+  "stars": 71,
+  "url": "https://templates.macrodroid.com/view/1904"
+ },
+ "flow": {
+  "name": "FFXIV OTP",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_CLIPBOARD",
+    "var": "clipboard"
+   },
+   {
+    "type": "LAUNCH_APP",
+    "params": {
+     "value": "com.square_enix_software_token"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "TAP",
+    "params": {
+     "x": "550",
+     "y": "330"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "1000"
+    }
+   },
+   {
+    "type": "HTTP_GET",
+    "params": {
+     "url": "http://192.168.178.79:4646/ffxivlauncher/$clipboard"
+    }
+   },
+   {
+    "type": "HOME"
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SHORTCUT"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

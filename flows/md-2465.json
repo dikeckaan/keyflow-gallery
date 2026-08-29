@@ -1,0 +1,56 @@
+{
+ "title": {
+  "en": "Mezzo Giorno"
+ },
+ "description": {
+  "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by raimea (#2465, 2 stars)."
+ },
+ "tags": [
+  "entertainment",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 2465,
+  "author": "raimea",
+  "stars": 2,
+  "url": "https://templates.macrodroid.com/view/2465"
+ },
+ "flow": {
+  "name": "Mezzo Giorno",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "READ_AIRPLANE",
+    "var": "airplane"
+   },
+   {
+    "type": "IF",
+    "params": {
+     "left": "$airplane",
+     "op": "==",
+     "right": "0"
+    }
+   },
+   {
+    "type": "WAIT",
+    "params": {
+     "ms": "9000"
+    }
+   },
+   {
+    "type": "PLAY_SOUND",
+    "params": {
+     "sound": "notification"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "12:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

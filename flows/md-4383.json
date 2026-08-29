@@ -1,0 +1,57 @@
+{
+ "title": {
+  "en": "Noticias del Día"
+ },
+ "description": {
+  "en": "Trigger: time. 4 steps. Adapted from a MacroDroid template by Joshack (#4383, 4 stars)."
+ },
+ "tags": [
+  "news",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 4383,
+  "author": "Joshack",
+  "stars": 4,
+  "url": "https://templates.macrodroid.com/view/4383"
+ },
+ "flow": {
+  "name": "Noticias del Día",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "VOLUME_STREAM",
+    "params": {
+     "stream": "music",
+     "level": "83"
+    }
+   },
+   {
+    "type": "SPEAK",
+    "params": {
+     "text": "Buen día Señor. Estas son las noticias del Día. ¡Feliz Tarde!"
+    }
+   },
+   {
+    "type": "OPEN_URL",
+    "params": {
+     "url": "https://youtu.be/8XL8Qk4qzyA"
+    }
+   },
+   {
+    "type": "RINGER_MODE",
+    "params": {
+     "mode": "silent"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "12:30",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

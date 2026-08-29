@@ -1,0 +1,37 @@
+{
+ "title": {
+  "en": "Dingless remake v3 part 2"
+ },
+ "description": {
+  "en": "Trigger: screen. 1 steps. Adapted from a MacroDroid template by aygross (#1154, 0 stars)."
+ },
+ "tags": [
+  "device-configuration",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 1154,
+  "author": "aygross",
+  "stars": 0,
+  "url": "https://templates.macrodroid.com/view/1154"
+ },
+ "flow": {
+  "name": "Dingless remake v3 part 2",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "DND",
+    "params": {
+     "mode": "off"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "SCREEN",
+    "param": "off"
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}

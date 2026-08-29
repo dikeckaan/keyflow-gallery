@@ -1,0 +1,38 @@
+{
+ "title": {
+  "en": "Past 8PM screen brightness goes down"
+ },
+ "description": {
+  "en": "Trigger: time. 1 steps. Adapted from a MacroDroid template by TurtReynolds (#5419, 8 stars)."
+ },
+ "tags": [
+  "battery-saving",
+  "macrodroid"
+ ],
+ "source": {
+  "macrodroid_id": 5419,
+  "author": "TurtReynolds",
+  "stars": 8,
+  "url": "https://templates.macrodroid.com/view/5419"
+ },
+ "flow": {
+  "name": "Past 8PM screen brightness goes down",
+  "enabled": false,
+  "steps": [
+   {
+    "type": "BRIGHTNESS",
+    "params": {
+     "level": "0"
+    }
+   }
+  ],
+  "triggers": [
+   {
+    "type": "TIME",
+    "param": "20:00",
+    "days": 127
+   }
+  ]
+ },
+ "author": "dikeckaan"
+}
