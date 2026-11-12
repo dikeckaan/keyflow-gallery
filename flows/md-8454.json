@@ -3,7 +3,7 @@
   "en": "Enable Wi-Fi/Bluetooth at 07:00"
  },
  "description": {
-  "en": "Trigger: time. 3 steps. Adapted from a MacroDroid template by adairfolmer (#8454, 3 stars)."
+  "en": "Trigger: time. 3 steps. Community template by adairfolmer."
  },
  "tags": [
   "battery-saving",

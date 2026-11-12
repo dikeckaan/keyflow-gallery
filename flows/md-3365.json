@@ -3,7 +3,7 @@
   "en": "Battery level"
  },
  "description": {
-  "en": "Trigger: battery below, battery below. 4 steps. Adapted from a MacroDroid template by *** AJCX *** (#3365, 1 stars)."
+  "en": "Trigger: battery below, battery below. 4 steps. Community template by *** AJCX ***."
  },
  "tags": [
   "notifications",

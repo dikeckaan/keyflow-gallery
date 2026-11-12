@@ -3,7 +3,7 @@
   "en": "SpecsX Full Battery"
  },
  "description": {
-  "en": "Trigger: battery above. 5 steps. Adapted from a MacroDroid template by SpecsX (#2145, 3 stars)."
+  "en": "Trigger: battery above. 5 steps. Community template by SpecsX."
  },
  "tags": [
   "notifications",

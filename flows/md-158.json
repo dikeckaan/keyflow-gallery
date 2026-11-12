@@ -3,7 +3,7 @@
   "en": "Notify that an app was installed."
  },
  "description": {
-  "en": "Trigger: app installed. 1 step. Adapted from a MacroDroid template by Alcion (#158, 3 stars)."
+  "en": "Trigger: app installed. 1 step. Community template by Alcion."
  },
  "tags": [
   "notifications",

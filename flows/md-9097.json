@@ -3,7 +3,7 @@
   "en": "Multi RB Stop"
  },
  "description": {
-  "en": "Trigger: app background, app foreground. 2 steps. Adapted from a MacroDroid template by multibox (#9097, 2 stars)."
+  "en": "Trigger: app background, app foreground. 2 steps. Community template by multibox."
  },
  "tags": [
   "security",

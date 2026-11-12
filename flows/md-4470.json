@@ -3,7 +3,7 @@
   "en": "YouTube  mobile data only (wifioff) 1"
  },
  "description": {
-  "en": "Trigger: app foreground. 4 steps. Adapted from a MacroDroid template by Gevin (#4470, 2 stars)."
+  "en": "Trigger: app foreground. 4 steps. Community template by Gevin."
  },
  "tags": [
   "device-configuration",

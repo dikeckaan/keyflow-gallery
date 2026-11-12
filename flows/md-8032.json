@@ -3,7 +3,7 @@
   "en": "Fan Startup"
  },
  "description": {
-  "en": "Trigger: boot. 1 step. Adapted from a MacroDroid template by Louis herke (#8032, 2 stars)."
+  "en": "Trigger: boot. 1 step. Community template by Louis herke."
  },
  "tags": [
   "device-configuration",

@@ -3,7 +3,7 @@
   "en": "automatic hibernation for greenify"
  },
  "description": {
-  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by Giacomo (#6570, 4 stars)."
+  "en": "Trigger: app foreground. 5 steps. Community template by Giacomo."
  },
  "tags": [
   "battery-saving",

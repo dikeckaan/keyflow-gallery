@@ -576,7 +576,7 @@ def main():
         doc = {
             "title": {"en": flow["name"]},
             "description": {"en": f"Trigger: {trg_desc}. {nsteps} step{'s' if nsteps != 1 else ''}. "
-                                  f"Adapted from a MacroDroid template by {t.get('username','?')} (#{tid}, {t.get('starCount',0)} stars)."},
+                                  f"Community template by {t.get('username','?')}."},
             "tags": [cat.lower().replace(" & ","-").replace(" ","-"), "macrodroid"],
             "source": {"macrodroid_id": int(tid), "author": t.get("username",""), "stars": t.get("starCount",0),
                        "url": f"https://templates.macrodroid.com/view/{tid}"},

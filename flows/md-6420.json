@@ -3,7 +3,7 @@
   "en": "Auto carrier select"
  },
  "description": {
-  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by supersam (#6420, 4 stars)."
+  "en": "Trigger: app foreground. 2 steps. Community template by supersam."
  },
  "tags": [
   "call-handling",

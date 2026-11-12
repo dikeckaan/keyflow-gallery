@@ -3,7 +3,7 @@
   "en": "To start Google Music when a Bluetooth headset connects"
  },
  "description": {
-  "en": "Trigger: bluetooth. 3 steps. Adapted from a MacroDroid template by Billard (#97, 8 stars)."
+  "en": "Trigger: bluetooth. 3 steps. Community template by Billard."
  },
  "tags": [
   "music-audio",

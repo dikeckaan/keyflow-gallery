@@ -3,7 +3,7 @@
   "en": "Screen awake app"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 1 step. Adapted from a MacroDroid template by Auctus Data (#6580, 7 stars)."
+  "en": "Trigger: app foreground, app background. 1 step. Community template by Auctus Data."
  },
  "tags": [
   "device-configuration",

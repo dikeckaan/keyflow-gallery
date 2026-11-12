@@ -3,7 +3,7 @@
   "en": "Wifi status popup"
  },
  "description": {
-  "en": "Trigger: wifi ssid, network. 6 steps. Adapted from a MacroDroid template by Calle (#164, 41 stars)."
+  "en": "Trigger: wifi ssid, network. 6 steps. Community template by Calle."
  },
  "tags": [
   "device-configuration",

@@ -3,7 +3,7 @@
   "en": "NFC sleep music"
  },
  "description": {
-  "en": "Trigger: nfc tag. 13 steps. Adapted from a MacroDroid template by Mrperson (#8446, 8 stars)."
+  "en": "Trigger: nfc tag. 13 steps. Community template by Mrperson."
  },
  "tags": [
   "music-audio",

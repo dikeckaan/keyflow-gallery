@@ -3,7 +3,7 @@
   "en": "Volume adjustment when music playback starts"
  },
  "description": {
-  "en": "Trigger: app foreground. 21 steps. Adapted from a MacroDroid template by クリシェ (#7926, 2 stars)."
+  "en": "Trigger: app foreground. 21 steps. Community template by クリシェ."
  },
  "tags": [
   "music-audio",

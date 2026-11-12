@@ -3,7 +3,7 @@
   "en": "Announce battery level every 10%"
  },
  "description": {
-  "en": "Trigger: battery below. 23 steps. Adapted from a MacroDroid template by PieroZV777 (#1574, 14 stars)."
+  "en": "Trigger: battery below. 23 steps. Community template by PieroZV777."
  },
  "tags": [
   "battery-saving",

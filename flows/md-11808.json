@@ -3,7 +3,7 @@
   "en": "Alarm with NFC captcha"
  },
  "description": {
-  "en": "Trigger: time, nfc tag. 17 steps. Adapted from a MacroDroid template by Fredomnom (#11808, 61 stars)."
+  "en": "Trigger: time, nfc tag. 17 steps. Community template by Fredomnom."
  },
  "tags": [
   "productivity",

@@ -3,7 +3,7 @@
   "en": "Access_Wifi"
  },
  "description": {
-  "en": "Trigger: wifi ssid, network. 8 steps. Adapted from a MacroDroid template by pr3jker (#2330, 0 stars)."
+  "en": "Trigger: wifi ssid, network. 8 steps. Community template by pr3jker."
  },
  "tags": [
   "utilities",

@@ -3,7 +3,7 @@
   "en": "Volume on when smart watch disconnects"
  },
  "description": {
-  "en": "Trigger: bluetooth. 9 steps. Adapted from a MacroDroid template by ashes (#1715, 21 stars)."
+  "en": "Trigger: bluetooth. 9 steps. Community template by ashes."
  },
  "tags": [
   "notifications",

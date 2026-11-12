@@ -3,7 +3,7 @@
   "en": "Low battery alarm"
  },
  "description": {
-  "en": "Trigger: battery below, power, power. 10 steps. Adapted from a MacroDroid template by Honest Life (#4326, 5 stars)."
+  "en": "Trigger: battery below, power, power. 10 steps. Community template by Honest Life."
  },
  "tags": [
   "battery-saving",

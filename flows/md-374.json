@@ -3,7 +3,7 @@
   "en": "Mute and restore media volume For Certain Apps"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by judas (#374, 18 stars)."
+  "en": "Trigger: app foreground, app background. 6 steps. Community template by judas."
  },
  "tags": [
   "games",

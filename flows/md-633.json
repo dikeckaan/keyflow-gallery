@@ -3,7 +3,7 @@
   "en": "ALARM critical battery level"
  },
  "description": {
-  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below. 10 steps. Adapted from a MacroDroid template by PLAVO (#633, 14 stars)."
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below, battery below. 10 steps. Community template by PLAVO."
  },
  "tags": [
   "battery-saving",

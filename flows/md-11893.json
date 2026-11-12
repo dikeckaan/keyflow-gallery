@@ -3,7 +3,7 @@
   "en": "NFC to google home routine"
  },
  "description": {
-  "en": "Trigger: nfc tag. 6 steps. Adapted from a MacroDroid template by Lonewolf438 (#11893, 61 stars)."
+  "en": "Trigger: nfc tag. 6 steps. Community template by Lonewolf438."
  },
  "tags": [
   "house-home",

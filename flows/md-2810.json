@@ -3,7 +3,7 @@
   "en": "How Many Time You Open WhatsApp In A Day?"
  },
  "description": {
-  "en": "Trigger: app foreground, time. 5 steps. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2810, 57 stars)."
+  "en": "Trigger: app foreground, time. 5 steps. Community template by Ihtsham-ulhuq."
  },
  "tags": [
   "device-configuration",

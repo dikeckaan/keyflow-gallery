@@ -3,7 +3,7 @@
   "en": "Bloqueador de apps"
  },
  "description": {
-  "en": "Trigger: app foreground. 2 steps. Adapted from a MacroDroid template by Wenderson Paz (#6282, 2 stars)."
+  "en": "Trigger: app foreground. 2 steps. Community template by Wenderson Paz."
  },
  "tags": [
   "security",

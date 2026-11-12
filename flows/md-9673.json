@@ -3,7 +3,7 @@
   "en": "auto power off"
  },
  "description": {
-  "en": "Trigger: battery below. 2 steps. Adapted from a MacroDroid template by #RICK (#9673, 2 stars)."
+  "en": "Trigger: battery below. 2 steps. Community template by #RICK."
  },
  "tags": [
   "battery-saving",

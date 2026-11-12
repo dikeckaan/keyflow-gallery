@@ -3,7 +3,7 @@
   "en": "low-battery at 15%"
  },
  "description": {
-  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Muntakim23 (#6268, 1 stars)."
+  "en": "Trigger: battery below. 1 step. Community template by Muntakim23."
  },
  "tags": [
   "battery-saving",

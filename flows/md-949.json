@@ -3,7 +3,7 @@
   "en": "Create ZRAM OFF script for Magisk"
  },
  "description": {
-  "en": "Trigger: shortcut. 7 steps. Adapted from a MacroDroid template by hyborian (#949, 2 stars)."
+  "en": "Trigger: shortcut. 7 steps. Community template by hyborian."
  },
  "tags": [
   "utilities",

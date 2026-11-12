@@ -3,7 +3,7 @@
   "en": "Enable low ringer/notification volume at home"
  },
  "description": {
-  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by SensMe.dat (#6694, 8 stars)."
+  "en": "Trigger: wifi ssid. 3 steps. Community template by SensMe.dat."
  },
  "tags": [
   "device-configuration",

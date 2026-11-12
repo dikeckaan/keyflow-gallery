@@ -3,7 +3,7 @@
   "en": "NetGuard firewall and lock configurator"
  },
  "description": {
-  "en": "Trigger: app installed. 27 steps. Adapted from a MacroDroid template by Lawsonator (#254, 13 stars)."
+  "en": "Trigger: app installed. 27 steps. Community template by Lawsonator."
  },
  "tags": [
   "device-configuration",

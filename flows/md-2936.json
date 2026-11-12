@@ -3,7 +3,7 @@
   "en": "app update on schedule"
  },
  "description": {
-  "en": "Trigger: time. 7 steps. Adapted from a MacroDroid template by trenthelms (#2936, 1 stars)."
+  "en": "Trigger: time. 7 steps. Community template by trenthelms."
  },
  "tags": [
   "device-configuration",

@@ -3,7 +3,7 @@
   "en": "When Fully Charged or Low battery"
  },
  "description": {
-  "en": "Trigger: battery above, battery below, battery below. 15 steps. Adapted from a MacroDroid template by Amrit Randhawa (#903, 47 stars)."
+  "en": "Trigger: battery above, battery below, battery below. 15 steps. Community template by Amrit Randhawa."
  },
  "tags": [
   "notifications",

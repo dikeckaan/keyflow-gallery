@@ -3,7 +3,7 @@
   "en": "Wifi Connection Status"
  },
  "description": {
-  "en": "Trigger: wifi ssid, network. 5 steps. Adapted from a MacroDroid template by limitsiz (#288, 8 stars)."
+  "en": "Trigger: wifi ssid, network. 5 steps. Community template by limitsiz."
  },
  "tags": [
   "notifications",

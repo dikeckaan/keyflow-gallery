@@ -3,7 +3,7 @@
   "en": "Screen ON - brightness adjustment"
  },
  "description": {
-  "en": "Trigger: screen. 5 steps. Adapted from a MacroDroid template by yagi (#7897, 3 stars)."
+  "en": "Trigger: screen. 5 steps. Community template by yagi."
  },
  "tags": [
   "device-configuration",

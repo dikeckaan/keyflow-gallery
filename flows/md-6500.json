@@ -3,7 +3,7 @@
   "en": "Wifi Connected"
  },
  "description": {
-  "en": "Trigger: wifi ssid. 2 steps. Adapted from a MacroDroid template by DSJ (#6500, 1 stars)."
+  "en": "Trigger: wifi ssid. 2 steps. Community template by DSJ."
  },
  "tags": [
   "utilities",

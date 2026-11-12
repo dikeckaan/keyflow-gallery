@@ -3,7 +3,7 @@
   "en": "Battery level"
  },
  "description": {
-  "en": "Trigger: power, power, battery above. 8 steps. Adapted from a MacroDroid template by Mysterius (#3108, 6 stars)."
+  "en": "Trigger: power, power, battery above. 8 steps. Community template by Mysterius."
  },
  "tags": [
   "productivity",

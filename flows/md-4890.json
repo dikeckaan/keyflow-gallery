@@ -3,7 +3,7 @@
   "en": "Set volume"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 8 steps. Adapted from a MacroDroid template by InternetMC (#4890, 4 stars)."
+  "en": "Trigger: app foreground, app background. 8 steps. Community template by InternetMC."
  },
  "tags": [
   "video",

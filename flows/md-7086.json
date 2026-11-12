@@ -3,7 +3,7 @@
   "en": "A float button that adjusts the volume only when you open Yo"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Tomons (#7086, 9 stars)."
+  "en": "Trigger: app foreground, app background. 4 steps. Community template by Tomons."
  },
  "tags": [
   "music-audio",

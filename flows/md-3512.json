@@ -3,7 +3,7 @@
   "en": "Auto-rotate"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Bagatella (#3512, 3 stars)."
+  "en": "Trigger: app foreground, app background. 4 steps. Community template by Bagatella."
  },
  "tags": [
   "device-configuration",

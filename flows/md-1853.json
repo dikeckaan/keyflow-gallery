@@ -3,7 +3,7 @@
   "en": "Auto play Spotify"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by sampra (#1853, 36 stars)."
+  "en": "Trigger: app foreground. 1 step. Community template by sampra."
  },
  "tags": [
   "music-audio",

@@ -3,7 +3,7 @@
   "en": "Speaks Battery charged 90% & 100%"
  },
  "description": {
-  "en": "Trigger: battery above, battery above. 12 steps. Adapted from a MacroDroid template by Maple (#7390, 1 stars)."
+  "en": "Trigger: battery above, battery above. 12 steps. Community template by Maple."
  },
  "tags": [
   "notifications",

@@ -3,7 +3,7 @@
   "en": "Battery fully charged."
  },
  "description": {
-  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by chapliev (#5926, 8 stars)."
+  "en": "Trigger: battery above. 1 step. Community template by chapliev."
  },
  "tags": [
   "device-configuration",

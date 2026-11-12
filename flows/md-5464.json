@@ -3,7 +3,7 @@
   "en": "Wi-Fi Connected Name"
  },
  "description": {
-  "en": "Trigger: wifi ssid. 4 steps. Adapted from a MacroDroid template by seamus911 (#5464, 6 stars)."
+  "en": "Trigger: wifi ssid. 4 steps. Community template by seamus911."
  },
  "tags": [
   "utilities",

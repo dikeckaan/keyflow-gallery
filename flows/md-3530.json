@@ -3,7 +3,7 @@
   "en": "Low battery notification"
  },
  "description": {
-  "en": "Trigger: battery below. 3 steps. Adapted from a MacroDroid template by Dastish (#3530, 2 stars)."
+  "en": "Trigger: battery below. 3 steps. Community template by Dastish."
  },
  "tags": [
   "battery-saving",

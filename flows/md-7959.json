@@ -3,7 +3,7 @@
   "en": "E.g. Manage Volume Level"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 8 steps. Adapted from a MacroDroid template by Mik@ (#7959, 0 stars)."
+  "en": "Trigger: app foreground, app background. 8 steps. Community template by Mik@."
  },
  "tags": [
   "utilities",

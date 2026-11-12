@@ -3,7 +3,7 @@
   "en": "Discharge"
  },
  "description": {
-  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by Zubr68 (#8156, 1 stars)."
+  "en": "Trigger: battery below. 1 step. Community template by Zubr68."
  },
  "tags": [
   "battery-saving",

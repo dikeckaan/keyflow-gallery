@@ -3,7 +3,7 @@
   "en": "Battery status notification"
  },
  "description": {
-  "en": "Trigger: power, power, battery above. 23 steps. Adapted from a MacroDroid template by SteevManzo (#7690, 9 stars)."
+  "en": "Trigger: power, power, battery above. 23 steps. Community template by SteevManzo."
  },
  "tags": [
   "notifications",

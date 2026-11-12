@@ -3,7 +3,7 @@
   "en": "Washing hands reminder"
  },
  "description": {
-  "en": "Trigger: interval. 3 steps. Adapted from a MacroDroid template by deepak027 (#4360, 4 stars)."
+  "en": "Trigger: interval. 3 steps. Community template by deepak027."
  },
  "tags": [
   "notifications",

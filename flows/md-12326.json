@@ -3,7 +3,7 @@
   "en": "SD card mounted/unmounted"
  },
  "description": {
-  "en": "Trigger: broadcast, broadcast. 6 steps. Adapted from a MacroDroid template by Necromancer (#12326, 5 stars)."
+  "en": "Trigger: broadcast, broadcast. 6 steps. Community template by Necromancer."
  },
  "tags": [
   "utilities",

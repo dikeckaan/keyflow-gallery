@@ -3,7 +3,7 @@
   "en": "Rick Roll Security"
  },
  "description": {
-  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by ACmega (#6083, 2 stars)."
+  "en": "Trigger: app foreground. 3 steps. Community template by ACmega."
  },
  "tags": [
   "security",

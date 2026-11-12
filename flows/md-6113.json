@@ -3,7 +3,7 @@
   "en": "Massage security"
  },
  "description": {
-  "en": "Trigger: app foreground, key. 3 steps. Adapted from a MacroDroid template by apurba (#6113, 4 stars)."
+  "en": "Trigger: app foreground, key. 3 steps. Community template by apurba."
  },
  "tags": [
   "security",

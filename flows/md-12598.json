@@ -3,7 +3,7 @@
   "en": "BATTERY charging_One"
  },
  "description": {
-  "en": "Trigger: power, battery above, battery above, battery above, battery above, battery above, power, battery below, battery below, battery below, battery below, battery below, battery below, screen. 58 steps. Adapted from a MacroDroid template by Lucas Benicio (#12598, 127 stars)."
+  "en": "Trigger: power, battery above, battery above, battery above, battery above, battery above, power, battery below, battery below, battery below, battery below, battery below, battery below, screen. 58 steps. Community template by Lucas Benicio."
  },
  "tags": [
   "personalisation",

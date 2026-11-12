@@ -3,7 +3,7 @@
   "en": "Wifi toast message"
  },
  "description": {
-  "en": "Trigger: wifi ssid. 2 steps. Adapted from a MacroDroid template by bl4ckv0id (#2230, 4 stars)."
+  "en": "Trigger: wifi ssid. 2 steps. Community template by bl4ckv0id."
  },
  "tags": [
   "device-configuration",

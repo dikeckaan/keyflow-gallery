@@ -3,7 +3,7 @@
   "en": "X bar - fix non working on device starting"
  },
  "description": {
-  "en": "Trigger: boot. 3 steps. Adapted from a MacroDroid template by rebok232 (#7998, 2 stars)."
+  "en": "Trigger: boot. 3 steps. Community template by rebok232."
  },
  "tags": [
   "device-configuration",

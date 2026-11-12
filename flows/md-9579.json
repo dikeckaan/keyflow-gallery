@@ -3,7 +3,7 @@
   "en": "Start CryptoTab"
  },
  "description": {
-  "en": "Trigger: boot. 3 steps. Adapted from a MacroDroid template by Dan1 (#9579, 10 stars)."
+  "en": "Trigger: boot. 3 steps. Community template by Dan1."
  },
  "tags": [
   "notifications",

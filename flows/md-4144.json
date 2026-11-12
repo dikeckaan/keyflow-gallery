@@ -3,7 +3,7 @@
   "en": "Screen auto-rotate"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Kratos410 (#4144, 15 stars)."
+  "en": "Trigger: app foreground, app background. 4 steps. Community template by Kratos410."
  },
  "tags": [
   "device-configuration",

@@ -3,7 +3,7 @@
   "en": "Diagnostic"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 3 steps. Adapted from a MacroDroid template by salaros (#3046, 11 stars)."
+  "en": "Trigger: app foreground, app background. 3 steps. Community template by salaros."
  },
  "tags": [
   "auto-vehicles",

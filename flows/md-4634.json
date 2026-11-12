@@ -3,7 +3,7 @@
   "en": "Keep Device Awake (Quick settings tile Toggle ON)"
  },
  "description": {
-  "en": "Trigger: quick tile. 2 steps. Adapted from a MacroDroid template by jvseph (#4634, 12 stars)."
+  "en": "Trigger: quick tile. 2 steps. Community template by jvseph."
  },
  "tags": [
   "device-configuration",

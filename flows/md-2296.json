@@ -3,7 +3,7 @@
   "en": "Toggle volume on WhatsApp open close"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 10 steps. Adapted from a MacroDroid template by manishsethi (#2296, 3 stars)."
+  "en": "Trigger: app foreground, app background. 10 steps. Community template by manishsethi."
  },
  "tags": [
   "social",

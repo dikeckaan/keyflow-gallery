@@ -3,7 +3,7 @@
   "en": "Charging complete"
  },
  "description": {
-  "en": "Trigger: battery above. 4 steps. Adapted from a MacroDroid template by Nimade (#1426, 5 stars)."
+  "en": "Trigger: battery above. 4 steps. Community template by Nimade."
  },
  "tags": [
   "notifications",

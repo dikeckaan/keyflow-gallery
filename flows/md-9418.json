@@ -3,7 +3,7 @@
   "en": "multi myfpan stride"
  },
  "description": {
-  "en": "Trigger: boot, app foreground. 1 step. Adapted from a MacroDroid template by multibox (#9418, 3 stars)."
+  "en": "Trigger: boot, app foreground. 1 step. Community template by multibox."
  },
  "tags": [
   "security",

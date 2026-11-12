@@ -3,7 +3,7 @@
   "en": "Wifi_connecton_aleat"
  },
  "description": {
-  "en": "Trigger: wifi ssid, network. 7 steps. Adapted from a MacroDroid template by Kamamasa (#8123, 1 stars)."
+  "en": "Trigger: wifi ssid, network. 7 steps. Community template by Kamamasa."
  },
  "tags": [
   "notifications",

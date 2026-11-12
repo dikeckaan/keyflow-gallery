@@ -3,7 +3,7 @@
   "en": "Battery level"
  },
  "description": {
-  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery above. 19 steps. Adapted from a MacroDroid template by macrojúnior (#2139, 51 stars)."
+  "en": "Trigger: battery below, battery below, battery below, battery below, battery below, battery above. 19 steps. Community template by macrojúnior."
  },
  "tags": [
   "battery-saving",

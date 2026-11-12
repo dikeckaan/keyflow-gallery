@@ -3,7 +3,7 @@
   "en": "Battery alarm at 85% (only if screen is off)"
  },
  "description": {
-  "en": "Trigger: battery above. 8 steps. Adapted from a MacroDroid template by AkhileshTekade (#2602, 2 stars)."
+  "en": "Trigger: battery above. 8 steps. Community template by AkhileshTekade."
  },
  "tags": [
   "utilities",

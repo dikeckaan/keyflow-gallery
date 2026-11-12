@@ -3,7 +3,7 @@
   "en": "Charge notifier"
  },
  "description": {
-  "en": "Trigger: battery below. 11 steps. Adapted from a MacroDroid template by Dll_60 (#9562, 2 stars)."
+  "en": "Trigger: battery below. 11 steps. Community template by Dll_60."
  },
  "tags": [
   "battery-saving",

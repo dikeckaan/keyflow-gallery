@@ -3,7 +3,7 @@
   "en": "BT-tether post actions (spec dev)"
  },
  "description": {
-  "en": "Trigger: bluetooth. 4 steps. Adapted from a MacroDroid template by VencDee (#2570, 0 stars)."
+  "en": "Trigger: bluetooth. 4 steps. Community template by VencDee."
  },
  "tags": [
   "device-configuration",

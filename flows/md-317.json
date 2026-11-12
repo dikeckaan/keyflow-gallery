@@ -3,7 +3,7 @@
   "en": "App lock-whatsapp(password changes everyday)"
  },
  "description": {
-  "en": "Trigger: app foreground. 13 steps. Adapted from a MacroDroid template by deepak027 (#317, 30 stars)."
+  "en": "Trigger: app foreground. 13 steps. Community template by deepak027."
  },
  "tags": [
   "security",

@@ -3,7 +3,7 @@
   "en": "Turn on Bluetooth in airplane mode"
  },
  "description": {
-  "en": "Trigger: boot, boot, airplane. 1 step. Adapted from a MacroDroid template by Rider (#8437, 5 stars)."
+  "en": "Trigger: boot, boot, airplane. 1 step. Community template by Rider."
  },
  "tags": [
   "communication",

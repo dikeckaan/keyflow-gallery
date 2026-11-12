@@ -3,7 +3,7 @@
   "en": "battery charged"
  },
  "description": {
-  "en": "Trigger: battery above. 2 steps. Adapted from a MacroDroid template by the_kuanysh (#5425, 3 stars)."
+  "en": "Trigger: battery above. 2 steps. Community template by the_kuanysh."
  },
  "tags": [
   "battery-saving",

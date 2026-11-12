@@ -3,7 +3,7 @@
   "en": "Netflix : Auto skip"
  },
  "description": {
-  "en": "Trigger: app foreground. 15 steps. Adapted from a MacroDroid template by Glaived (#3597, 12 stars)."
+  "en": "Trigger: app foreground. 15 steps. Community template by Glaived."
  },
  "tags": [
   "video",

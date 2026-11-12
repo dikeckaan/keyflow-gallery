@@ -3,7 +3,7 @@
   "en": "Sync maps with volume"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by リリア (#11624, 5 stars)."
+  "en": "Trigger: app foreground, app background. 6 steps. Community template by リリア."
  },
  "tags": [
   "maps-navigation",

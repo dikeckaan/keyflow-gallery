@@ -3,7 +3,7 @@
   "en": "DND on Watching Netflix"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by Vinod Rama (#9246, 2 stars)."
+  "en": "Trigger: app foreground, app background. 4 steps. Community template by Vinod Rama."
  },
  "tags": [
   "entertainment",

@@ -3,7 +3,7 @@
   "en": "Disconnect bluetooth"
  },
  "description": {
-  "en": "Trigger: bluetooth. 2 steps. Adapted from a MacroDroid template by jd011089 (#6078, 3 stars)."
+  "en": "Trigger: bluetooth. 2 steps. Community template by jd011089."
  },
  "tags": [
   "battery-saving",

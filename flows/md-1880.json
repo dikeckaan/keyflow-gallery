@@ -3,7 +3,7 @@
   "en": "Try to open the app and it closes!"
  },
  "description": {
-  "en": "Trigger: app foreground. 6 steps. Adapted from a MacroDroid template by FederalBru (#1880, 871 stars)."
+  "en": "Trigger: app foreground. 6 steps. Community template by FederalBru."
  },
  "tags": [
   "security",

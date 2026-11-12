@@ -3,7 +3,7 @@
   "en": "IP address"
  },
  "description": {
-  "en": "Trigger: wifi ssid. 3 steps. Adapted from a MacroDroid template by Faglo (#521, 3 stars)."
+  "en": "Trigger: wifi ssid. 3 steps. Community template by Faglo."
  },
  "tags": [
   "communication",

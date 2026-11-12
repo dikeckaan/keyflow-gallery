@@ -3,7 +3,7 @@
   "en": "Close leboncoin ads (LBC)"
  },
  "description": {
-  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by Mister Antor (#3704, 1 stars)."
+  "en": "Trigger: app foreground. 3 steps. Community template by Mister Antor."
  },
  "tags": [
   "miscellaneous",

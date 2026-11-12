@@ -3,7 +3,7 @@
   "en": "Battery Low Reminder \"<20%\""
  },
  "description": {
-  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by RizwanAnsari (#6845, 15 stars)."
+  "en": "Trigger: battery below. 1 step. Community template by RizwanAnsari."
  },
  "tags": [
   "battery-saving",

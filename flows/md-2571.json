@@ -3,7 +3,7 @@
   "en": "Wifi conn post actions"
  },
  "description": {
-  "en": "Trigger: wifi ssid, network. 6 steps. Adapted from a MacroDroid template by VencDee (#2571, 0 stars)."
+  "en": "Trigger: wifi ssid, network. 6 steps. Community template by VencDee."
  },
  "tags": [
   "device-configuration",

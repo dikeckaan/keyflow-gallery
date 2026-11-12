@@ -3,7 +3,7 @@
   "en": "Battery charged"
  },
  "description": {
-  "en": "Trigger: battery above. 3 steps. Adapted from a MacroDroid template by *** AJCX *** (#3364, 3 stars)."
+  "en": "Trigger: battery above. 3 steps. Community template by *** AJCX ***."
  },
  "tags": [
   "notifications",

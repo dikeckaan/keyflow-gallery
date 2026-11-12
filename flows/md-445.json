@@ -3,7 +3,7 @@
   "en": "Change WhatsApp Status"
  },
  "description": {
-  "en": "Trigger: http request. 16 steps. Adapted from a MacroDroid template by cris (#445, 0 stars)."
+  "en": "Trigger: http request. 16 steps. Community template by cris."
  },
  "tags": [
   "productivity",

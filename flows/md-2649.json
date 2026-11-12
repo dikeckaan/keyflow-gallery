@@ -3,7 +3,7 @@
   "en": "Screen awake(will never close when the specific app on foreg"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 1 step. Adapted from a MacroDroid template by Ihtsham-ulhuq (#2649, 179 stars)."
+  "en": "Trigger: app foreground, app background. 1 step. Community template by Ihtsham-ulhuq."
  },
  "tags": [
   "entertainment",

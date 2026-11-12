@@ -3,7 +3,7 @@
   "en": "Close WhatsApp"
  },
  "description": {
-  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by Hendrix2209 (#5778, 2 stars)."
+  "en": "Trigger: app foreground. 3 steps. Community template by Hendrix2209."
  },
  "tags": [
   "miscellaneous",

@@ -3,7 +3,7 @@
   "en": "Mi Home turn Bluetooth on/off"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 6 steps. Adapted from a MacroDroid template by Dwchiky (#2153, 0 stars)."
+  "en": "Trigger: app foreground, app background. 6 steps. Community template by Dwchiky."
  },
  "tags": [
   "house-home",

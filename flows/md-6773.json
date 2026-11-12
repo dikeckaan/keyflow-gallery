@@ -3,7 +3,7 @@
   "en": "Battery charge monitor ver 1.0"
  },
  "description": {
-  "en": "Trigger: power, power, battery above. 11 steps. Adapted from a MacroDroid template by SancheZ2Z (#6773, 5 stars)."
+  "en": "Trigger: power, power, battery above. 11 steps. Community template by SancheZ2Z."
  },
  "tags": [
   "battery-saving",

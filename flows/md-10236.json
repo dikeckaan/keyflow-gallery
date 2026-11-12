@@ -3,7 +3,7 @@
   "en": "Automatic AutoRotation ON / OFF"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 4 steps. Adapted from a MacroDroid template by K1r1t0 (#10236, 19 stars)."
+  "en": "Trigger: app foreground, app background. 4 steps. Community template by K1r1t0."
  },
  "tags": [
   "productivity",

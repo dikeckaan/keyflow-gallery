@@ -3,7 +3,7 @@
   "en": "GU Coolant Over Temperature"
  },
  "description": {
-  "en": "Trigger: broadcast, variable. 7 steps. Adapted from a MacroDroid template by pspeirs (#9221, 1 stars)."
+  "en": "Trigger: broadcast, variable. 7 steps. Community template by pspeirs."
  },
  "tags": [
   "auto-vehicles",

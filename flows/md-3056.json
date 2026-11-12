@@ -3,7 +3,7 @@
   "en": "Battery status alerts"
  },
  "description": {
-  "en": "Trigger: battery below, battery above, power, power. 11 steps. Adapted from a MacroDroid template by volkanandac (#3056, 4 stars)."
+  "en": "Trigger: battery below, battery above, power, power. 11 steps. Community template by volkanandac."
  },
  "tags": [
   "productivity",

@@ -3,7 +3,7 @@
   "en": "Charge monitor."
  },
  "description": {
-  "en": "Trigger: battery above, battery below. 2 steps. Adapted from a MacroDroid template by Wanlian (#8978, 0 stars)."
+  "en": "Trigger: battery above, battery below. 2 steps. Community template by Wanlian."
  },
  "tags": [
   "battery-saving",

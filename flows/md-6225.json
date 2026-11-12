@@ -3,7 +3,7 @@
   "en": "Blocker"
  },
  "description": {
-  "en": "Trigger: boot, screen, variable. 10 steps. Adapted from a MacroDroid template by Langsuir (#6225, 2 stars)."
+  "en": "Trigger: boot, screen, variable. 10 steps. Community template by Langsuir."
  },
  "tags": [
   "security",

@@ -3,7 +3,7 @@
   "en": "Turn down/up ring volume when screen on/off"
  },
  "description": {
-  "en": "Trigger: screen, screen. 9 steps. Adapted from a MacroDroid template by Sedhadi (#870, 18 stars)."
+  "en": "Trigger: screen, screen. 9 steps. Community template by Sedhadi."
  },
  "tags": [
   "device-configuration",

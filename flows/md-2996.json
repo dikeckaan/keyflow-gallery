@@ -3,7 +3,7 @@
   "en": "Battery"
  },
  "description": {
-  "en": "Trigger: battery above, battery below, power. 12 steps. Adapted from a MacroDroid template by Jeniy (#2996, 15 stars)."
+  "en": "Trigger: battery above, battery below, power. 12 steps. Community template by Jeniy."
  },
  "tags": [
   "battery-saving",

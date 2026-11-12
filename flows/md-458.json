@@ -3,7 +3,7 @@
   "en": "Patternlock unlock lock - ROOT"
  },
  "description": {
-  "en": "Trigger: network, wifi ssid. 6 steps. Adapted from a MacroDroid template by Jürgen (#458, 14 stars)."
+  "en": "Trigger: network, wifi ssid. 6 steps. Community template by Jürgen."
  },
  "tags": [
   "utilities",

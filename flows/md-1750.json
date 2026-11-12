@@ -3,7 +3,7 @@
   "en": "charging"
  },
  "description": {
-  "en": "Trigger: battery below, battery below, battery below. 3 steps. Adapted from a MacroDroid template by redne (#1750, 3 stars)."
+  "en": "Trigger: battery below, battery below, battery below. 3 steps. Community template by redne."
  },
  "tags": [
   "device-configuration",

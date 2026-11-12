@@ -3,7 +3,7 @@
   "en": "App lock without confirmation"
  },
  "description": {
-  "en": "Trigger: app foreground, unlocked. 6 steps. Adapted from a MacroDroid template by Serino (#9662, 3 stars)."
+  "en": "Trigger: app foreground, unlocked. 6 steps. Community template by Serino."
  },
  "tags": [
   "security",

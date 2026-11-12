@@ -3,7 +3,7 @@
   "en": "Mute phone when YouTube opens"
  },
  "description": {
-  "en": "Trigger: app foreground. 3 steps. Adapted from a MacroDroid template by viski (#5105, 2 stars)."
+  "en": "Trigger: app foreground. 3 steps. Community template by viski."
  },
  "tags": [
   "video",

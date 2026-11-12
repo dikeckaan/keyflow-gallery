@@ -3,7 +3,7 @@
   "en": "Video app playback control"
  },
  "description": {
-  "en": "Trigger: app foreground. 5 steps. Adapted from a MacroDroid template by hana (#693, 7 stars)."
+  "en": "Trigger: app foreground. 5 steps. Community template by hana."
  },
  "tags": [
   "video",

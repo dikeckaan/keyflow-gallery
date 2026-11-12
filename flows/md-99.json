@@ -3,7 +3,7 @@
   "en": "Alert when Power is Connected (1)"
  },
  "description": {
-  "en": "Trigger: power. 9 steps. Adapted from a MacroDroid template by Salman Parkar (#99, 18 stars)."
+  "en": "Trigger: power. 9 steps. Community template by Salman Parkar."
  },
  "tags": [
   "battery-saving",

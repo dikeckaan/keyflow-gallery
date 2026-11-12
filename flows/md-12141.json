@@ -3,7 +3,7 @@
   "en": "Camera Brightness"
  },
  "description": {
-  "en": "Trigger: app foreground, app background. 8 steps. Adapted from a MacroDroid template by Necromancer (#12141, 9 stars)."
+  "en": "Trigger: app foreground, app background. 8 steps. Community template by Necromancer."
  },
  "tags": [
   "utilities",

@@ -3,7 +3,7 @@
   "en": "Speak battery % when charger connected"
  },
  "description": {
-  "en": "Trigger: power, power. 9 steps. Adapted from a MacroDroid template by Yamoshi (#5450, 6 stars)."
+  "en": "Trigger: power, power. 9 steps. Community template by Yamoshi."
  },
  "tags": [
   "notifications",

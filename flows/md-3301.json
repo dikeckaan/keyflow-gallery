@@ -3,7 +3,7 @@
   "en": "Full charge notification"
  },
  "description": {
-  "en": "Trigger: battery above. 1 step. Adapted from a MacroDroid template by subleg (#3301, 11 stars)."
+  "en": "Trigger: battery above. 1 step. Community template by subleg."
  },
  "tags": [
   "notifications",

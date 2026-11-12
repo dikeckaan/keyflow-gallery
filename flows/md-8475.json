@@ -3,7 +3,7 @@
   "en": "Open apps at max brightness"
  },
  "description": {
-  "en": "Trigger: app foreground. 1 step. Adapted from a MacroDroid template by adairfolmer (#8475, 2 stars)."
+  "en": "Trigger: app foreground. 1 step. Community template by adairfolmer."
  },
  "tags": [
   "battery-saving",

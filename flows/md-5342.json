@@ -3,7 +3,7 @@
   "en": "Battery charging reminder notification Reminder Low Baterry"
  },
  "description": {
-  "en": "Trigger: battery above, battery below, battery below, calendar, time. 26 steps. Adapted from a MacroDroid template by Japanese Translator (#5342, 10 stars)."
+  "en": "Trigger: battery above, battery below, battery below, calendar, time. 26 steps. Community template by Japanese Translator."
  },
  "tags": [
   "battery-saving",

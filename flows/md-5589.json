@@ -3,7 +3,7 @@
   "en": "Exit silent mode when charger is connected"
  },
  "description": {
-  "en": "Trigger: power. 3 steps. Adapted from a MacroDroid template by viski (#5589, 0 stars)."
+  "en": "Trigger: power. 3 steps. Community template by viski."
  },
  "tags": [
   "utilities",

@@ -3,7 +3,7 @@
   "en": "Huawei Freebuds 3 mute on connect"
  },
  "description": {
-  "en": "Trigger: bluetooth, bluetooth. 4 steps. Adapted from a MacroDroid template by Romanglem (#3002, 2 stars)."
+  "en": "Trigger: bluetooth, bluetooth. 4 steps. Community template by Romanglem."
  },
  "tags": [
   "device-configuration",

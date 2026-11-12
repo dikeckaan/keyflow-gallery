@@ -3,7 +3,7 @@
   "en": "When the battery drops to 30%, text is spoken."
  },
  "description": {
-  "en": "Trigger: battery below. 1 step. Adapted from a MacroDroid template by AtomMacro (#6298, 39 stars)."
+  "en": "Trigger: battery below. 1 step. Community template by AtomMacro."
  },
  "tags": [
   "entertainment",

@@ -3,7 +3,7 @@
   "en": "YouTube mobile data only (wifion) 2"
  },
  "description": {
-  "en": "Trigger: app background. 4 steps. Adapted from a MacroDroid template by Gevin (#4471, 2 stars)."
+  "en": "Trigger: app background. 4 steps. Community template by Gevin."
  },
  "tags": [
   "device-configuration",
